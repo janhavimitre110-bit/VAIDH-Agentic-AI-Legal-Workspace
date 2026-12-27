@@ -1,0 +1,5 @@
+{
+  "outcome": "failed",
+  "answer": "Execution was interrupted or unavailable. Inspect the isolated saved run before retrying.",
+  "ui_error": "TimeoutExpired: Command '['C:\\\\Users\\\\DELL\\\\OneDrive\\\\Documents\\\\vaidh_env\\\\Scripts\\\\python.exe', '-X', 'utf8', 'C:\\\\Users\\\\DELL\\\\OneDrive\\\\Documents\\\\VAIDH_Project\\\\app\\\\vaidh_ui.py', '--ui-worker', 'C:\\\\Users\\\\DELL\\\\OneDrive\\\\Documents\\\\VAIDH_Project\\\\results\\\\ui_runs\\\\20261226_173849_27ad181fb7c0\\\\job.json']' timed out after 180 seconds"
+}

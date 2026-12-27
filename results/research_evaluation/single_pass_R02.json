@@ -1,0 +1,115 @@
+{
+  "file": "single_pass_R02.json",
+  "approach": "single_pass",
+  "question_id": "R02",
+  "outcome": "abstained",
+  "retrieved_count": 9,
+  "model_assessed_relevant_count": 0,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 2,
+  "reference_required": 6,
+  "reference_available_rate": 33.33,
+  "reference_court_retrieved": 0,
+  "reference_court_cited": 0,
+  "reference_court_required": 4,
+  "reference_court_retrieved_rate": 0.0,
+  "reference_court_cited_rate": 0.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 0,
+  "offered_inspected": false,
+  "reference_coverage": [
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE06",
+      "role": "case-specific reasoning and prompt protest",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE10",
+      "role": "party assertion, no bank evidence or court finding",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    },
+    {
+      "reference_id": "RE13",
+      "role": "missing certificate copy and unapproved demand letter",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    }
+  ],
+  "citation_edges": [],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 2,
+    "input_tokens": 4445,
+    "output_tokens": 850,
+    "total_tokens": 5295,
+    "remaining": {
+      "model_calls": 19,
+      "tool_calls": 38
+    },
+    "elapsed_seconds": 20.2924,
+    "cost": null
+  },
+  "elapsed_seconds": 20.2939,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\fe7b7390-c016-4aa1-9a19-6c610b91b6be.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R02.json",
+  "semantic_review": {
+    "status": "not_run"
+  }
+}

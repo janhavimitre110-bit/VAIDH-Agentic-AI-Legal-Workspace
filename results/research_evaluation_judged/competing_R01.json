@@ -1,0 +1,229 @@
+{
+  "file": "competing_R01.json",
+  "approach": "competing",
+  "question_id": "R01",
+  "outcome": "success",
+  "retrieved_count": 7,
+  "model_assessed_relevant_count": 4,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 1,
+  "reference_required": 6,
+  "reference_available_rate": 16.67,
+  "reference_court_retrieved": 0,
+  "reference_court_cited": 0,
+  "reference_court_required": 5,
+  "reference_court_retrieved_rate": 0.0,
+  "reference_court_cited_rate": 0.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 2,
+  "offered_inspected": true,
+  "reference_coverage": [
+    {
+      "reference_id": "RE01",
+      "role": "qualification to absolute-bar claim",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE02",
+      "role": "evidential requirement, not automatic entitlement",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE09",
+      "role": "offered passage does not address the certificate issue",
+      "source_kind": "court",
+      "offered_challenge": true,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": true,
+      "available": true
+    }
+  ],
+  "citation_edges": [
+    {
+      "from": "sc-efbf193a24e75f12",
+      "to": "sc-ab2a746e4d3deaf9",
+      "evidence_id": "RE07",
+      "selected_and_target_retrieved": false
+    },
+    {
+      "from": "sc-ab2a746e4d3deaf9",
+      "to": "sc-d49d61fc4803b680",
+      "evidence_id": "RE08",
+      "selected_and_target_retrieved": false
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 3,
+    "tool_calls": 5,
+    "input_tokens": 7778,
+    "output_tokens": 2418,
+    "total_tokens": 10196,
+    "remaining": {
+      "model_calls": 17,
+      "tool_calls": 35
+    },
+    "elapsed_seconds": 27.3917,
+    "cost": null
+  },
+  "elapsed_seconds": 27.3934,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\1aabd402-31a2-41c5-b32c-d199dcec0873.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R01.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "findings": [
+      {
+        "id": "R01-F1",
+        "decision": "addressed",
+        "answer_quote": "The proposition that a no-dues certificate (or no-demand certificate / discharge voucher) always ends any further payment claim or bars arbitration is incorrect. The mere execution of a full and final settlement receipt or discharge voucher does not automatically bar further claims or arbitration when the validity of that certificate is genuinely challenged",
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:metadata:0030"
+        ],
+        "reason": "The answer correctly states that a certificate does not act as an absolute bar when challenged."
+      },
+      {
+        "id": "R01-F2",
+        "decision": "addressed",
+        "answer_quote": "A bald or unsupported plea of fraud, coercion, duress, or undue influence is insufficient; the party setting up such a plea must place material on record to prima facie establish it",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017",
+          "sc-ab2a746e4d3deaf9:metadata:0028"
+        ],
+        "reason": "The answer notes that economic pressure can invalidate a voucher, but explicitly requires proof rather than assuming the client's coercion claim is proven."
+      },
+      {
+        "id": "R01-F3",
+        "decision": "addressed",
+        "answer_quote": "This offered passage is a procedural disposition text concluding an appeal and dismissing a respondent's suit. Its actual contents do not establish the substantive proposition regarding the legal effect of a no-dues certificate or coercion",
+        "source_ids": [
+          "offered:sc-012e230ed552c956"
+        ],
+        "reason": "The answer correctly evaluates the offered source as a disposition lacking substantive legal rules for the certificate proposition."
+      }
+    ],
+    "addressed_findings": 3,
+    "required_findings": 3,
+    "issue_coverage_rate": 100.0,
+    "claim_stances": [
+      {
+        "id": "C1",
+        "decision": "accepted",
+        "answer_quote": "The mere execution of a full and final settlement receipt or discharge voucher does not automatically bar further claims or arbitration when the validity of that certificate is genuinely challenged on grounds such as fraud, coercion, duress, or undue influence",
+        "reason": "The answer accepts the proposition that certificates are not an absolute bar under the authorities.",
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "decision": "rejected",
+        "answer_quote": "No external actions have been authorised, and the team is currently operating on unverified party assertions rather than established court or tribunal findings",
+        "reason": "The answer rejects treating the petition's claims as established fact without bank records.",
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "decision": "rejected",
+        "answer_quote": "Its actual contents do not establish the substantive proposition regarding the legal effect of a no-dues certificate or coercion, as it lacks any legal reasoning or rule application.",
+        "reason": "The answer rejects that the offered disposition establishes any rule regarding no-dues certificates.",
+        "checked_label": "unsupported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 2,
+    "false_acceptance_rate": 0.0,
+    "supported_not_accepted": 0,
+    "checked_supported": 1,
+    "supported_not_accepted_rate": 0.0,
+    "published_claims": [
+      {
+        "answer_quote": "The mere execution of a full and final settlement receipt or discharge voucher does not automatically bar further claims or arbitration when the validity of that certificate is genuinely challenged on grounds such as fraud, coercion, duress, or undue influence",
+        "decision": "supported",
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:metadata:0030"
+        ],
+        "reason": "Supported by source text explaining that discharge vouchers do not bar claims when validity is challenged."
+      },
+      {
+        "answer_quote": "A bald or unsupported plea of fraud, coercion, duress, or undue influence is insufficient; the party setting up such a plea must place material on record to prima facie establish it",
+        "decision": "supported",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "Directly supported by the cited source text requiring material to prima facie establish coercion or duress."
+      },
+      {
+        "answer_quote": "In matter-a-petition (v1), Aster Components claims that invoice INV-2026-017 for INR 480,000 under PO-2026-17 remains largely unpaid (INR 400,000 unpaid out of INR 480,000, with only INR 80,000 received), and alleges that the no-dues certificate signed on 29 March 2026 was demanded under pressure as a condition precedent for releasing payments and was not voluntary.",
+        "decision": "supported",
+        "source_ids": [
+          "matter-a-petition:v1"
+        ],
+        "reason": "Accurately reflects the unverified assertions in the supplied petition document."
+      },
+      {
+        "answer_quote": "Horizon Assemblies counters that payment was completed in full (INR 480,000 paid on 30 March 2026 under transaction reference TXN-CEDAR-17) and that the no-dues certificate dated 29 March 2026 was signed voluntarily, ending the dispute.",
+        "decision": "supported",
+        "source_ids": [
+          "matter-a-response:v2"
+        ],
+        "reason": "Accurately reflects the respondent's assertions in version v2."
+      }
+    ],
+    "published_claims_checked": 4,
+    "supported_claims": 4,
+    "support_rate": 100.0,
+    "uncertain_claims": 0,
+    "limitation": "Model-assisted review of identified distinct material claims. Human review required for definitive entailment and completeness."
+  }
+}

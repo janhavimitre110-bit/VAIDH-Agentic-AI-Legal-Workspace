@@ -1,0 +1,10 @@
+{
+  "ST01": {
+    "source_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST01_c67869c3e9\\result.json",
+    "sha256": "a1bb7c772fe818faab39ca08663b1ae4fe6571e92df08996af68a6d62e996971"
+  },
+  "ST02": {
+    "source_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST02_6eddccafd2\\result.json",
+    "sha256": "b02f3b7c365c286f3ac8f191a69bab063990ed0c154129a85ec76629e16c8d99"
+  }
+}

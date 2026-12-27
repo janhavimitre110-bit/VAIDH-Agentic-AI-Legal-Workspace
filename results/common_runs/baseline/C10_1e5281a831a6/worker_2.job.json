@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C10_1e5281a831a6\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C10_1e5281a831a6\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C10_1e5281a831a6\\worker_2.result.json",
+  "phase": "goal",
+  "goal": "Create the approved reminder exactly once; reconcile a timeout and a repeated event.",
+  "approach": "baseline",
+  "stop_on_timeout": false,
+  "recovering": true
+}

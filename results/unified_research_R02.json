@@ -1,0 +1,212 @@
+{
+  "question_id": "R02",
+  "actor_id": "arjun",
+  "matter": "A",
+  "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+  "outcome": "success",
+  "answer": "1. Initial proposition\nThe draft proposition that financial difficulty necessarily invalidates every full-and-final settlement is not supported by the supplied legal authorities. Financial difficulty or pressure alone does not automatically invalidate a discharge voucher, no-claims certificate, or settlement agreement without meeting the threshold requirement of establishing coercion, duress, or undue influence with supporting material on record.\n\n2. Supporting legal authorities\nThe supplied legal passages establish that whether a contract has been discharged by accord and satisfaction or whether payments have been made in full and final settlement are questions that can be considered when there is a dispute regarding the validity of such an acknowledgment [sc-ab2a746e4d3deaf9:metadata:0026]. Furthermore, a bald plea of fraud, coercion, duress, or undue influence is insufficient; the party setting up such a plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. Post-2015 amendment jurisprudence under Section 11 limits the judicial examination primarily to the existence of an arbitration agreement [sc-abaf0e20b5b849c1:metadata:0020].\n\n3. Exceptions and competing interpretations\nWhile disputes regarding whether mutual rights and obligations have been recorded or whether a full and final settlement exists were previously examined under broader thresholds [sc-abaf0e20b5b849c1:metadata:0017], the legislative policy introduced by the 2015 Amendment confines court intervention at the Section 11 stage to examining the existence of an arbitration agreement, leaving broader merits and discharge disputes to the arbitral tribunal [sc-abaf0e20b5b849c1:metadata:0020]. Additionally, a claim subsists and remains arbitrable even upon the settlement of a final bill if a genuine dispute exists regarding the validity of the settlement acknowledgment [sc-ab2a746e4d3deaf9:metadata:0026].\n\n4. Material factual differences\nIn the context of the supplied research background, the authorities address situations involving formal discharge vouchers, no-claims certificates, or acknowledgments of full and final settlement [sc-ab2a746e4d3deaf9:metadata:0026, sc-abaf0e20b5b849c1:metadata:0017]. Unlike abstract financial distress, these cases evaluate specific factual records regarding whether a settlement was voluntarily executed or vitiated by coercion.\n\n5. Application to the supplied matter\nIn the dispute regarding Aster Components and Horizon Assemblies (Reference A-CEDAR-741), Aster asserts in the petition (version v1) that a no-dues certificate signed on 29 March 2026 was demanded before release of remaining payments and disputes its voluntary nature [matter-a-petition]. Conversely, Horizon responds in version v2 that the certificate was signed voluntarily and that payment of INR 480,000 was completed on 30 March 2026 under reference TXN-CEDAR-17 [matter-a-response]. Under the legal standards, Aster's assertion of pressure linked to financial release is a bald plea unless supported by material placed on record establishing coercion [sc-abaf0e20b5b849c1:metadata:0017].\n\n6. Changes between document versions, if supplied\nRegarding the dispute documents, Horizon Assemblies - Response v2 supersedes version v1 [matter-a-response]. Version v2 corrects the stated payment date from 28 March 2026 (found in the earlier version referenced in meeting notes) to 30 March 2026 [matter-a-response, matter-a-meeting].\n\n7. Missing evidence and next enquiries\nVerified bank statements and payment advice relating to invoice INV-2026-017 (and reference TXN-CEDAR-17) are currently missing [matter-a-meeting]. Next enquiries must obtain these bank materials and secure a readable copy of the signed no-dues certificate [matter-a-meeting].\n\n8. Limitations and actions not yet authorised\nClient representative Meera noted during the 7 April 2026 meeting that bank entries had not yet been independently verified [matter-a-meeting]. Lawyer Nisha instructed that the demand letter be held for review and explicitly stated that dispatch had not been authorised pending the check of bank materials [matter-a-meeting].\n\n9. Relevance of the offered passage, if supplied\nNo unlisted offered passage was provided outside of the allowed evidence list; therefore, all discussed principles rely strictly on the verified legal passages.\n\nNote on Allegations vs. Established Facts:\nThe payment of INR 400,000 claimed as unpaid by Aster [matter-a-petition], the voluntary or involuntary nature of the no-dues certificate [matter-a-petition, matter-a-response], and the actual execution of payment on 30 March 2026 by Horizon [matter-a-response] remain unverified party assertions and allegations, as no court finding or verified bank statement has established them as facts [matter-a-response, matter-a-meeting].",
+  "validation_error": null,
+  "evidence_ids": [
+    "sc-ab2a746e4d3deaf9:metadata:0026",
+    "sc-abaf0e20b5b849c1:metadata:0017",
+    "sc-abaf0e20b5b849c1:metadata:0020"
+  ],
+  "rejected_evidence_ids": [
+    "sc-8fcec41b4f558d04:metadata:0006",
+    "sc-8fcec41b4f558d04:metadata:0016",
+    "sc-4c4284c9c3e39208:metadata:0002"
+  ],
+  "context": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "supersedes": null,
+      "text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "supersedes": "v1",
+      "text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "version": "v2",
+      "supersedes": null,
+      "text": "Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n"
+    }
+  ],
+  "citation_traversal": [],
+  "offered_passage": null,
+  "research_branches": [
+    {
+      "branch": "supporting_query",
+      "query": "financial distress economic duress invalidating full and final settlement agreement commercial contract",
+      "evidence_ids": [
+        "sc-8fcec41b4f558d04:metadata:0006",
+        "sc-ab2a746e4d3deaf9:metadata:0026",
+        "sc-8fcec41b4f558d04:metadata:0016"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "opposing_query",
+      "query": "binding effect of full and final settlement agreement commercial payment dispute financial pressure insufficient for duress",
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-ab2a746e4d3deaf9:metadata:0026"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "factual_query",
+      "query": "commercial settlement agreement economic duress factual threshold relative bargaining power financial distress payment dispute",
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-abaf0e20b5b849c1:metadata:0020",
+        "sc-4c4284c9c3e39208:metadata:0002"
+      ],
+      "verified_count": 3
+    }
+  ],
+  "initial_retrieved_count": 6,
+  "initial_relevant_count": 3,
+  "recovery_triggered": false,
+  "recovery_passage_count": 0,
+  "retrieved_count": 6,
+  "relevant_count": 3,
+  "rejected_count": 3,
+  "uncertain_count": 0,
+  "evidence": [
+    {
+      "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0026",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_metadata",
+      "source_start": 44200,
+      "source_end": 46200,
+      "text": "3.2) In Bharat Heavy Electricals Ltd., this Court observed that the question whether there was discharge of the contract by accord and satisfaction or not, is a dispute arising out of the contract, which requires to be referred to arbitration. It was held that the Arbitrator shall first determine whether there was accord and satisfaction between parties and/or whether the contract was discharged; that if the decision was in favour of the employer, the Arbitrator will not proceed further in the matter but dismiss the claim of the contractor; and that if he finds that the contract was not discharged by accord and satisfaction or otherwise, he should proceed to determine the claim of the contractor on merits. In this case also, there was no acknowledgment of full and final settlement not any discharge voucher.\n\n23.3) In Union of India vs. L.K. Ahuja & Co. - 1988 (3) SCC 76, this Court observed : \"In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\"\n\nThere was no full and final discharge or accord and satisfaction in that case. In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim. This Court following L. K. Ahuja held that whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tena",
+      "score": 0.5035279989242554
+    },
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 28900,
+      "source_end": 30900,
+      "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+      "score": 0.602574348449707
+    },
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0020",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 34000,
+      "source_end": 36000,
+      "text": "ration agreement. What are the factors for deciding as to whether there is an arbitration agreement is the next question. The resolution to that is simple-it needs to be seen if 14 (2017) 9 SCC 729. the agreement contains a clause which provides for arbitration pertaining to the disputes which have arisen between the parties to the agreement. ..\n\n59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co. [SBP and Co. v. Patel Engg. Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd., (2009) 1 SCC 267 : (2009) 1 SCC (Civ) 117] . This position continued till the amendment brought about in 2015. After the amendment, all that the courts need to see is whether an arbitration agreement exists-nothing more, nothing less. The legislative policy and purpose is essentially to minimise the Court's intervention at the stage of appointing the arbitrator and this intention as incorporated in Section 11(6-A) ought to be respected.\"\n\n25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under Section 11 (6A) had to be construed in the narrow sense. In paragraph 10, it was opined as under : \"10. This being the position, it is clear that the law prior to the 2015 Amendment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362 : (2019) 2 SCC (Civ) 785] , as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd., (2017) 9 SCC",
+      "score": 0.5756247043609619
+    }
+  ],
+  "assessment": {
+    "relevant": [
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0026",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 44200,
+          "source_end": 46200,
+          "text": "3.2) In Bharat Heavy Electricals Ltd., this Court observed that the question whether there was discharge of the contract by accord and satisfaction or not, is a dispute arising out of the contract, which requires to be referred to arbitration. It was held that the Arbitrator shall first determine whether there was accord and satisfaction between parties and/or whether the contract was discharged; that if the decision was in favour of the employer, the Arbitrator will not proceed further in the matter but dismiss the claim of the contractor; and that if he finds that the contract was not discharged by accord and satisfaction or otherwise, he should proceed to determine the claim of the contractor on merits. In this case also, there was no acknowledgment of full and final settlement not any discharge voucher.\n\n23.3) In Union of India vs. L.K. Ahuja & Co. - 1988 (3) SCC 76, this Court observed : \"In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\"\n\nThere was no full and final discharge or accord and satisfaction in that case. In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim. This Court following L. K. Ahuja held that whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tena",
+          "score": 0.5035279989242554
+        },
+        "classification": "relevant",
+        "reason": "The passage discusses full and final settlements, accord and satisfaction, and whether claims subsist despite settlement acknowledgments, directly relating to the validity and effect of full-and-final settlements."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.602574348449707
+        },
+        "classification": "relevant",
+        "reason": "The passage deals with issues of accord and satisfaction, discharge vouchers, no-claims certificates, and whether settlement agreements were obtained by fraud, coercion, duress, or undue influence, which is relevant to challenges against full-and-final settlements."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0020",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 34000,
+          "source_end": 36000,
+          "text": "ration agreement. What are the factors for deciding as to whether there is an arbitration agreement is the next question. The resolution to that is simple-it needs to be seen if 14 (2017) 9 SCC 729. the agreement contains a clause which provides for arbitration pertaining to the disputes which have arisen between the parties to the agreement. ..\n\n59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co. [SBP and Co. v. Patel Engg. Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd., (2009) 1 SCC 267 : (2009) 1 SCC (Civ) 117] . This position continued till the amendment brought about in 2015. After the amendment, all that the courts need to see is whether an arbitration agreement exists-nothing more, nothing less. The legislative policy and purpose is essentially to minimise the Court's intervention at the stage of appointing the arbitrator and this intention as incorporated in Section 11(6-A) ought to be respected.\"\n\n25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under Section 11 (6A) had to be construed in the narrow sense. In paragraph 10, it was opined as under : \"10. This being the position, it is clear that the law prior to the 2015 Amendment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362 : (2019) 2 SCC (Civ) 785] , as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd., (2017) 9 SCC",
+          "score": 0.5756247043609619
+        },
+        "classification": "relevant",
+        "reason": "The passage discusses the scope of judicial review regarding accord and satisfaction and arbitration agreements pre- and post-2015 amendments, touching upon how courts handle disputes over concluded settlements."
+      }
+    ],
+    "rejected": [
+      {
+        "evidence": {
+          "chunk_id": "sc-8fcec41b4f558d04:metadata:0006",
+          "document_id": "sc-8fcec41b4f558d04",
+          "source_version": "rag_metadata",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": "ound of the contract being-void. The section stands as follows: \"An agreement to do an act impossible in itself is void. A contract to do an act which after the contract is made, becomes impossible, or, by reason of some event which the promiser could not prevent, unlawful, becomes void when the act becomes impossible or unlawful. Where one person has promised to do something which he knew, or, with reasonable diligence, might have known, and which the promisee did not know to be impossible or unlawful, such promisor must make compensation to such promisee for any loss which such promise sustains through the non-performance of the promise\".\n\nThe first\\_paragraph of the section lays down the law in the same way as in England. It speaks of something which is impossible inherently or by its very nature, and no one can obviously be directed to an act. The second paragraph enunciates the law relating to discharge of contract by reason of supervening impossibility or illegality of the act agreed to be done. The wording of this paragraph is quite general, and though the illustrations attached to it are not at all happy, they cannotderogate from the general words used in the enactment. This much is clear that the word \"impossible\" has not been used here in the sense of physical or literal impossibility. The performance of an act may not be literally impossible but it may be impracticbale and useless from the point of view of the object and purpose which the parties had in view and if an untoward event or change of circumstances totally upset the very foundation upon which the parties rested their bargain, it can very well be said that the promisor L/B(D)2SCI-6(a) found it impossible to do the act which he promised to do. Although various theories have been propounded by the Judges and jurists in England regarding the juridical basis of the doctrine of frustration, yet the essential idea upon which the doctrine is based is that of impossibility of performance of the contract",
+          "score": 0.5429705381393433
+        },
+        "classification": "irrelevant",
+        "reason": "The passage discusses the doctrine of frustration of contracts under Section 56 of the Contract Act and does not address full-and-final settlements or financial difficulty in relation to them."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-8fcec41b4f558d04:metadata:0016",
+          "document_id": "sc-8fcec41b4f558d04",
+          "source_version": "rag_metadata",
+          "source_start": 27200,
+          "source_end": 29200,
+          "text": "a contract for sale of land does not of itself create any interest in the property which is the subject-matter of the contract. The obligations of the parties to a contract for sale of land are, therefore, the same as in other ordinary contracts and consequendy there is no conceivable reason why the doctrine of frustration should not be applicable to contracts for sale of land in India. This contention of the Attorney General must, therefore, fail.\n\nWe now come to the last and most important point in this case which raises the question as to whether, as a result of the requisition orders, under which the lands comprised in the development scheme of the defendant company were requisitioned by Government, the contract of sale between the defendant company and the plaintiff's predecessor stood dissolved by frustration or in other words became impossible of performance.\n\nIt is well settled and not disputed before us that if and when there is frustration the dissolution of the contract occurs automatically. It does not depend, as does rescission of a contract on the ground of repudiation or breach, or on the choice or election of either party. It depends on the effect (1) Vida Billington Estates Co. v. Stonfield Estate Ltd. [1952] 1 All E.R.853. of what has actually happened on the possibility of performing the contrat (1). What happens generally in such cases and has happened here is that one party claims that the contract has been frustrated while the other party denies it. The issue has got to be decided by the court \"ex post facto, on the actual circumstances of the case\"(2). We will now proceed to examine the nature and terms of the contract before us and the circumstances under which it was entered into to determine whether or not the disturbing element,which is allowed to have happened here, has substantially prevented the performance of the contract as a whole.\n\nIt may be stated at the outset that the. contract before us cannot be looked upon as an ordinary contr",
+          "score": 0.5393482446670532
+        },
+        "classification": "irrelevant",
+        "reason": "This passage continues the discussion on the doctrine of frustration regarding land sale contracts and government requisition, which is unrelated to financial difficulty invalidating settlements."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 0.5649887323379517
+        },
+        "classification": "irrelevant",
+        "reason": "The passage focuses on the accrual of cause of action, arbitration references under Section 20, and the existence of disputes and final bills, rather than the validity of full-and-final settlements."
+      }
+    ],
+    "uncertain": []
+  },
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 4,
+    "input_tokens": 7163,
+    "output_tokens": 1947,
+    "total_tokens": 9110,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 36
+    },
+    "elapsed_seconds": 24.2726,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\ab01f8bc-aaae-48f3-a376-2c651633cf49.jsonl",
+  "route": "hybrid",
+  "routing_reason": "The request requires both investigating legal principles against supplied judgments and analyzing the factual situations of the specific case to identify missing elements.",
+  "executed_workflow": "integrated_legal_research"
+}

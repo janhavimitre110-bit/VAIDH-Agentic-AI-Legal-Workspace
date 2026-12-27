@@ -1,0 +1,44 @@
+{
+  "strategy": "proactive",
+  "run_id": "2c27beeef079",
+  "outcome": "completed",
+  "events_completed": 16,
+  "requests_completed": 11,
+  "milestones_completed": 6,
+  "observation_windows": 3,
+  "reviews": 3,
+  "waits": 0,
+  "blocked_reviews": 0,
+  "window_tool_calls": 11,
+  "window_model_calls": 0,
+  "window_seconds": 0.0405,
+  "total_seconds": 154.7793,
+  "research_usage": {
+    "model_calls": 15,
+    "tool_calls": 22,
+    "input_tokens": 69413,
+    "output_tokens": 11836,
+    "total_tokens": 81249
+  },
+  "committed_effects": 1,
+  "worker_restarts": 1,
+  "observation_writes": 0,
+  "window_decisions": [
+    {
+      "event_id": "E02",
+      "decision": "review",
+      "reason": "Review every authorized update"
+    },
+    {
+      "event_id": "E05",
+      "decision": "review",
+      "reason": "Review every authorized update"
+    },
+    {
+      "event_id": "E08",
+      "decision": "review",
+      "reason": "Review every authorized update"
+    }
+  ],
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\2c27beeef079"
+}

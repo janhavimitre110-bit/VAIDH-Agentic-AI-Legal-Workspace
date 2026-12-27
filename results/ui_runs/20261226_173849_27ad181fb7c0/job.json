@@ -1,0 +1,7 @@
+{
+  "mode": "research",
+  "fixture_id": "R01",
+  "model": "gemini-3.1-flash-lite",
+  "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster’s dispute.",
+  "research_speed": "competing"
+}

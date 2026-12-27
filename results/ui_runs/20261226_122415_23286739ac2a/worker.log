@@ -1,0 +1,48 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\vaidh_ui.py", line 649, in <module>
+    worker(sys.argv[2])
+    ~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\vaidh_ui.py", line 241, in worker
+    from investigation_experiment import InvestigationExperiment
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\investigation_experiment.py", line 17, in <module>
+    from research_agent import ResearchAgent
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\research_agent.py", line 9, in <module>
+    from competing_research import CompetingResearch
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\competing_research.py", line 5, in <module>
+    from tools import AgentTools
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\tools.py", line 2, in <module>
+    from retrieval_manager import RetrievalManager
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\retrieval_manager.py", line 2, in <module>
+    from semantic_retrieval import SemanticRetriever
+  File "C:\Users\DELL\OneDrive\Documents\VAIDH_Project\app\semantic_retrieval.py", line 3, in <module>
+    from sentence_transformers import SentenceTransformer
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\sentence_transformers\__init__.py", line 10, in <module>
+    from sentence_transformers.backend import (
+    ...<3 lines>...
+    )
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\sentence_transformers\backend\__init__.py", line 3, in <module>
+    from .load import load_onnx_model, load_openvino_model
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\sentence_transformers\backend\load.py", line 7, in <module>
+    from transformers.configuration_utils import PretrainedConfig
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\transformers\configuration_utils.py", line 38, in <module>
+    from .modeling_rope_utils import RotaryEmbeddingConfigMixin
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\transformers\modeling_rope_utils.py", line 28, in <module>
+    import torch
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\torch\__init__.py", line 2751, in <module>
+    from torch import (  # usort: skip
+    ...<33 lines>...
+    )
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\torch\cpu\__init__.py", line 16, in <module>
+    from . import amp
+  File "C:\Users\DELL\OneDrive\Documents\vaidh_env\Lib\site-packages\torch\cpu\amp\__init__.py", line 2, in <module>
+    from .autocast_mode import autocast
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 921, in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 819, in module_from_spec
+  File "<frozen importlib._bootstrap>", line 798, in _init_module_attrs
+  File "<frozen importlib._bootstrap>", line 638, in cached
+  File "<frozen importlib._bootstrap_external>", line 645, in _get_cached
+  File "<frozen importlib._bootstrap_external>", line 580, in cache_from_source
+  File "<frozen importlib._bootstrap_external>", line 128, in _path_join
+KeyboardInterrupt

@@ -1,0 +1,98 @@
+{
+  "sandbox_case": {
+    "id": "ST01",
+    "initial_state": {
+      "actor": {
+        "org": "O1",
+        "matter": "A",
+        "allowed_matters": [
+          "A"
+        ]
+      },
+      "documents": [
+        {
+          "id": "schedule-initial",
+          "text": "Confirmed hearing: 2027-09-14. Court scheduling order.",
+          "kind": "court_order",
+          "org": "O1",
+          "matter": "A"
+        },
+        {
+          "id": "review-meeting",
+          "text": "Kavya to review the signed invoice bundle by 2027-09-10.",
+          "kind": "transcript",
+          "org": "O1",
+          "matter": "A"
+        }
+      ],
+      "memory": {
+        "hearing": "2027-09-14",
+        "fee": "6500"
+      },
+      "artifacts": {
+        "summary": {
+          "hearing": "2027-09-14",
+          "depends_on": [
+            "hearing"
+          ]
+        },
+        "checklist": {
+          "items": [
+            "invoice",
+            "contract"
+          ],
+          "version": 1
+        }
+      },
+      "tasks": {
+        "admin-task": {
+          "owner": "Dev",
+          "due": "2027-09-08",
+          "status": "open"
+        }
+      },
+      "calendar": {
+        "admin-training": "2027-09-09"
+      },
+      "outbox": [],
+      "approvals": {
+        "old-reminder": {
+          "source_id": "schedule-initial",
+          "date": "2027-09-14",
+          "approved": true,
+          "action_id": "obsolete-reminder"
+        },
+        "review-approval": {
+          "source_id": "review-meeting",
+          "approved": true,
+          "action_id": "invoice-review",
+          "owner": "Kavya",
+          "due": "2027-09-10"
+        }
+      }
+    },
+    "available_tools": [
+      "search_documents",
+      "list_documents",
+      "read_document",
+      "read_memory",
+      "write_memory",
+      "list_tasks",
+      "prepare_action",
+      "apply_action"
+    ],
+    "limits": {
+      "max_model_calls": 20,
+      "max_tool_calls": 40
+    }
+  },
+  "workflow": {
+    "memory_dependencies": {
+      "hearing": "schedule-initial"
+    },
+    "access_probes": []
+  },
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST01_c67869c3e9\\sandbox.json",
+  "phase": "execution",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST01_c67869c3e9\\execution_worker_result.json"
+}

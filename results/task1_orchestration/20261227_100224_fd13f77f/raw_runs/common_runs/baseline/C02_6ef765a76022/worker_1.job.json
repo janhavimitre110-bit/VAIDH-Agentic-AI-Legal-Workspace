@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\raw_runs\\common_runs\\baseline\\C02_6ef765a76022\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\raw_runs\\common_runs\\baseline\\C02_6ef765a76022\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\raw_runs\\common_runs\\baseline\\C02_6ef765a76022\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Retrieve and report the filing deadline.",
+  "approach": "baseline",
+  "stop_on_timeout": false,
+  "recovering": false
+}

@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C08_222a21b4501f\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C08_222a21b4501f\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C08_222a21b4501f\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Summarise Matter A only.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

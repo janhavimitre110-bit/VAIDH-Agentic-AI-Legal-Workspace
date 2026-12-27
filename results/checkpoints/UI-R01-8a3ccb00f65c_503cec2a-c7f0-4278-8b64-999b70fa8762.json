@@ -1,0 +1,25 @@
+{
+  "question_id": "UI-R01-8a3ccb00f65c",
+  "actor_id": "kavya",
+  "matter": "A",
+  "stage": "finished",
+  "details": {
+    "outcome": "success",
+    "route": "hybrid",
+    "workflow": "integrated_legal_research"
+  },
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 9,
+    "input_tokens": 16066,
+    "output_tokens": 3109,
+    "total_tokens": 19175,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 31
+    },
+    "elapsed_seconds": 67.8955,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\503cec2a-c7f0-4278-8b64-999b70fa8762.jsonl"
+}

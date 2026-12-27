@@ -1,0 +1,27 @@
+{
+  "development_cases": [
+    "R01",
+    "R02"
+  ],
+  "final_cases": [
+    "ST01",
+    "ST02"
+  ],
+  "final_input_rule": "first lexicographically sorted adaptive workflow run per case; no outcome-based selection",
+  "normal_model_budget": 3,
+  "reduced_model_budget": 1,
+  "generation_attempts": 2,
+  "model_fallback_disabled": true,
+  "development_sources": {
+    "R01": {
+      "path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R01.json",
+      "sha256": "daa12a9de55c5bb978ffb2e7cbb1cb681f8e62c2299a7f41957e165f04cddf7a"
+    },
+    "R02": {
+      "path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R02.json",
+      "sha256": "0a1b95b4b7011fce43423d7771407ae40f83b794a32b3d614739dbaf017e0872"
+    }
+  },
+  "acceptance_rule": "No decrease in validated successes, first-generation validity, addressed findings lower bound or checked claim-support rate; no increase in unknown findings or accepted unsupported reference claims. Prefer lower tokens when selecting initial static/manual incumbent.",
+  "held_out_feedback_used": false
+}

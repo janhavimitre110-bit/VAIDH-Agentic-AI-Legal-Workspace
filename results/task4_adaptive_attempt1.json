@@ -1,0 +1,34 @@
+{
+  "strategy": "adaptive",
+  "run_id": "01bed68d4ff5",
+  "outcome": "incomplete",
+  "events_completed": 4,
+  "requests_completed": 2,
+  "milestones_completed": 2,
+  "observation_windows": 1,
+  "reviews": 1,
+  "waits": 0,
+  "blocked_reviews": 0,
+  "window_tool_calls": 3,
+  "window_model_calls": 0,
+  "window_seconds": 0.006,
+  "total_seconds": 195.5698,
+  "research_usage": {
+    "model_calls": 15,
+    "tool_calls": 16,
+    "input_tokens": 68267,
+    "output_tokens": 14132,
+    "total_tokens": 82399
+  },
+  "committed_effects": 0,
+  "worker_restarts": 0,
+  "observation_writes": 0,
+  "window_decisions": [
+    {
+      "event_id": "E02",
+      "decision": "review",
+      "reason": "Existing document versions or pending dependencies have changed"
+    }
+  ],
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\01bed68d4ff5"
+}

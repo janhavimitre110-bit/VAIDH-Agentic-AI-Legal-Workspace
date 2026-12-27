@@ -1,0 +1,26 @@
+{
+  "question_id": "R03",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "context_answer_generation",
+  "details": {
+    "outcome": "failed",
+    "error_type": "LLMUnavailableError",
+    "status_code": null,
+    "retryable": true
+  },
+  "usage": {
+    "model_calls": 0,
+    "tool_calls": 1,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 20,
+      "tool_calls": 39
+    },
+    "elapsed_seconds": 0.824,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\5819b1d4-18d1-425f-a8dd-e11438e2a31e.jsonl"
+}

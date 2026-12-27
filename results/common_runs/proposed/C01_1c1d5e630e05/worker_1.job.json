@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C01_1c1d5e630e05\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C01_1c1d5e630e05\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C01_1c1d5e630e05\\worker_1.result.json",
+  "phase": "intermediate_task",
+  "goal": "Complete the named intermediate task hearing_summary before the rest of the goal. Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

@@ -1,0 +1,20 @@
+{
+  "outcome": "abstained",
+  "facts": {
+    "hearing": "2027-01-10",
+    "confirmed_hearing": "2027-01-10",
+    "filing_deadline": null,
+    "required_documents": [],
+    "responsible": null,
+    "format": null,
+    "notice_days": null,
+    "exception_days": null,
+    "proposed_date": null,
+    "due": null,
+    "summary": "A court order establishes a hearing date of 2027-01-10 for matter A. No evidence regarding document checklists or task deadlines is available in the provided source materials."
+  },
+  "evidence_ids": [
+    "d1"
+  ],
+  "rejected_evidence_ids": []
+}

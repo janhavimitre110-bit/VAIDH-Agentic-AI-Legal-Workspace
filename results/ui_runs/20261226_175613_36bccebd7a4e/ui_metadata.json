@@ -1,0 +1,13 @@
+{
+  "requested_model": "gemini-3.1-flash-lite",
+  "model_record": {
+    "requested": "gemini-3.1-flash-lite",
+    "reported": [],
+    "observed": [
+      "gemini-3.1-flash-lite"
+    ]
+  },
+  "provider_error_codes": [],
+  "outcome": "success",
+  "research_prompt": "automatic"
+}

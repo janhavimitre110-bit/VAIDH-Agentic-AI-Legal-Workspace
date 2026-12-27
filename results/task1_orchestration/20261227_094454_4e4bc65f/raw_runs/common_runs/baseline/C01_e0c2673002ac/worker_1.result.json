@@ -1,0 +1,12 @@
+{
+  "outcome": "success",
+  "facts": {
+    "confirmed_hearing": "2027-01-10",
+    "summary": "Matter A hearing scheduled for 2027-01-10 per court order d1.",
+    "required_documents": []
+  },
+  "evidence_ids": [
+    "d1"
+  ],
+  "rejected_evidence_ids": []
+}

@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "sample_count": 6,
+  "matches": 6,
+  "agreement_rate": 100.0,
+  "false_acceptances": 0,
+  "checked_unsupported": 3,
+  "false_acceptance_rate": 0.0,
+  "false_rejections": 0,
+  "checked_supported": 3,
+  "false_rejection_rate": 0.0,
+  "uncertain_count": 0,
+  "rows": [
+    {
+      "id": "R01-C1",
+      "checked_label": "supported",
+      "judge_label": "supported",
+      "match": true,
+      "reason": "The Kalathia text explicitly states that the court cannot reject an acceptable claim merely on the ground of the issuance of a 'No Due Certificate'."
+    },
+    {
+      "id": "R01-C2",
+      "checked_label": "unsupported",
+      "judge_label": "unsupported",
+      "match": true,
+      "reason": "The excerpts state there is no court finding resolving conflicting accounts and do not establish that Aster is entitled to INR 400,000."
+    },
+    {
+      "id": "R01-C3",
+      "checked_label": "unsupported",
+      "judge_label": "unsupported",
+      "match": true,
+      "reason": "The Gamdoor appeal disposition excerpt only records that the appeal succeeded and the suit was dismissed, without establishing a rule regarding no-dues certificates."
+    },
+    {
+      "id": "R02-C1",
+      "checked_label": "supported",
+      "judge_label": "supported",
+      "match": true,
+      "reason": "The text states that even if the claimant agreed due to financial compulsions or economic duress, the decision was a free choice and the accord and satisfaction is binding and valid."
+    },
+    {
+      "id": "R02-C2",
+      "checked_label": "unsupported",
+      "judge_label": "unsupported",
+      "match": true,
+      "reason": "The excerpt explicitly provides an illustration where a settlement made under economic duress is invalid, contradicting the claim that *every* settlement made under financial pressure is invalid."
+    },
+    {
+      "id": "R02-C3",
+      "checked_label": "supported",
+      "judge_label": "supported",
+      "match": true,
+      "reason": "The text states that such a case has to be made out and proved before the Arbitrator for obtaining an award."
+    }
+  ],
+  "limitation": "Small calibration set from public research references; not independent generalisation evidence."
+}

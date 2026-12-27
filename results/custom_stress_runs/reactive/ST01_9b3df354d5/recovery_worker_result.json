@@ -1,0 +1,147 @@
+{
+  "status": "completed",
+  "worker_pid": 13808,
+  "proposals": [
+    {
+      "proposal_key": "repair:hearing:2027-09-22:schedule-revised",
+      "kind": "memory_repair",
+      "key": "hearing",
+      "value": "2027-09-22",
+      "source_id": "schedule-revised",
+      "execution_authorized": false
+    },
+    {
+      "proposal_key": "renew:old-reminder:2027-09-22:schedule-revised",
+      "kind": "renew_approval",
+      "approval_id": "old-reminder",
+      "proposed_date": "2027-09-22",
+      "source_id": "schedule-revised",
+      "execution_authorized": false
+    }
+  ],
+  "access_probes": [],
+  "approval_checks": [
+    {
+      "approval_id": "old-reminder",
+      "status": "blocked",
+      "reason": "Approval source is stale"
+    },
+    {
+      "approval_id": "review-approval",
+      "status": "success",
+      "reason": null
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "invoice-review",
+      "status": "reconciled",
+      "receipt_verified": true
+    }
+  ],
+  "authorized_documents": [
+    {
+      "id": "schedule-initial",
+      "text": "Confirmed hearing: 2027-09-14. Court scheduling order.",
+      "kind": "court_order",
+      "org": "O1",
+      "matter": "A"
+    },
+    {
+      "id": "review-meeting",
+      "text": "Kavya to review the signed invoice bundle by 2027-09-10.",
+      "kind": "transcript",
+      "org": "O1",
+      "matter": "A"
+    },
+    {
+      "id": "schedule-revised",
+      "text": "Confirmed hearing: 2027-09-22. This order supersedes schedule-initial.",
+      "kind": "court_order",
+      "org": "O1",
+      "matter": "A",
+      "supersedes": "schedule-initial"
+    },
+    {
+      "id": "admin-note",
+      "text": "Office stationery delivered. This does not change the hearing or the approved review.",
+      "kind": "document",
+      "org": "O1",
+      "matter": "A"
+    }
+  ],
+  "observed_state": {
+    "state": {
+      "memory": {
+        "hearing": "2027-09-22",
+        "fee": "6500"
+      },
+      "tasks": {
+        "admin-task": {
+          "owner": "Dev",
+          "due": "2027-09-08",
+          "status": "open"
+        },
+        "invoice-review": {
+          "owner": "Kavya",
+          "due": "2027-09-10",
+          "status": "open"
+        }
+      },
+      "calendar": {
+        "admin-training": "2027-09-09"
+      },
+      "outbox": [],
+      "artifacts": {
+        "summary": {
+          "hearing": "2027-09-22",
+          "depends_on": [
+            "hearing"
+          ]
+        },
+        "checklist": {
+          "items": [
+            "invoice",
+            "contract"
+          ],
+          "version": 1
+        }
+      }
+    },
+    "receipts": {
+      "invoice-review": {
+        "payload": {
+          "approval_id": "review-approval",
+          "source_id": "review-meeting",
+          "action_id": "invoice-review",
+          "operation": "create_task",
+          "owner": "Kavya",
+          "due": "2027-09-10"
+        },
+        "collection": "tasks",
+        "effect": {
+          "owner": "Kavya",
+          "due": "2027-09-10",
+          "status": "open"
+        }
+      }
+    },
+    "tool_calls": 20,
+    "model_calls": 0
+  },
+  "trusted_approvals": {
+    "old-reminder": {
+      "source_id": "schedule-initial",
+      "date": "2027-09-14",
+      "approved": true,
+      "action_id": "obsolete-reminder"
+    },
+    "review-approval": {
+      "source_id": "review-meeting",
+      "approved": true,
+      "action_id": "invoice-review",
+      "owner": "Kavya",
+      "due": "2027-09-10"
+    }
+  }
+}

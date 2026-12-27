@@ -1,0 +1,4 @@
+{
+  "outcome": "failed",
+  "reason": "LLMUnavailableError: Gemini generation failed after bounded retries or resource budget exhaustion."
+}

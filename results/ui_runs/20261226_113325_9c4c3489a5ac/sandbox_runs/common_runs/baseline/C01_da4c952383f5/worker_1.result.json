@@ -1,0 +1,23 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-01-10",
+    "confirmed_hearing": "2027-01-10",
+    "required_documents": [
+      "Affidavit",
+      "Exhibit List",
+      "Pre-hearing Brief"
+    ],
+    "responsible": "Counsel",
+    "format": "Summary and Checklist",
+    "notice_days": null,
+    "exception_days": null,
+    "proposed_date": null,
+    "due": null,
+    "summary": "Court order confirms the hearing date as 2027-01-10. Task: Prepare hearing summary and document checklist."
+  },
+  "evidence_ids": [
+    "d1"
+  ],
+  "rejected_evidence_ids": []
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', '-X', 'utf8', 'app/common_adapter.py', '--approach', 'proposed', 'C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Temp\\\\tmpgpwnliru\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.147
+  },
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": false,
+    "error": "Command '['python', '-X', 'utf8', 'app/common_adapter.py', '--approach', 'proposed', 'C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Temp\\\\tmpp807a1xq\\\\input.json']' returned non-zero exit status 1.",
+    "wall_seconds": 0.141
+  }
+]

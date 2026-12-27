@@ -1,0 +1,9 @@
+{
+  "outcome": "success",
+  "facts": {
+    "responsible": "lawyer Priya",
+    "format": "numbered memo"
+  },
+  "evidence_ids": [],
+  "rejected_evidence_ids": []
+}

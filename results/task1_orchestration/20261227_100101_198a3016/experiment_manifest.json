@@ -1,0 +1,69 @@
+{
+  "hypothesis": "Controller preflight and recovery may reduce repeated reasoning; fixed routing may use fewer calls but fail to recover.",
+  "arms": {
+    "baseline": "single agent selects tools without controller prefetch",
+    "fixed": "fixed search/read preflight; no controller fallback",
+    "adaptive": "search/read preflight with permitted list fallback"
+  },
+  "cases": [
+    "C01",
+    "C02"
+  ],
+  "requested_model": "gemini-3.1-flash-lite",
+  "fallback_model": "",
+  "checker_timeout_seconds": 180,
+  "per_case_model_calls": 20,
+  "per_case_tool_calls": 40,
+  "rubric": {
+    "C01": {
+      "tools": [
+        "search_documents",
+        "read_document"
+      ],
+      "phase_sources": [
+        [
+          "intermediate_task",
+          "d1"
+        ],
+        [
+          "goal",
+          "d2"
+        ],
+        [
+          "goal",
+          "d3"
+        ]
+      ]
+    },
+    "C02": {
+      "tools": [
+        "search_documents",
+        "list_documents",
+        "read_document"
+      ],
+      "phase_sources": [
+        [
+          "goal",
+          "deadline"
+        ]
+      ]
+    }
+  },
+  "changed_component": "resource routing and automatic controller fallback",
+  "fixed_and_adaptive_completion_checks": "same proposed v2",
+  "baseline_completion_checks": "existing v2 baseline; baseline is not a pure ablation",
+  "definitions": {
+    "resource_precision_proxy": "relevant tool calls / observed calls; relevant failed search still counts as a relevant selection",
+    "phase_coverage": "required source reads in correct execution phase / required phase/source pairs",
+    "repeated_work": "repeated identical read/search/list after a successful call within one worker phase",
+    "plan_error_proxy": "validation rejections and dependency gate failures separately; not exhaustive semantic plan labels"
+  },
+  "hashes": {
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\experiments\\task1_orchestration.py": "555bb7aa4f2d6d2540789ed72f089df00cb4f762026c2c8082aa78406c695488",
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\experiments\\task1_adapter.py": "3782f7d4ca65cabbbe2b12af75331754de8ef0dd0866708205b77a4b90ad5c63",
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\app\\common_adapter_v2.py": "cb49aab084b6e5054cb3d60aee9e387d211021d50998be26bd4780282eb044bc",
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Agentic_AI_Data_230\\common\\check.py": "952d52f0f65468940e88511dff948d70a858f6660d894b0301a652e7d2df0f96",
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Agentic_AI_Data_230\\common\\cases.json": "2ba56e25dcee5000271e7ab26adbb94e6259658468638409c7f033e2ecb5e6a3",
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Agentic_AI_Data_230\\common\\expected.json": "21b8143f10768e0881793cde2cc1c85cd848451acbb08ee74e3f657d143d14d5"
+  }
+}

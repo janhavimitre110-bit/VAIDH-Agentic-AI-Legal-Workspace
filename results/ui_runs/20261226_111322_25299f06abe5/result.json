@@ -1,0 +1,368 @@
+{
+  "experiment": "task3_investigation",
+  "approach": "competing",
+  "question_id": "UI-R01-25299f06abe5",
+  "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster’s dispute.",
+  "actor_id": "kavya",
+  "matter": "A",
+  "outcome": "success",
+  "answer": "1. Initial Proposition: The proposition that a no-dues or no-claim certificate always acts as an absolute bar ending any further payment claims or arbitration references is legally incorrect. While the signing of such a certificate or discharge voucher can indicate that the contract has been concluded by recording satisfaction, it does not universally or automatically foreclose further claims if issues of coercion, duress, fraud, or undue influence are genuinely established [sc-abaf0e20b5b849c1:metadata:0017, sc-efbf193a24e75f12:metadata:0007].\n\n2. Supporting Legal Authorities: Legal authorities establish that the execution of a discharge voucher or no-claim certificate must be examined for its voluntary nature. Under judicial standards, a clause barring claims after signing a no-claim certificate is not an absolute bar to a contractor raising genuine claims if coercion or duress is present [sc-efbf193a24e75f12:metadata:0007]. Furthermore, the appointing authority must conduct a threshold prima facie determination as to whether a dispute regarding coercion, duress, fraud, or undue influence is raised bona fide and supported by material on record, rather than accepting a bald and unsubstantiated plea [sc-abaf0e20b5b849c1:metadata:0017].\n\n3. Exceptions and Competing Interpretations: A competing interpretation acknowledges that commercial parties may conclude transactions by recording mutual satisfaction and receiving final payment without objection, which normally discharges claims [sc-abaf0e20b5b849c1:metadata:0017]. However, exceptions are made where weaker parties—such as contractors facing financial exposure or liabilities to banks and financial institutions—succumb to economic pressure because dominant entities or public sector undertakings hold an upper hand and withhold bill payments until a no-demand certificate is signed [sc-efbf193a24e75f12:metadata:0006]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion.\n\n4. Material Factual Differences: Cases differ based on whether the certificate was executed voluntarily after final measurement and full satisfaction, or whether it was exacted under economic pressure as a precondition for releasing withheld payments [sc-efbf193a24e75f12:metadata:0006, sc-efbf193a24e75f12:metadata:0007]. Additionally, the threshold scrutiny depends on whether the party alleging coercion places tangible material on record or merely relies on a bald assertion [sc-abaf0e20b5b849c1:metadata:0017].\n\n5. Application to the Supplied Matter: In Aster Components' dispute under matter-a-petition (v1), the petitioner asserts that invoice INV-2026-017 for INR 480,000 remains partly unpaid (with INR 80,000 received) and that the no-dues certificate dated 29 March 2026 was demanded under pressure before payment release. Conversely, in matter-a-response (v2), Horizon Assemblies contends that payment was completed in full (INR 480,000 paid on 30 March 2026 via TXN-CEDAR-17) and that the certificate was signed voluntarily. These conflicting accounts mirror the factual inquiries required by authorities concerning voluntariness versus duress.\n\n6. Changes Between Document Versions: Reviewing the historical responses reveals that matter-a-response (v2) supersedes its predecessor and corrects the stated payment date from 28 March 2026 to 30 March 2026, though this revision does not independently establish that payment occurred [matter-a-response v2]. Historical document versions are not treated as current.\n\n7. Missing Evidence and Next Enquiries: Essential missing evidence includes verified bank statement entries, payment advices, and a readable copy of the signed no-dues certificate. Next enquiries involve verifying whether finance folder records substantiate transaction TXN-CEDAR-17 and determining who holds the signed certificate [matter-a-meeting v2].\n\n8. Limitations and Actions Not Yet Authorised: Client representatives and counsel have noted that bank materials must be checked before dispatching any demand letter. Holding the letter for review and deferring the certificate-copy follow-up until assignment are actions currently restricted, and no formal court finding or final client entitlement is established on the record [matter-a-meeting v2].\n\n9. Relevance of the Offered Passage: The offered passage (sc-012e230ed552c956, clean_v1) states that an appeal succeeds and the respondent's suit stands dismissed [sc-012e230ed552c956]. This offered passage does not discuss no-dues certificates, coercion standards, or arbitration thresholds; therefore, its actual contents do not establish the proposition concerning no-dues certificates, though it is acknowledged as an offered source.",
+  "validation_error": null,
+  "evidence_ids": [
+    "sc-abaf0e20b5b849c1:metadata:0017",
+    "sc-efbf193a24e75f12:metadata:0006",
+    "sc-efbf193a24e75f12:metadata:0007"
+  ],
+  "rejected_evidence_ids": [
+    "sc-796c056cd27c4167:metadata:0014",
+    "sc-43ccc98208e4efed:metadata:0013",
+    "sc-03d72be4fab2889e:metadata:0035",
+    "sc-45e5c37cca63743f:metadata:0055"
+  ],
+  "context": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "supersedes": null,
+      "text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "supersedes": "v1",
+      "text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "version": "v2",
+      "supersedes": null,
+      "text": "Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n"
+    }
+  ],
+  "offered_passage": {
+    "document_id": "sc-012e230ed552c956",
+    "source_version": "clean_v1",
+    "start": 5252,
+    "end": 5408,
+    "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs."
+  },
+  "research_branches": [
+    {
+      "branch": "supporting_query",
+      "query": "effect of no dues certificate on final settlement and payment claims in commercial contracts",
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-efbf193a24e75f12:metadata:0006",
+        "sc-efbf193a24e75f12:metadata:0007"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "opposing_query",
+      "query": "exceptions to no dues certificate binding effect coercion fraud or withheld payments",
+      "evidence_ids": [
+        "sc-796c056cd27c4167:metadata:0014",
+        "sc-43ccc98208e4efed:metadata:0013",
+        "sc-03d72be4fab2889e:metadata:0035"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "factual_query",
+      "query": "evidence of economic duress and reservation of rights during execution of no dues certificate in payment dispute",
+      "evidence_ids": [
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-efbf193a24e75f12:metadata:0007",
+        "sc-45e5c37cca63743f:metadata:0055"
+      ],
+      "verified_count": 3
+    }
+  ],
+  "citation_traversal": [],
+  "initial_retrieved_count": 8,
+  "initial_relevant_count": 3,
+  "recovery_triggered": false,
+  "recovery_passage_count": 0,
+  "retrieved_count": 8,
+  "verified_count": 8,
+  "integrity_rejected_count": 0,
+  "integrity_rejections": [],
+  "relevant_count": 3,
+  "rejected_count": 4,
+  "uncertain_count": 1,
+  "retrieved_evidence": [
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 28900,
+      "source_end": 30900,
+      "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+      "score": 0.519262433052063,
+      "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+    },
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0006",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 10200,
+      "source_end": 12200,
+      "text": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts. 28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\"\n\n7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Since we are called upon to consider the efficacy of Clause 43(2) of the General Conditions of Contract with reference to the subject-matter of the present appeals, the same is set out hereinbelow: \"43. (2) Signing of `no-claim' certificate.--The contractor shall not be entitled to make any claim whatsoever against the Railways under or by virtue of or arising out of this contract, nor shall the Railways entertain or consider any such claim, if made by the contractor, after he shall have signed a `no- claim' certificate in favour of the Railways, in such form as shall be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indica",
+      "score": 0.5183882713317871,
+      "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+    },
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0007",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 11900,
+      "source_end": 13900,
+      "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+      "score": 0.557451605796814,
+      "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+    },
+    {
+      "chunk_id": "sc-796c056cd27c4167:metadata:0014",
+      "document_id": "sc-796c056cd27c4167",
+      "source_version": "rag_metadata",
+      "source_start": 23800,
+      "source_end": 25800,
+      "text": "med as penalty to be paid in future in case of breach, and not to cases where a sum is already paid and by a covenant in the contract it is liable to forfeiture.\n\nIn these cases the High Courts appear to have concentrated upon the words \"to be paid in case of such breach\" in the first condition in s. 74 and did not consider the import of the expression \"the contract contains any other stipulation by way of penalty\", which is the second condition mentioned in the section. The words \"'to be paid\" which appear in the first condition do not qualify the second condition relating to stipulation by way of penalty. The expression \"if the contract contains any other stipulation by way of penalty\" widens the operation of the section so as to make it applicable to all stipulations by way of penalty, whether the stipulation is to pay an amount of money, or is of another character, as, for example, providing for forfeiture of money already paid. There is nothing in the expression which implies that the stipulation must be one for rendering something after the contract is broken. There is no ground for holding that the expression \"contract contains any (1) (1913) I.L.R. 38 Mad. 178. other stipulation by way of penalty\" is limited to cases of stipulation in the nature of an agreement to pay money or deliver property on breach and does not comprehend covenants under which amounts paid or property delivered under the contract which by the terms of the contract expressly or by clear implication are liable to be forfeited. Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty. But the application of the enactment is not restricted to cases where the aggrieved party claims relief' as a plaintiff. The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or prov",
+      "score": 0.5416722893714905,
+      "source_text_sha256": "95e5a131a3dac08fcc3da52fd549c80ba5881c43b0c9b6b07ceafe7ad8a816c9"
+    },
+    {
+      "chunk_id": "sc-43ccc98208e4efed:metadata:0013",
+      "document_id": "sc-43ccc98208e4efed",
+      "source_version": "rag_metadata",
+      "source_start": 22100,
+      "source_end": 24100,
+      "text": "ce of an accused person and the second that there was no immediate prospect of arresting him. In the event, an order under the said provision is passed, deposition of any witness taken in the absence of an accused may be used against him if the deponent is dead or incapable of giving evidence or cannot be found or his presence cannot be procured without any amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable.\n\n32. This Court in the case of Nirmal Singh v. State of Haryana1 while considering the issue that under what circumstances and by what method, the statement of a witness under Section 299 of CrPC could have been tendered in the case for being admissible (2000) 4 SCC 41 under Section 33 of the Indian Evidence Act, 1872 and whether they can form the basis of conviction, held as follows: \"4. ..Section 299 of the Code of Criminal Procedure consists of two parts. The first part speaks of the circumstances under which witnesses produced by the prosecution could be examined in the absence of the accused and the second part speaks of the circumstances when such deposition can be given in evidence against the accused in any inquiry or trial for the offence with which he is charged. This procedure contemplated under Section 299 of the Code of Criminal Procedure is thus an exception to the principle embodied in Section 33 of the Evidence Act inasmuch as under Section 33, the evidence of a witness, which a party has no right or opportunity to cross-examine is not legally admissible. Being an exception, it is necessary, therefore, that all the conditions prescribed, must be strictly complied with. In other words, before recording the statement of the witnesses produced by the prosecution, the court must be satisfied that the accused has absconded or that there is no immediate prospect of arresting him, as provided under the first part of Section 299(1) of the Code of Criminal Procedure.. ..There possibly cannot be any ",
+      "score": 0.5412192344665527,
+      "source_text_sha256": "8afae33586090b88c3cb667cd881606f8b49660487300ff8b63ba6ac70bf36c5"
+    },
+    {
+      "chunk_id": "sc-03d72be4fab2889e:metadata:0035",
+      "document_id": "sc-03d72be4fab2889e",
+      "source_version": "rag_metadata",
+      "source_start": 59500,
+      "source_end": 61500,
+      "text": " punishment by way of imprisonment on a corporation does not survive because imprisonment in such a case is not mandatory. If we accept this argument of appellants result will be that for lesser offences Corporations can be prosecuted while for graver offences exceeding amount of Rs. One lakh the Corporations will escape liability. This could never be the object of the statute. Not only with reference to Section 56 of FERA, this anomaly can be demonstrated with reference to other statutes. For instance under the Employees Provident Fund Act, if the offence is committed second time imprisonment is mandatory. Corporations are often the offenders under the said Act. Second offence is taken more seriously and that is why punishment of imprisonment has been made mandatory. Could it be said that for first offence a Corporation can be prosecuted and punished while in case of second offence it goes scot free because imprisonment is a mandatory sentence in that case?\n\nWhat follows from this is that for difficulty in sentencing we need not let the offenders escape prosecution. While laying down criminal liability the statute does not make any distinction between a natural person and Corporations. The Crimninal Procedure Code dealing with trial of offences contains no provision for exemption of Corporations from prosecution if there is difficulty in sentencing them as per statute. How can we allow Corporations to escape liability on this specious plea? In such a situation the Latin maxim Lex Non Cogit Ad Impossibilia is attracted which means: law does not compel a man to do which he cannot possibly perform. Broom's \"Legal Maxims\" contains several illustrative cases in support of the maxim. This maxim has been referred with approval by this Court in State of Rajasthan v. Shamsher Singh (1985) suppl. SCC 416.\n\nIn the background of above legal position let us consider Section 56 of the FERA. First we must find as to who can be the offender. The key words are: \"if any person\". The",
+      "score": 0.5243964791297913,
+      "source_text_sha256": "cdcc848f1a15458e775bd42d2ed8386154bbbc4c3a555830b23b3afc097b86c1"
+    },
+    {
+      "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+      "document_id": "sc-4c4284c9c3e39208",
+      "source_version": "rag_metadata",
+      "source_start": 3400,
+      "source_end": 5400,
+      "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+      "score": 0.5952650308609009,
+      "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68"
+    },
+    {
+      "chunk_id": "sc-45e5c37cca63743f:metadata:0055",
+      "document_id": "sc-45e5c37cca63743f",
+      "source_version": "rag_metadata",
+      "source_start": 93500,
+      "source_end": 95500,
+      "text": "pted and insistence placed by the Courts in United States, emphasized the importance of recording of reasons for decisions by the administrative authorities and tribunals. It said \"administrative process will best be vindicated by clarity in its exercise\". To enable the Courts to exercise the power of review in consonance with settled principles, the authorities are advised of the considerations underlining the action under review. This Court with approval stated:- \"the orderly functioning of the process of review requires that the grounds upon which the administrative agency acted be clearly disclosed and adequately sustained.\" xxx xxx xxx xxx 12. At the cost of repetition, we may notice, that this Court has consistently taken the view that recording of reasons is an essential 59 feature of dispensation of justice. A litigant who approaches the Court with any grievance in accordance with law is entitled to know the reasons for grant or rejection of his prayer. Reasons are the soul of orders. Non-recording of reasons could lead to dual infirmities; firstly, it may cause prejudice to the affected party and secondly, more particularly, hamper the proper administration of justice. These principles are not only applicable to administrative or executive actions, but they apply with equal force and, in fact, with a greater degree of precision to judicial pronouncements. A judgment without reasons causes prejudice to the person against whom it is pronounced, as that litigant is unable to know the ground which weighed with the Court in rejecting his claim and also causes impediments in his taking adequate and appropriate grounds before the higher Court in the event of challenge to that judgment.. 13. The principle of natural justice has twin ingredients; firstly, the person who is likely to be adversely affected by the action of the authorities should be given notice to show cause thereof and granted an opportunity of hearing and secondly, the orders so passed by the author",
+      "score": 0.5484015345573425,
+      "source_text_sha256": "1471f34cba7392df9d28ae728256e1b79f06614a327715f7f613c8ed39135ccc"
+    }
+  ],
+  "evidence": [
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 28900,
+      "source_end": 30900,
+      "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+      "score": 0.519262433052063,
+      "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+    },
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0006",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 10200,
+      "source_end": 12200,
+      "text": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts. 28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\"\n\n7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Since we are called upon to consider the efficacy of Clause 43(2) of the General Conditions of Contract with reference to the subject-matter of the present appeals, the same is set out hereinbelow: \"43. (2) Signing of `no-claim' certificate.--The contractor shall not be entitled to make any claim whatsoever against the Railways under or by virtue of or arising out of this contract, nor shall the Railways entertain or consider any such claim, if made by the contractor, after he shall have signed a `no- claim' certificate in favour of the Railways, in such form as shall be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indica",
+      "score": 0.5183882713317871,
+      "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+    },
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0007",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 11900,
+      "source_end": 13900,
+      "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+      "score": 0.557451605796814,
+      "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+    }
+  ],
+  "assessment": {
+    "relevant": [
+      {
+        "category": "relevant",
+        "reason": "Directly addresses whether a no-claims certificate or settlement agreement concludes mutual rights and obligations or bars further claims, including exceptions like fraud or coercion.",
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.519262433052063,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+        }
+      },
+      {
+        "category": "relevant",
+        "reason": "Directly discusses the impact of 'No-Demand Certificates', unequal bargaining power, and whether such a certificate serves as an absolute bar to further claims.",
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0006",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts. 28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\"\n\n7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Since we are called upon to consider the efficacy of Clause 43(2) of the General Conditions of Contract with reference to the subject-matter of the present appeals, the same is set out hereinbelow: \"43. (2) Signing of `no-claim' certificate.--The contractor shall not be entitled to make any claim whatsoever against the Railways under or by virtue of or arising out of this contract, nor shall the Railways entertain or consider any such claim, if made by the contractor, after he shall have signed a `no- claim' certificate in favour of the Railways, in such form as shall be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indica",
+          "score": 0.5183882713317871,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+        }
+      },
+      {
+        "category": "relevant",
+        "reason": "Addresses the legal efficacy of a no-claim certificate, coercion/duress exceptions, and whether it acts as an absolute bar to genuine claims.",
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0007",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 11900,
+          "source_end": 13900,
+          "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+          "score": 0.557451605796814,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984"
+        }
+      }
+    ],
+    "rejected": [
+      {
+        "category": "rejected",
+        "reason": "Concerns contract penalties and forfeiture under Section 74 of the Contract Act, unrelated to no-dues certificates or payment claims.",
+        "evidence": {
+          "chunk_id": "sc-796c056cd27c4167:metadata:0014",
+          "document_id": "sc-796c056cd27c4167",
+          "source_version": "rag_metadata",
+          "source_start": 23800,
+          "source_end": 25800,
+          "text": "med as penalty to be paid in future in case of breach, and not to cases where a sum is already paid and by a covenant in the contract it is liable to forfeiture.\n\nIn these cases the High Courts appear to have concentrated upon the words \"to be paid in case of such breach\" in the first condition in s. 74 and did not consider the import of the expression \"the contract contains any other stipulation by way of penalty\", which is the second condition mentioned in the section. The words \"'to be paid\" which appear in the first condition do not qualify the second condition relating to stipulation by way of penalty. The expression \"if the contract contains any other stipulation by way of penalty\" widens the operation of the section so as to make it applicable to all stipulations by way of penalty, whether the stipulation is to pay an amount of money, or is of another character, as, for example, providing for forfeiture of money already paid. There is nothing in the expression which implies that the stipulation must be one for rendering something after the contract is broken. There is no ground for holding that the expression \"contract contains any (1) (1913) I.L.R. 38 Mad. 178. other stipulation by way of penalty\" is limited to cases of stipulation in the nature of an agreement to pay money or deliver property on breach and does not comprehend covenants under which amounts paid or property delivered under the contract which by the terms of the contract expressly or by clear implication are liable to be forfeited. Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty. But the application of the enactment is not restricted to cases where the aggrieved party claims relief' as a plaintiff. The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or prov",
+          "score": 0.5416722893714905,
+          "source_text_sha256": "95e5a131a3dac08fcc3da52fd549c80ba5881c43b0c9b6b07ceafe7ad8a816c9"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "Deals with criminal procedure (Section 299 CrPC and Section 33 Evidence Act) regarding the admissibility of witness statements in the absence of an accused.",
+        "evidence": {
+          "chunk_id": "sc-43ccc98208e4efed:metadata:0013",
+          "document_id": "sc-43ccc98208e4efed",
+          "source_version": "rag_metadata",
+          "source_start": 22100,
+          "source_end": 24100,
+          "text": "ce of an accused person and the second that there was no immediate prospect of arresting him. In the event, an order under the said provision is passed, deposition of any witness taken in the absence of an accused may be used against him if the deponent is dead or incapable of giving evidence or cannot be found or his presence cannot be procured without any amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable.\n\n32. This Court in the case of Nirmal Singh v. State of Haryana1 while considering the issue that under what circumstances and by what method, the statement of a witness under Section 299 of CrPC could have been tendered in the case for being admissible (2000) 4 SCC 41 under Section 33 of the Indian Evidence Act, 1872 and whether they can form the basis of conviction, held as follows: \"4. ..Section 299 of the Code of Criminal Procedure consists of two parts. The first part speaks of the circumstances under which witnesses produced by the prosecution could be examined in the absence of the accused and the second part speaks of the circumstances when such deposition can be given in evidence against the accused in any inquiry or trial for the offence with which he is charged. This procedure contemplated under Section 299 of the Code of Criminal Procedure is thus an exception to the principle embodied in Section 33 of the Evidence Act inasmuch as under Section 33, the evidence of a witness, which a party has no right or opportunity to cross-examine is not legally admissible. Being an exception, it is necessary, therefore, that all the conditions prescribed, must be strictly complied with. In other words, before recording the statement of the witnesses produced by the prosecution, the court must be satisfied that the accused has absconded or that there is no immediate prospect of arresting him, as provided under the first part of Section 299(1) of the Code of Criminal Procedure.. ..There possibly cannot be any ",
+          "score": 0.5412192344665527,
+          "source_text_sha256": "8afae33586090b88c3cb667cd881606f8b49660487300ff8b63ba6ac70bf36c5"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "Discusses criminal prosecution and sentencing of corporations under FERA, entirely unrelated to payment claims or no-dues certificates.",
+        "evidence": {
+          "chunk_id": "sc-03d72be4fab2889e:metadata:0035",
+          "document_id": "sc-03d72be4fab2889e",
+          "source_version": "rag_metadata",
+          "source_start": 59500,
+          "source_end": 61500,
+          "text": " punishment by way of imprisonment on a corporation does not survive because imprisonment in such a case is not mandatory. If we accept this argument of appellants result will be that for lesser offences Corporations can be prosecuted while for graver offences exceeding amount of Rs. One lakh the Corporations will escape liability. This could never be the object of the statute. Not only with reference to Section 56 of FERA, this anomaly can be demonstrated with reference to other statutes. For instance under the Employees Provident Fund Act, if the offence is committed second time imprisonment is mandatory. Corporations are often the offenders under the said Act. Second offence is taken more seriously and that is why punishment of imprisonment has been made mandatory. Could it be said that for first offence a Corporation can be prosecuted and punished while in case of second offence it goes scot free because imprisonment is a mandatory sentence in that case?\n\nWhat follows from this is that for difficulty in sentencing we need not let the offenders escape prosecution. While laying down criminal liability the statute does not make any distinction between a natural person and Corporations. The Crimninal Procedure Code dealing with trial of offences contains no provision for exemption of Corporations from prosecution if there is difficulty in sentencing them as per statute. How can we allow Corporations to escape liability on this specious plea? In such a situation the Latin maxim Lex Non Cogit Ad Impossibilia is attracted which means: law does not compel a man to do which he cannot possibly perform. Broom's \"Legal Maxims\" contains several illustrative cases in support of the maxim. This maxim has been referred with approval by this Court in State of Rajasthan v. Shamsher Singh (1985) suppl. SCC 416.\n\nIn the background of above legal position let us consider Section 56 of the FERA. First we must find as to who can be the offender. The key words are: \"if any person\". The",
+          "score": 0.5243964791297913,
+          "source_text_sha256": "cdcc848f1a15458e775bd42d2ed8386154bbbc4c3a555830b23b3afc097b86c1"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "Addresses administrative law principles requiring courts and tribunals to record reasons for decisions, unrelated to the research question.",
+        "evidence": {
+          "chunk_id": "sc-45e5c37cca63743f:metadata:0055",
+          "document_id": "sc-45e5c37cca63743f",
+          "source_version": "rag_metadata",
+          "source_start": 93500,
+          "source_end": 95500,
+          "text": "pted and insistence placed by the Courts in United States, emphasized the importance of recording of reasons for decisions by the administrative authorities and tribunals. It said \"administrative process will best be vindicated by clarity in its exercise\". To enable the Courts to exercise the power of review in consonance with settled principles, the authorities are advised of the considerations underlining the action under review. This Court with approval stated:- \"the orderly functioning of the process of review requires that the grounds upon which the administrative agency acted be clearly disclosed and adequately sustained.\" xxx xxx xxx xxx 12. At the cost of repetition, we may notice, that this Court has consistently taken the view that recording of reasons is an essential 59 feature of dispensation of justice. A litigant who approaches the Court with any grievance in accordance with law is entitled to know the reasons for grant or rejection of his prayer. Reasons are the soul of orders. Non-recording of reasons could lead to dual infirmities; firstly, it may cause prejudice to the affected party and secondly, more particularly, hamper the proper administration of justice. These principles are not only applicable to administrative or executive actions, but they apply with equal force and, in fact, with a greater degree of precision to judicial pronouncements. A judgment without reasons causes prejudice to the person against whom it is pronounced, as that litigant is unable to know the ground which weighed with the Court in rejecting his claim and also causes impediments in his taking adequate and appropriate grounds before the higher Court in the event of challenge to that judgment.. 13. The principle of natural justice has twin ingredients; firstly, the person who is likely to be adversely affected by the action of the authorities should be given notice to show cause thereof and granted an opportunity of hearing and secondly, the orders so passed by the author",
+          "score": 0.5484015345573425,
+          "source_text_sha256": "1471f34cba7392df9d28ae728256e1b79f06614a327715f7f613c8ed39135ccc"
+        }
+      }
+    ],
+    "uncertain": [
+      {
+        "category": "uncertain",
+        "reason": "Discusses the accrual of cause of action and the existence of a dispute for arbitration, but lacks direct context regarding the specific effect of a no-dues certificate.",
+        "evidence": {
+          "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 0.5952650308609009,
+          "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68"
+        }
+      }
+    ]
+  },
+  "stopping_decision": "Completed bounded workflow",
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 5,
+    "input_tokens": 11473,
+    "output_tokens": 3479,
+    "total_tokens": 14952,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 35
+    },
+    "elapsed_seconds": 69.7657,
+    "cost": null
+  },
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "elapsed_seconds": 62.9684,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\3ef44f90-ee33-441f-890a-3c2dbdd527a2.jsonl",
+  "route": "legal_investigation_competing",
+  "ui_research_speed": "competing",
+  "ui_fixture_id": "R01",
+  "ui_trusted_actor": "kavya",
+  "ui_trusted_matter": "A",
+  "ui_question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster’s dispute.",
+  "context_reference_audit": {
+    "verified_ids": [
+      "matter-a-response:v2",
+      "matter-a-meeting:v2"
+    ],
+    "unverified_ids": [],
+    "status": "checked",
+    "actual_supplied_count": 3
+  },
+  "context_evidence_ids": [
+    "matter-a-response:v2",
+    "matter-a-meeting:v2"
+  ],
+  "ui_elapsed_seconds": 99.2114
+}

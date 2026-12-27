@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C05_25d1abe40748\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C05_25d1abe40748\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C05_25d1abe40748\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist.",
+  "policy": "version_aware",
+  "context_mode": "compact",
+  "stop_on_timeout": false,
+  "recovering": false
+}

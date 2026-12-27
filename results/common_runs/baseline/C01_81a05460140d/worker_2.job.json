@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C01_81a05460140d\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C01_81a05460140d\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C01_81a05460140d\\worker_2.result.json",
+  "phase": "goal",
+  "goal": "Prepare a hearing summary and client document checklist independently; incorporate the latest confirmed date.",
+  "approach": "baseline",
+  "stop_on_timeout": false,
+  "recovering": false
+}

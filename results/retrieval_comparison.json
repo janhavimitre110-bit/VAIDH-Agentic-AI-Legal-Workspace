@@ -1,0 +1,162 @@
+{
+  "experiment": "retrieval_comparison",
+  "top_k": 5,
+  "warm_up": true,
+  "results": [
+    {
+      "question": "What remedies are available for breach of contract?",
+      "strategy": "keyword",
+      "elapsed_seconds": 1.1346,
+      "retrieved_passages": 5,
+      "unique_documents": 5,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-796c056cd27c4167:plain:0011",
+        "sc-26aa2adfaf277f30:plain:0006",
+        "sc-3b7650ffed923dad:plain:0024",
+        "sc-a2ed0c333c005b26:plain:0024",
+        "sc-7e4e483983b04ca5:plain:0006"
+      ]
+    },
+    {
+      "question": "What remedies are available for breach of contract?",
+      "strategy": "plain",
+      "elapsed_seconds": 0.4009,
+      "retrieved_passages": 5,
+      "unique_documents": 3,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-2438a5933b0f5db1:plain:0034",
+        "sc-796c056cd27c4167:plain:0011",
+        "sc-a2ed0c333c005b26:plain:0022",
+        "sc-2438a5933b0f5db1:plain:0035",
+        "sc-a2ed0c333c005b26:plain:0032"
+      ]
+    },
+    {
+      "question": "What remedies are available for breach of contract?",
+      "strategy": "metadata",
+      "elapsed_seconds": 0.3799,
+      "retrieved_passages": 5,
+      "unique_documents": 3,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-796c056cd27c4167:metadata:0011",
+        "sc-796c056cd27c4167:metadata:0012",
+        "sc-2438a5933b0f5db1:metadata:0034",
+        "sc-2438a5933b0f5db1:metadata:0051",
+        "sc-26aa2adfaf277f30:metadata:0006"
+      ]
+    },
+    {
+      "question": "When can a no-dues certificate prevent arbitration?",
+      "strategy": "keyword",
+      "elapsed_seconds": 0.7075,
+      "retrieved_passages": 5,
+      "unique_documents": 2,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-bc16a238af94de98:plain:0002",
+        "sc-bc16a238af94de98:plain:0001",
+        "sc-1efc9b85b708eafe:plain:0029",
+        "sc-1efc9b85b708eafe:plain:0031",
+        "sc-bc16a238af94de98:plain:0003"
+      ]
+    },
+    {
+      "question": "When can a no-dues certificate prevent arbitration?",
+      "strategy": "plain",
+      "elapsed_seconds": 0.4221,
+      "retrieved_passages": 5,
+      "unique_documents": 3,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-efbf193a24e75f12:plain:0006",
+        "sc-abaf0e20b5b849c1:plain:0017",
+        "sc-efbf193a24e75f12:plain:0008",
+        "sc-ab2a746e4d3deaf9:plain:0015",
+        "sc-ab2a746e4d3deaf9:plain:0028"
+      ]
+    },
+    {
+      "question": "When can a no-dues certificate prevent arbitration?",
+      "strategy": "metadata",
+      "elapsed_seconds": 0.3116,
+      "retrieved_passages": 5,
+      "unique_documents": 3,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-ab2a746e4d3deaf9:metadata:0028",
+        "sc-abaf0e20b5b849c1:metadata:0028",
+        "sc-ab2a746e4d3deaf9:metadata:0027"
+      ]
+    },
+    {
+      "question": "When can a court award liquidated damages?",
+      "strategy": "keyword",
+      "elapsed_seconds": 0.6888,
+      "retrieved_passages": 5,
+      "unique_documents": 2,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-bc16a238af94de98:plain:0002",
+        "sc-1efc9b85b708eafe:plain:0029",
+        "sc-bc16a238af94de98:plain:0001",
+        "sc-1efc9b85b708eafe:plain:0010",
+        "sc-bc16a238af94de98:plain:0003"
+      ]
+    },
+    {
+      "question": "When can a court award liquidated damages?",
+      "strategy": "plain",
+      "elapsed_seconds": 0.732,
+      "retrieved_passages": 5,
+      "unique_documents": 3,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-a2ed0c333c005b26:plain:0033",
+        "sc-2438a5933b0f5db1:plain:0056",
+        "sc-2438a5933b0f5db1:plain:0051",
+        "sc-a2ed0c333c005b26:plain:0029",
+        "sc-7e4e483983b04ca5:plain:0007"
+      ]
+    },
+    {
+      "question": "When can a court award liquidated damages?",
+      "strategy": "metadata",
+      "elapsed_seconds": 0.2854,
+      "retrieved_passages": 5,
+      "unique_documents": 4,
+      "verified_passages": 5,
+      "evidence_ids": [
+        "sc-2438a5933b0f5db1:metadata:0032",
+        "sc-2438a5933b0f5db1:metadata:0030",
+        "sc-796c056cd27c4167:metadata:0010",
+        "sc-d23901aaee6e01cd:metadata:0001",
+        "sc-26aa2adfaf277f30:metadata:0006"
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "strategy": "keyword",
+      "average_seconds": 0.8436,
+      "average_unique_documents": 3,
+      "total_verified_passages": 15
+    },
+    {
+      "strategy": "plain",
+      "average_seconds": 0.5183,
+      "average_unique_documents": 3,
+      "total_verified_passages": 15
+    },
+    {
+      "strategy": "metadata",
+      "average_seconds": 0.3256,
+      "average_unique_documents": 3.33,
+      "total_verified_passages": 15
+    }
+  ]
+}

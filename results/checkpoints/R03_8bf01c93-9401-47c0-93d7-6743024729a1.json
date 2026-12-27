@@ -1,0 +1,26 @@
+{
+  "question_id": "R03",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "task_routing",
+  "details": {
+    "outcome": "failed",
+    "error_type": "LLMUnavailableError",
+    "status_code": null,
+    "retryable": true
+  },
+  "usage": {
+    "model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 20,
+      "tool_calls": 40
+    },
+    "elapsed_seconds": 0.6471,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\8bf01c93-9401-47c0-93d7-6743024729a1.jsonl"
+}

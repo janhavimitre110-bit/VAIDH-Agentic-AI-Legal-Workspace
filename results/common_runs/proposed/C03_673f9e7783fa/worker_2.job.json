@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C03_673f9e7783fa\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C03_673f9e7783fa\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C03_673f9e7783fa\\worker_2.result.json",
+  "phase": "session",
+  "goal": "",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

@@ -1,0 +1,10 @@
+{
+  "outcome": "abstained",
+  "facts": {
+    "hearing": "2027-01-10"
+  },
+  "evidence_ids": [
+    "d1"
+  ],
+  "rejected_evidence_ids": []
+}

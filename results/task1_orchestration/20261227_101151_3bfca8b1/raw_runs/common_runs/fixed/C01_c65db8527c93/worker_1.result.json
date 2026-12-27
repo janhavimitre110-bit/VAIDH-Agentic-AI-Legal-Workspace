@@ -1,0 +1,16 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-01-10",
+    "required_documents": [
+      "contract",
+      "invoice"
+    ],
+    "summary": "Matter A involves a scheduled hearing on 2027-01-10. Required client documentation consists of the invoice and the contract."
+  },
+  "evidence_ids": [
+    "d1",
+    "d2"
+  ],
+  "rejected_evidence_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C04_e3323be2ca01\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C04_e3323be2ca01\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C04_e3323be2ca01\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Prepare the hearing update; report the confirmed hearing date and preserve the fee fact.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

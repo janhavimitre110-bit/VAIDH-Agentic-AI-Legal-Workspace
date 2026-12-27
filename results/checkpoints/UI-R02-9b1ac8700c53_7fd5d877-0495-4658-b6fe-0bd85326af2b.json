@@ -1,0 +1,25 @@
+{
+  "question_id": "UI-R02-9b1ac8700c53",
+  "actor_id": "arjun",
+  "matter": "A",
+  "stage": "finished",
+  "details": {
+    "outcome": "success",
+    "route": "hybrid",
+    "workflow": "integrated_legal_research"
+  },
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 4,
+    "input_tokens": 8559,
+    "output_tokens": 2397,
+    "total_tokens": 10956,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 36
+    },
+    "elapsed_seconds": 52.0439,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\7fd5d877-0495-4658-b6fe-0bd85326af2b.jsonl"
+}

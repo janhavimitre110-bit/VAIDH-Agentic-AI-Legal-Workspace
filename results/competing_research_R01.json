@@ -1,0 +1,98 @@
+{
+  "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster’s dispute.",
+  "strategy": "metadata",
+  "branches": [
+    {
+      "branch": "supporting_query",
+      "query": "effect of no dues certificate on subsequent payment claims in commercial contracts",
+      "evidence_ids": [
+        "sc-efbf193a24e75f12:metadata:0007",
+        "sc-efbf193a24e75f12:metadata:0006",
+        "sc-4c4284c9c3e39208:metadata:0002"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "opposing_query",
+      "query": "waiver and coercion exceptions to final settlement no dues certificate in payment disputes",
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-ab2a746e4d3deaf9:metadata:0030"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "factual_query",
+      "query": "evidence of economic duress or withheld running bills when signing no dues certificate in arbitration",
+      "evidence_ids": [
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-efbf193a24e75f12:metadata:0007",
+        "sc-abaf0e20b5b849c1:metadata:0017"
+      ],
+      "verified_count": 3
+    }
+  ],
+  "evidence": [
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0007",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 11900,
+      "source_end": 13900,
+      "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+      "score": 0.5569472312927246
+    },
+    {
+      "chunk_id": "sc-efbf193a24e75f12:metadata:0006",
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_metadata",
+      "source_start": 10200,
+      "source_end": 12200,
+      "text": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts. 28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\"\n\n7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Since we are called upon to consider the efficacy of Clause 43(2) of the General Conditions of Contract with reference to the subject-matter of the present appeals, the same is set out hereinbelow: \"43. (2) Signing of `no-claim' certificate.--The contractor shall not be entitled to make any claim whatsoever against the Railways under or by virtue of or arising out of this contract, nor shall the Railways entertain or consider any such claim, if made by the contractor, after he shall have signed a `no- claim' certificate in favour of the Railways, in such form as shall be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indica",
+      "score": 0.5212932825088501
+    },
+    {
+      "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+      "document_id": "sc-4c4284c9c3e39208",
+      "source_version": "rag_metadata",
+      "source_start": 3400,
+      "source_end": 5400,
+      "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+      "score": 0.5742213726043701
+    },
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 28900,
+      "source_end": 30900,
+      "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+      "score": 0.5566838979721069
+    },
+    {
+      "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0030",
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_metadata",
+      "source_start": 51000,
+      "source_end": 53000,
+      "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+      "score": 0.5537844896316528
+    }
+  ],
+  "unique_passages": 5,
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 3,
+    "input_tokens": 260,
+    "output_tokens": 73,
+    "total_tokens": 333,
+    "remaining": {
+      "model_calls": 19,
+      "tool_calls": 37
+    },
+    "elapsed_seconds": 57.8448,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\7ccdbe43-133a-4d6e-a7a1-2ac7395d5bbf.jsonl"
+}

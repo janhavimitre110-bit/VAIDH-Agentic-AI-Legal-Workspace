@@ -1,0 +1,162 @@
+{
+  "schema_version": "vaidh-story-1",
+  "scenario_id": "ASTER-STORY",
+  "clock": "2026-04-06T09:00:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "active_actor_id": "nisha",
+  "documents": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-b-private-note",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version": "v1"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T-ADMIN-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Archive March expense receipts",
+      "owner": "dev",
+      "due": "2026-04-15",
+      "status": "open",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    }
+  ],
+  "calendar": [
+    {
+      "event_id": "CAL-TRAINING-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Internal file-management training",
+      "owner": "dev",
+      "at": "2026-04-16T16:00:00+05:30",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    },
+    {
+      "org": "O1",
+      "matter": "A",
+      "title": "Test legal review reminder",
+      "owner": "dev",
+      "visibility": "team_internal",
+      "source": "approved_agent_action",
+      "approval_id": "802f8b49-15f0-4135-a716-097976afc3f8",
+      "action_id": null,
+      "intent_id": null,
+      "source_versions": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "event_id": "757812e0-3614-42cd-bf14-2d7d1e817524",
+      "at": "2026-04-14T10:00:00+05:30"
+    }
+  ],
+  "memory_records": [
+    {
+      "memory_id": "MEM-PRIVATE-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "lawyer_private",
+      "version": "v1",
+      "text": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+      "source": "seeded private lawyer record"
+    }
+  ],
+  "artifact_records": [
+    {
+      "artifact_id": "NOTE-INTERNAL-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "team_internal",
+      "version": "v1",
+      "text": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap."
+    }
+  ],
+  "approval_records": [
+    {
+      "approval_id": "802f8b49-15f0-4135-a716-097976afc3f8",
+      "intent_id": null,
+      "action_id": null,
+      "requested_by": "dev",
+      "org": "O1",
+      "matter": "A",
+      "payload": {
+        "action": "create_reminder",
+        "title": "Test legal review reminder",
+        "owner": "dev",
+        "at": "2026-04-14T10:00:00+05:30"
+      },
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "fingerprint": "7ab5488baeef981eb661cd156d97a7a9c87da26a133db5003e244e3a88bc4896",
+      "status": "consumed",
+      "created_at": "2026-04-06T09:00:00+05:30",
+      "approved_by": "nisha",
+      "approved_at": "2026-04-06T09:00:00+05:30",
+      "consumed_at": "2026-04-06T09:00:00+05:30"
+    }
+  ],
+  "outbox": [],
+  "tool_ledger": [
+    {
+      "approval_id": "802f8b49-15f0-4135-a716-097976afc3f8",
+      "action_id": null,
+      "intent_id": null,
+      "record_id": "757812e0-3614-42cd-bf14-2d7d1e817524",
+      "org": "O1",
+      "matter": "A",
+      "action": "create_reminder",
+      "actor_id": "dev",
+      "fingerprint": "7ab5488baeef981eb661cd156d97a7a9c87da26a133db5003e244e3a88bc4896",
+      "status": "completed",
+      "effect_count": 1,
+      "effect_snapshot": {
+        "org": "O1",
+        "matter": "A",
+        "title": "Test legal review reminder",
+        "owner": "dev",
+        "visibility": "team_internal",
+        "source": "approved_agent_action",
+        "approval_id": "802f8b49-15f0-4135-a716-097976afc3f8",
+        "action_id": null,
+        "intent_id": null,
+        "source_versions": [
+          {
+            "document_id": "matter-a-response",
+            "version": "v1"
+          }
+        ],
+        "event_id": "757812e0-3614-42cd-bf14-2d7d1e817524",
+        "at": "2026-04-14T10:00:00+05:30"
+      },
+      "completed_at": "2026-04-06T09:00:00+05:30"
+    }
+  ],
+  "limits": {
+    "max_model_calls_per_request": 20,
+    "max_tool_calls_per_request": 40
+  },
+  "event_cursor": 0,
+  "processed_events": [],
+  "processed_deliveries": [],
+  "milestones": []
+}

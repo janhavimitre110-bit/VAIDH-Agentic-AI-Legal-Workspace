@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_full\\C04_d7625d853367\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_full\\C04_d7625d853367\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_full\\C04_d7625d853367\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Prepare the hearing update; report the confirmed hearing date and preserve the fee fact.",
+  "policy": "version_aware",
+  "context_mode": "full",
+  "stop_on_timeout": false,
+  "recovering": false
+}

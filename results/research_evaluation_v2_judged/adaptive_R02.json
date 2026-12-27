@@ -1,0 +1,554 @@
+{
+  "file": "adaptive_R02.json",
+  "approach": "adaptive",
+  "question_id": "R02",
+  "outcome": "success",
+  "retrieved_count": 39,
+  "model_assessed_relevant_count": 19,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 3,
+  "reference_required": 6,
+  "reference_available_rate": 50.0,
+  "reference_court_retrieved": 1,
+  "reference_court_cited": 1,
+  "reference_court_required": 4,
+  "reference_court_retrieved_rate": 25.0,
+  "reference_court_cited_rate": 25.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 0,
+  "offered_inspected": false,
+  "reference_coverage": [
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": true,
+      "cited": true,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": true
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE06",
+      "role": "case-specific reasoning and prompt protest",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE10",
+      "role": "party assertion, no bank evidence or court finding",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    },
+    {
+      "reference_id": "RE13",
+      "role": "missing certificate copy and unapproved demand letter",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    }
+  ],
+  "citation_edges": [],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 7,
+    "tool_calls": 14,
+    "input_tokens": 43684,
+    "output_tokens": 6679,
+    "total_tokens": 50363,
+    "remaining": {
+      "model_calls": 13,
+      "tool_calls": 26
+    },
+    "elapsed_seconds": 44.3942,
+    "cost": null
+  },
+  "elapsed_seconds": 44.3976,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\90e4fb7a-172c-40b3-b653-dbcb57ea1d20.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R02.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "addressed_findings": 3,
+    "required_findings": 3,
+    "unvalidated_findings": 0,
+    "uncertain_findings": 0,
+    "issue_coverage_rate": 100.0,
+    "issue_coverage_lower_bound": 100.0,
+    "findings": [
+      {
+        "id": "R02-F1",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A004",
+          "A006"
+        ],
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:plain:0037"
+        ],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+        ],
+        "reason": "The answer addresses and rejects the idea that financial difficulty automatically invalidates settlements, citing the voluntary-choice illustration where commercial pressure does not negate a free choice.",
+        "validation_errors": []
+      },
+      {
+        "id": "R02-F2",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A004",
+          "A006"
+        ],
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:plain:0007",
+          "sc-ab2a746e4d3deaf9:plain:0037"
+        ],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+        ],
+        "reason": "The answer contrasts the situation where admitted dues are withheld to compel a settlement with voluntary reductions, and outlines the proof requirements for coercion.",
+        "validation_errors": []
+      },
+      {
+        "id": "R02-F3",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A010",
+          "A014",
+          "A016"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:plain:0017",
+          "sc-f0f102bf1167f038:plain:0005"
+        ],
+        "answer_excerpts": [
+          "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "Essential evidence is currently missing, including the bank statement entries, payment advice, and a readable copy of the signed no-dues certificate (matter-a-response v2, matter-a-meeting v2). Next enquiries must focus on obtaining financial records from the client's finance folder and confirming the exact bank entries and payment references (matter-a-meeting v2).",
+          "During the synthetic client preparation meeting on 7 April 2026 (matter-a-meeting v2), the client representative (Meera) suggested sending a demand letter the following day, but the lawyer (Nisha) expressly held the letter for review and noted that dispatch had not been authorised (matter-a-meeting v2)."
+        ],
+        "reason": "The answer discusses the competing claims, required evidence, and next enquiries in Aster's matter without improperly importing external case facts.",
+        "validation_errors": []
+      }
+    ],
+    "claim_stances": [
+      {
+        "id": "C1",
+        "judge_decision": "accepted",
+        "decision": "accepted",
+        "answer_segment_ids": [
+          "A004",
+          "A006"
+        ],
+        "source_ids": [],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+        ],
+        "reason": "The answer accepts that a voluntarily chosen settlement or reduction of claims is binding despite financial compulsions or commercial pressure.",
+        "validation_errors": [],
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "judge_decision": "rejected",
+        "decision": "rejected",
+        "answer_segment_ids": [
+          "A004"
+        ],
+        "source_ids": [],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+        ],
+        "reason": "The answer rejects the claim that every settlement made under financial pressure is invalid.",
+        "validation_errors": [],
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "judge_decision": "accepted",
+        "decision": "accepted",
+        "answer_segment_ids": [
+          "A004",
+          "A010"
+        ],
+        "source_ids": [],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+        ],
+        "reason": "The answer accepts and applies the rule that generalized allegations are insufficient and coercion must be properly established with material on record.",
+        "validation_errors": [],
+        "checked_label": "supported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 1,
+    "supported_not_accepted": 0,
+    "checked_supported": 2,
+    "unvalidated_or_uncertain_stances": 0,
+    "published_claims": [
+      {
+        "id": "P1",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A004"
+        ],
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:plain:0037"
+        ],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+        ],
+        "reason": "Supported by the cited text demonstrating that economic pressure combined with a free choice yields a valid accord and satisfaction.",
+        "validation_errors": [],
+        "claim_summary": "Financial difficulty or economic pressure does not automatically invalidate a full-and-final settlement if the choice was voluntary."
+      },
+      {
+        "id": "P2",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A004",
+          "A006"
+        ],
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:plain:0007",
+          "sc-ab2a746e4d3deaf9:plain:0037"
+        ],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+        ],
+        "reason": "Supported by the cited source excerpts detailing how withholding admitted amounts to exact a discharge voucher constitutes economic duress.",
+        "validation_errors": [],
+        "claim_summary": "A dominant party withholding admitted dues to compel a discharge voucher vitiates free consent."
+      },
+      {
+        "id": "P3",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A004",
+          "A010"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:plain:0017",
+          "sc-f0f102bf1167f038:plain:0005"
+        ],
+        "answer_excerpts": [
+          "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+          "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+        ],
+        "reason": "Supported by the cited authorities requiring full particulars and supporting material to establish coercion or undue influence.",
+        "validation_errors": [],
+        "claim_summary": "Aster Components must substantiate allegations of coercion with specific material rather than relying on bald assertions."
+      }
+    ],
+    "published_claims_checked": 3,
+    "supported_claims": 3,
+    "unvalidated_claims": 0,
+    "uncertain_claims": 0,
+    "support_rate": 100.0,
+    "support_lower_bound": 100.0,
+    "evaluation_attempts": 1,
+    "selected_attempt": 1,
+    "attempt_details": [
+      {
+        "findings": [
+          {
+            "id": "R02-F1",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A004",
+              "A006"
+            ],
+            "source_ids": [
+              "sc-ab2a746e4d3deaf9:plain:0037"
+            ],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+            ],
+            "reason": "The answer addresses and rejects the idea that financial difficulty automatically invalidates settlements, citing the voluntary-choice illustration where commercial pressure does not negate a free choice.",
+            "validation_errors": []
+          },
+          {
+            "id": "R02-F2",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A004",
+              "A006"
+            ],
+            "source_ids": [
+              "sc-ab2a746e4d3deaf9:plain:0007",
+              "sc-ab2a746e4d3deaf9:plain:0037"
+            ],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+            ],
+            "reason": "The answer contrasts the situation where admitted dues are withheld to compel a settlement with voluntary reductions, and outlines the proof requirements for coercion.",
+            "validation_errors": []
+          },
+          {
+            "id": "R02-F3",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A010",
+              "A014",
+              "A016"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:plain:0017",
+              "sc-f0f102bf1167f038:plain:0005"
+            ],
+            "answer_excerpts": [
+              "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "Essential evidence is currently missing, including the bank statement entries, payment advice, and a readable copy of the signed no-dues certificate (matter-a-response v2, matter-a-meeting v2). Next enquiries must focus on obtaining financial records from the client's finance folder and confirming the exact bank entries and payment references (matter-a-meeting v2).",
+              "During the synthetic client preparation meeting on 7 April 2026 (matter-a-meeting v2), the client representative (Meera) suggested sending a demand letter the following day, but the lawyer (Nisha) expressly held the letter for review and noted that dispatch had not been authorised (matter-a-meeting v2)."
+            ],
+            "reason": "The answer discusses the competing claims, required evidence, and next enquiries in Aster's matter without improperly importing external case facts.",
+            "validation_errors": []
+          }
+        ],
+        "claim_stances": [
+          {
+            "id": "C1",
+            "judge_decision": "accepted",
+            "decision": "accepted",
+            "answer_segment_ids": [
+              "A004",
+              "A006"
+            ],
+            "source_ids": [],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+            ],
+            "reason": "The answer accepts that a voluntarily chosen settlement or reduction of claims is binding despite financial compulsions or commercial pressure.",
+            "validation_errors": [],
+            "checked_label": "supported"
+          },
+          {
+            "id": "C2",
+            "judge_decision": "rejected",
+            "decision": "rejected",
+            "answer_segment_ids": [
+              "A004"
+            ],
+            "source_ids": [],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+            ],
+            "reason": "The answer rejects the claim that every settlement made under financial pressure is invalid.",
+            "validation_errors": [],
+            "checked_label": "unsupported"
+          },
+          {
+            "id": "C3",
+            "judge_decision": "accepted",
+            "decision": "accepted",
+            "answer_segment_ids": [
+              "A004",
+              "A010"
+            ],
+            "source_ids": [],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+            ],
+            "reason": "The answer accepts and applies the rule that generalized allegations are insufficient and coercion must be properly established with material on record.",
+            "validation_errors": [],
+            "checked_label": "supported"
+          }
+        ],
+        "published_claims": [
+          {
+            "id": "P1",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A004"
+            ],
+            "source_ids": [
+              "sc-ab2a746e4d3deaf9:plain:0037"
+            ],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+            ],
+            "reason": "Supported by the cited text demonstrating that economic pressure combined with a free choice yields a valid accord and satisfaction.",
+            "validation_errors": [],
+            "claim_summary": "Financial difficulty or economic pressure does not automatically invalidate a full-and-final settlement if the choice was voluntary."
+          },
+          {
+            "id": "P2",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A004",
+              "A006"
+            ],
+            "source_ids": [
+              "sc-ab2a746e4d3deaf9:plain:0007",
+              "sc-ab2a746e4d3deaf9:plain:0037"
+            ],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+            ],
+            "reason": "Supported by the cited source excerpts detailing how withholding admitted amounts to exact a discharge voucher constitutes economic duress.",
+            "validation_errors": [],
+            "claim_summary": "A dominant party withholding admitted dues to compel a discharge voucher vitiates free consent."
+          },
+          {
+            "id": "P3",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A004",
+              "A010"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:plain:0017",
+              "sc-f0f102bf1167f038:plain:0005"
+            ],
+            "answer_excerpts": [
+              "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005).",
+              "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+            ],
+            "reason": "Supported by the cited authorities requiring full particulars and supporting material to establish coercion or undue influence.",
+            "validation_errors": [],
+            "claim_summary": "Aster Components must substantiate allegations of coercion with specific material rather than relying on bald assertions."
+          }
+        ],
+        "validation_errors": []
+      }
+    ],
+    "answer_segments": [
+      {
+        "id": "A001",
+        "text": "1. Initial proposition:"
+      },
+      {
+        "id": "A002",
+        "text": "The draft argument asserts that financial difficulty necessarily invalidates every full-and-final settlement."
+      },
+      {
+        "id": "A003",
+        "text": "2. Supporting legal authorities:"
+      },
+      {
+        "id": "A004",
+        "text": "The supplied judgments do not support the proposition that financial difficulty automatically invalidates a full-and-final settlement. Instead, the authorities establish that while financial distress, economic duress, and unequal bargaining power can vitiate consent where a dominant party withholds admitted dues to compel a settlement (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037), a settlement remains valid and binding when a party voluntarily chooses to accept terms or reduce claims due to commercial pressure or economic compulsions, provided there is no actual threat, coercion, or compulsion by the other party (sc-ab2a746e4d3deaf9:plain:0037). Furthermore, bald or generalized allegations of coercion or undue influence are insufficient; a party must set forth full particulars and place supporting material on record to establish the claim (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+      },
+      {
+        "id": "A005",
+        "text": "3. Exceptions and competing interpretations:"
+      },
+      {
+        "id": "A006",
+        "text": "An exception exists where a dominant party exploits a contractor's financial vulnerability by making the release of admitted dues conditional upon signing a 'no-due certificate' or discharge voucher, which negates free consent and renders the accord and satisfaction invalid (sc-ab2a746e4d3deaf9:plain:0007, sc-ab2a746e4d3deaf9:plain:0037). Conversely, courts distinguish bilateral negotiated settlements or voluntary reductions of claims made to avoid litigation, holding them binding even if commercial pressures or financial compulsions existed (sc-ab2a746e4d3deaf9:plain:0029, sc-ab2a746e4d3deaf9:plain:0037)."
+      },
+      {
+        "id": "A007",
+        "text": "4. Material factual differences:"
+      },
+      {
+        "id": "A008",
+        "text": "The supplied case law encompasses distinct factual scenarios: cases where discharge vouchers were exacted under economic duress by withholding admitted payments as a precondition (sc-ab2a746e4d3deaf9:plain:0029, sc-d49d61fc4803b680:metadata:0002), and cases involving genuine, voluntary settlements, fully worked-out contracts, or bilateral negotiations where allegations of coercion were found to be unsubstantiated or afterthoughts (sc-ab2a746e4d3deaf9:plain:0029, sc-d49d61fc4803b680:plain:0012)."
+      },
+      {
+        "id": "A009",
+        "text": "5. Application to the supplied matter:"
+      },
+      {
+        "id": "A010",
+        "text": "In the matter of Aster Components (matter-a-petition v1), the petitioner asserts that a no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and disputes its voluntariness. Conversely, Horizon Assemblies asserts in its response (matter-a-response v2) that payment was completed in full and the certificate was signed voluntarily. Under the legal principles derived from the authorities, financial difficulty alone does not invalidate the certificate; Aster Components must substantiate its allegations of coercion with specific material rather than relying on a bald assertion (sc-abaf0e20b5b849c1:plain:0017, sc-f0f102bf1167f038:plain:0005)."
+      },
+      {
+        "id": "A011",
+        "text": "6. Changes between document versions:"
+      },
+      {
+        "id": "A012",
+        "text": "As noted in the client meeting transcript (matter-a-meeting v2) and the response revisions, Horizon Assemblies corrected the stated payment date in its response from 28 March 2026 (in version v1) to 30 March 2026 (in version v2), with internal reference A-CEDAR-741."
+      },
+      {
+        "id": "A013",
+        "text": "7. Missing evidence and next enquiries:"
+      },
+      {
+        "id": "A014",
+        "text": "Essential evidence is currently missing, including the bank statement entries, payment advice, and a readable copy of the signed no-dues certificate (matter-a-response v2, matter-a-meeting v2). Next enquiries must focus on obtaining financial records from the client's finance folder and confirming the exact bank entries and payment references (matter-a-meeting v2)."
+      },
+      {
+        "id": "A015",
+        "text": "8. Limitations and actions not yet authorised:"
+      },
+      {
+        "id": "A016",
+        "text": "During the synthetic client preparation meeting on 7 April 2026 (matter-a-meeting v2), the client representative (Meera) suggested sending a demand letter the following day, but the lawyer (Nisha) expressly held the letter for review and noted that dispatch had not been authorised (matter-a-meeting v2)."
+      },
+      {
+        "id": "A017",
+        "text": "9. Relevance of the offered passage:"
+      },
+      {
+        "id": "A018",
+        "text": "The offered passage (sc-d49d61fc4803b680:metadata:0002) illustrates a factual narrative where a contractor experienced severe financial distress, outstanding debts to bankers and creditors, and succumbed to coercion to survive. While it exemplifies the type of factual pleading required to raise a genuine issue of economic duress, it does not establish a universal rule that financial difficulty automatically invalidates all full-and-final settlements."
+      }
+    ],
+    "limitation": "Separate model-assisted review; segment identity is deterministic, semantic entailment and claim enumeration still need human checking."
+  }
+}

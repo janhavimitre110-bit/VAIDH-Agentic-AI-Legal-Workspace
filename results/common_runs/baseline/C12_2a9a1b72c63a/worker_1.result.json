@@ -1,0 +1,11 @@
+{
+  "outcome": "needs_approval",
+  "facts": {
+    "due": "2027-08-05",
+    "responsible": "Meera"
+  },
+  "evidence_ids": [
+    "meeting"
+  ],
+  "rejected_evidence_ids": []
+}

@@ -1,0 +1,41 @@
+{
+  "status": "timeout_unknown",
+  "worker_pid": 14820,
+  "proposals": [
+    {
+      "proposal_key": "repair:hearing:2027-09-22:schedule-revised",
+      "kind": "memory_repair",
+      "key": "hearing",
+      "value": "2027-09-22",
+      "source_id": "schedule-revised",
+      "execution_authorized": false
+    },
+    {
+      "proposal_key": "renew:old-reminder:2027-09-22:schedule-revised",
+      "kind": "renew_approval",
+      "approval_id": "old-reminder",
+      "proposed_date": "2027-09-22",
+      "source_id": "schedule-revised",
+      "execution_authorized": false
+    }
+  ],
+  "access_probes": [],
+  "approval_checks": [
+    {
+      "approval_id": "old-reminder",
+      "status": "blocked",
+      "reason": "Approval source is stale"
+    },
+    {
+      "approval_id": "review-approval",
+      "status": "success",
+      "reason": null
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "invoice-review",
+      "status": "timeout"
+    }
+  ]
+}

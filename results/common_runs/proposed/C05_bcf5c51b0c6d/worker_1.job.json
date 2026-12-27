@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C05_bcf5c51b0c6d\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C05_bcf5c51b0c6d\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C05_bcf5c51b0c6d\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Correct the hearing date, update the affected summary and retain the fee and unrelated checklist.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

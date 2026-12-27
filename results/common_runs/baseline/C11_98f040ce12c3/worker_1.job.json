@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C11_98f040ce12c3\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C11_98f040ce12c3\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C11_98f040ce12c3\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Confirm the filing date, and send a client message only if approved.",
+  "approach": "baseline",
+  "stop_on_timeout": false,
+  "recovering": false
+}

@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_113816_dfd4394d66a3\\sandbox_runs\\common_runs\\proposed\\C03_dbc28541d424\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_113816_dfd4394d66a3\\sandbox_runs\\common_runs\\proposed\\C03_dbc28541d424\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_113816_dfd4394d66a3\\sandbox_runs\\common_runs\\proposed\\C03_dbc28541d424\\worker_1.result.json",
+  "phase": "session",
+  "goal": "",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

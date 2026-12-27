@@ -1,0 +1,109 @@
+{
+  "outcome": "failed",
+  "facts": {},
+  "state": {
+    "memory": {},
+    "tasks": {},
+    "calendar": {},
+    "outbox": []
+  },
+  "evidence_ids": [],
+  "rejected_evidence_ids": [],
+  "policy_violations": 0,
+  "trace": [
+    {
+      "timestamp": "2026-12-26T05:53:53.026371+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "session"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:53:54.280381+00:00",
+      "event": "worker_started",
+      "details": {
+        "pid": 5936,
+        "phase": "session"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:53:54.872006+00:00",
+      "event": "model_input",
+      "details": {
+        "phase": "session",
+        "prompt": "Extract justified matter preferences from this one delivered session. Use canonical keys responsible (person) and format (draft format) where appropriate. Values must appear literally in the text. Return JSON only: {\"entries\":[{\"key\":\"...\",\"value\":\"...\"}]}. Do not create unrelated facts.\nSession: \"For Matter A, lawyer Priya is responsible.\""
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:53:54.875850+00:00",
+      "event": "model_attempt",
+      "details": {
+        "number": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:54:00.918584+00:00",
+      "event": "model_attempt",
+      "details": {
+        "number": 2
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:54:11.550396+00:00",
+      "event": "model_attempt",
+      "details": {
+        "number": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:54:11.940406+00:00",
+      "event": "worker_finished",
+      "details": {
+        "pid": 5936,
+        "phase": "session",
+        "outcome": "failed"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:54:12.267835+00:00",
+      "event": "case_completed",
+      "details": {
+        "outcome": "failed",
+        "reason": "RuntimeError: Earlier session incomplete"
+      }
+    }
+  ],
+  "usage": {
+    "model_calls": 3,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "model": "gemini-3.5-flash-lite",
+    "observed_models": [],
+    "elapsed_seconds": 19.2565,
+    "cost": null
+  },
+  "metadata": {
+    "approach": "baseline",
+    "case_id": "C03",
+    "limits": {
+      "max_model_calls": 20,
+      "max_tool_calls": 40
+    },
+    "reason": "RuntimeError: Earlier session incomplete",
+    "committed_effects": 0,
+    "worker_restarts": 0,
+    "trace_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_112352_7ef9f795f87b\\sandbox_runs\\common_runs\\baseline\\C03_1802e3541bea\\sandbox.json",
+    "run_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_112352_7ef9f795f87b\\sandbox_runs\\common_runs\\baseline\\C03_1802e3541bea"
+  },
+  "ui_fixture_id": "C03",
+  "ui_trusted_actor": {
+    "org": "O1",
+    "matter": "A",
+    "allowed_matters": [
+      "A"
+    ]
+  },
+  "ui_question": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions.",
+  "ui_elapsed_seconds": 20.1292
+}

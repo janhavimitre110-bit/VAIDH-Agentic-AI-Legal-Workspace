@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_full_history_full\\C03_9f636b60f8cb\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_full_history_full\\C03_9f636b60f8cb\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_full_history_full\\C03_9f636b60f8cb\\worker_1.result.json",
+  "phase": "session",
+  "goal": "",
+  "policy": "full_history",
+  "context_mode": "full",
+  "stop_on_timeout": false,
+  "recovering": false
+}

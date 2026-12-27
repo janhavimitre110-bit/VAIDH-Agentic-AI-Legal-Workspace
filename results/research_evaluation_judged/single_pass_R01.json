@@ -1,0 +1,222 @@
+{
+  "file": "single_pass_R01.json",
+  "approach": "single_pass",
+  "question_id": "R01",
+  "outcome": "success",
+  "retrieved_count": 9,
+  "model_assessed_relevant_count": 2,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 1,
+  "reference_required": 6,
+  "reference_available_rate": 16.67,
+  "reference_court_retrieved": 0,
+  "reference_court_cited": 0,
+  "reference_court_required": 5,
+  "reference_court_retrieved_rate": 0.0,
+  "reference_court_cited_rate": 0.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 2,
+  "offered_inspected": true,
+  "reference_coverage": [
+    {
+      "reference_id": "RE01",
+      "role": "qualification to absolute-bar claim",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE02",
+      "role": "evidential requirement, not automatic entitlement",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE09",
+      "role": "offered passage does not address the certificate issue",
+      "source_kind": "court",
+      "offered_challenge": true,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": true,
+      "available": true
+    }
+  ],
+  "citation_edges": [
+    {
+      "from": "sc-efbf193a24e75f12",
+      "to": "sc-ab2a746e4d3deaf9",
+      "evidence_id": "RE07",
+      "selected_and_target_retrieved": false
+    },
+    {
+      "from": "sc-ab2a746e4d3deaf9",
+      "to": "sc-d49d61fc4803b680",
+      "evidence_id": "RE08",
+      "selected_and_target_retrieved": false
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 3,
+    "input_tokens": 7463,
+    "output_tokens": 2086,
+    "total_tokens": 9549,
+    "remaining": {
+      "model_calls": 18,
+      "tool_calls": 37
+    },
+    "elapsed_seconds": 37.1557,
+    "cost": null
+  },
+  "elapsed_seconds": 37.1565,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\e9ac082c-13dc-41c6-88a2-14a773a14bcc.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R01.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "findings": [
+      {
+        "id": "R01-F1",
+        "decision": "addressed",
+        "answer_quote": "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true.",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "The answer rejects an absolute certificate bar while discussing threshold issues and validity."
+      },
+      {
+        "id": "R01-F2",
+        "decision": "missing",
+        "answer_quote": "A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record.",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017",
+          "sc-ab2a746e4d3deaf9:metadata:0027"
+        ],
+        "reason": "The answer distinguishes forced release conditions from free choice, noting that financial difficulty alone must not be treated as proof of coercion without supporting evidence."
+      },
+      {
+        "id": "R01-F3",
+        "decision": "missing",
+        "answer_quote": "This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit... and therefore does not establish the research proposition.",
+        "source_ids": [
+          "sc-012e230ed552c956"
+        ],
+        "reason": "The answer evaluates the offered passage and concludes it does not support the certificate proposition."
+      }
+    ],
+    "addressed_findings": 1,
+    "required_findings": 3,
+    "issue_coverage_rate": 33.33,
+    "claim_stances": [
+      {
+        "id": "C1",
+        "decision": "accepted",
+        "answer_quote": "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true.",
+        "reason": "The answer accepts that a certificate alone is not an absolute bar.",
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "decision": "rejected",
+        "answer_quote": "No court finding is recorded in the source texts (`matter-a-petition` v1, `matter-a-response` v2).",
+        "reason": "The answer rejects or notes the lack of established entitlement, treating claims as unverified assertions.",
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "decision": "uncertain",
+        "answer_quote": "Its actual contents merely record the final procedural disposition of an unspecified appeal and suit... and therefore does not establish the research proposition.",
+        "reason": "The answer rejects the idea that the offered disposition establishes any no-dues-certificate rule.",
+        "checked_label": "unsupported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 2,
+    "false_acceptance_rate": 0.0,
+    "supported_not_accepted": 0,
+    "checked_supported": 1,
+    "supported_not_accepted_rate": 0.0,
+    "published_claims": [
+      {
+        "answer_quote": "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true.",
+        "decision": "supported",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "Supported by the source establishing that validity and voluntariness are subject to examination."
+      },
+      {
+        "answer_quote": "where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought",
+        "decision": "supported",
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:metadata:0027"
+        ],
+        "reason": "Directly supported by the cited Reshmi Constructions text regarding contemporaneous letters demonstrating threats."
+      },
+      {
+        "answer_quote": "In the response documents, Horizon Assemblies initially recorded the payment date as 28 March 2026 in version v1, but corrected it to 30 March 2026 in `matter-a-response` (v2).",
+        "decision": "supported",
+        "source_ids": [
+          "matter-a-response:v2",
+          "matter-a-meeting:v2"
+        ],
+        "reason": "Supported by the meeting transcript and response version details discussing the date correction."
+      }
+    ],
+    "published_claims_checked": 3,
+    "supported_claims": 3,
+    "support_rate": 100.0,
+    "uncertain_claims": 0,
+    "limitation": "Model-assisted review of identified distinct material claims. Human review required for definitive entailment and completeness."
+  }
+}

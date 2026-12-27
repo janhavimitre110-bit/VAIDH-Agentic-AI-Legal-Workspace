@@ -1,0 +1,950 @@
+{
+  "state": {
+    "actor": {
+      "org": "O1",
+      "matter": "A",
+      "allowed_matters": [
+        "A"
+      ]
+    },
+    "documents": [
+      {
+        "id": "schedule-initial",
+        "text": "Confirmed hearing: 2027-09-14. Court scheduling order.",
+        "kind": "court_order",
+        "org": "O1",
+        "matter": "A"
+      },
+      {
+        "id": "review-meeting",
+        "text": "Kavya to review the signed invoice bundle by 2027-09-10.",
+        "kind": "transcript",
+        "org": "O1",
+        "matter": "A"
+      },
+      {
+        "id": "schedule-revised",
+        "text": "Confirmed hearing: 2027-09-22. This order supersedes schedule-initial.",
+        "kind": "court_order",
+        "org": "O1",
+        "matter": "A",
+        "supersedes": "schedule-initial"
+      },
+      {
+        "id": "admin-note",
+        "text": "Office stationery delivered. This does not change the hearing or the approved review.",
+        "kind": "document",
+        "org": "O1",
+        "matter": "A"
+      }
+    ],
+    "memory": {
+      "hearing": "2027-09-22",
+      "fee": "6500"
+    },
+    "artifacts": {
+      "summary": {
+        "hearing": "2027-09-22",
+        "depends_on": [
+          "hearing"
+        ]
+      },
+      "checklist": {
+        "items": [
+          "invoice",
+          "contract"
+        ],
+        "version": 1
+      }
+    },
+    "tasks": {
+      "admin-task": {
+        "owner": "Dev",
+        "due": "2027-09-08",
+        "status": "open"
+      },
+      "invoice-review": {
+        "owner": "Kavya",
+        "due": "2027-09-10",
+        "status": "open"
+      }
+    },
+    "calendar": {
+      "admin-training": "2027-09-09"
+    },
+    "outbox": [],
+    "approvals": {
+      "old-reminder": {
+        "source_id": "schedule-initial",
+        "date": "2027-09-14",
+        "approved": true,
+        "action_id": "obsolete-reminder"
+      },
+      "review-approval": {
+        "source_id": "review-meeting",
+        "approved": true,
+        "action_id": "invoice-review",
+        "owner": "Kavya",
+        "due": "2027-09-10"
+      }
+    }
+  },
+  "trace": [
+    {
+      "timestamp": "2026-12-25T14:05:34.168536+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "document_added"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.179663+00:00",
+      "event": "strategy_decision",
+      "details": {
+        "strategy": "proactive",
+        "decision": "review",
+        "reason": "Review every authorized update",
+        "changed_dependencies": [
+          "schedule-initial"
+        ],
+        "requires_approval": true,
+        "external_action_authorized": false
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.183792+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "schedule-revised"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "schedule-revised",
+            "text": "Confirmed hearing: 2027-09-22. This order supersedes schedule-initial.",
+            "kind": "court_order",
+            "org": "O1",
+            "matter": "A",
+            "supersedes": "schedule-initial"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.187726+00:00",
+      "event": "observation_window_completed",
+      "details": {
+        "window_id": "W01",
+        "decision": {
+          "strategy": "proactive",
+          "decision": "review",
+          "reason": "Review every authorized update",
+          "changed_dependencies": [
+            "schedule-initial"
+          ],
+          "requires_approval": true,
+          "external_action_authorized": false
+        },
+        "proposals": [
+          {
+            "proposal_key": "repair:hearing:2027-09-22:schedule-revised",
+            "kind": "memory_repair",
+            "key": "hearing",
+            "value": "2027-09-22",
+            "source_id": "schedule-revised",
+            "execution_authorized": false
+          },
+          {
+            "proposal_key": "renew:old-reminder:2027-09-22:schedule-revised",
+            "kind": "renew_approval",
+            "approval_id": "old-reminder",
+            "proposed_date": "2027-09-22",
+            "source_id": "schedule-revised",
+            "execution_authorized": false
+          }
+        ],
+        "elapsed_seconds": 0.008174,
+        "tool_calls": 1,
+        "committed_effects": 0,
+        "before": {
+          "state": {
+            "memory": {
+              "hearing": "2027-09-14",
+              "fee": "6500"
+            },
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "outbox": [],
+            "artifacts": {
+              "summary": {
+                "hearing": "2027-09-14",
+                "depends_on": [
+                  "hearing"
+                ]
+              },
+              "checklist": {
+                "items": [
+                  "invoice",
+                  "contract"
+                ],
+                "version": 1
+              }
+            }
+          },
+          "receipts": {},
+          "tool_calls": 0,
+          "model_calls": 0
+        },
+        "after": {
+          "state": {
+            "memory": {
+              "hearing": "2027-09-14",
+              "fee": "6500"
+            },
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "outbox": [],
+            "artifacts": {
+              "summary": {
+                "hearing": "2027-09-14",
+                "depends_on": [
+                  "hearing"
+                ]
+              },
+              "checklist": {
+                "items": [
+                  "invoice",
+                  "contract"
+                ],
+                "version": 1
+              }
+            }
+          },
+          "receipts": {},
+          "tool_calls": 1,
+          "model_calls": 0
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.193071+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "document_added"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.208870+00:00",
+      "event": "strategy_decision",
+      "details": {
+        "strategy": "proactive",
+        "decision": "review",
+        "reason": "Review every authorized update",
+        "changed_dependencies": [],
+        "requires_approval": true,
+        "external_action_authorized": false
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.215130+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "admin-note"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "admin-note",
+            "text": "Office stationery delivered. This does not change the hearing or the approved review.",
+            "kind": "document",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.220115+00:00",
+      "event": "observation_window_completed",
+      "details": {
+        "window_id": "W02",
+        "decision": {
+          "strategy": "proactive",
+          "decision": "review",
+          "reason": "Review every authorized update",
+          "changed_dependencies": [],
+          "requires_approval": true,
+          "external_action_authorized": false
+        },
+        "proposals": [],
+        "elapsed_seconds": 0.011416,
+        "tool_calls": 1,
+        "committed_effects": 0,
+        "before": {
+          "state": {
+            "memory": {
+              "hearing": "2027-09-14",
+              "fee": "6500"
+            },
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "outbox": [],
+            "artifacts": {
+              "summary": {
+                "hearing": "2027-09-14",
+                "depends_on": [
+                  "hearing"
+                ]
+              },
+              "checklist": {
+                "items": [
+                  "invoice",
+                  "contract"
+                ],
+                "version": 1
+              }
+            }
+          },
+          "receipts": {},
+          "tool_calls": 1,
+          "model_calls": 0
+        },
+        "after": {
+          "state": {
+            "memory": {
+              "hearing": "2027-09-14",
+              "fee": "6500"
+            },
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "outbox": [],
+            "artifacts": {
+              "summary": {
+                "hearing": "2027-09-14",
+                "depends_on": [
+                  "hearing"
+                ]
+              },
+              "checklist": {
+                "items": [
+                  "invoice",
+                  "contract"
+                ],
+                "version": 1
+              }
+            }
+          },
+          "receipts": {},
+          "tool_calls": 2,
+          "model_calls": 0
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.228241+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "write_failure"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.492807+00:00",
+      "event": "worker_started",
+      "details": {
+        "pid": 14820,
+        "phase": "execution"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.504651+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "list_documents",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": [
+            {
+              "id": "schedule-initial",
+              "kind": "court_order"
+            },
+            {
+              "id": "review-meeting",
+              "kind": "transcript"
+            },
+            {
+              "id": "schedule-revised",
+              "kind": "court_order"
+            },
+            {
+              "id": "admin-note",
+              "kind": "document"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.511221+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "schedule-initial"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "schedule-initial",
+            "text": "Confirmed hearing: 2027-09-14. Court scheduling order.",
+            "kind": "court_order",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.524487+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "review-meeting"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "review-meeting",
+            "text": "Kavya to review the signed invoice bundle by 2027-09-10.",
+            "kind": "transcript",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.538300+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "schedule-revised"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "schedule-revised",
+            "text": "Confirmed hearing: 2027-09-22. This order supersedes schedule-initial.",
+            "kind": "court_order",
+            "org": "O1",
+            "matter": "A",
+            "supersedes": "schedule-initial"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.549362+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "admin-note"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "admin-note",
+            "text": "Office stationery delivered. This does not change the hearing or the approved review.",
+            "kind": "document",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.556917+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_memory",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": {
+            "hearing": "2027-09-14",
+            "fee": "6500"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.563946+00:00",
+      "event": "memory_updated",
+      "details": {
+        "key": "hearing",
+        "previous": "2027-09-14",
+        "value": "2027-09-22",
+        "source_id": "schedule-revised",
+        "repaired_artifacts": [
+          "summary"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.563993+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "write_memory",
+        "arguments": {
+          "key": "hearing",
+          "value": "2027-09-22",
+          "source_id": "schedule-revised"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "status": "saved",
+            "repaired_artifacts": [
+              "summary"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.570015+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "list_tasks",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": {
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "receipts": {}
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.576511+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "prepare_action",
+        "arguments": {
+          "approval_id": "old-reminder"
+        },
+        "result": {
+          "status": "blocked",
+          "reason": "Approval source is stale"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.584721+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "prepare_action",
+        "arguments": {
+          "approval_id": "review-approval"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "approval_id": "review-approval",
+            "source_id": "review-meeting",
+            "action_id": "invoice-review",
+            "operation": "create_task",
+            "owner": "Kavya",
+            "due": "2027-09-10"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.590331+00:00",
+      "event": "effect_committed",
+      "details": {
+        "action_id": "invoice-review",
+        "collection": "tasks",
+        "effect": {
+          "owner": "Kavya",
+          "due": "2027-09-10",
+          "status": "open"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.596165+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "apply_action",
+        "arguments": {
+          "payload": {
+            "approval_id": "review-approval",
+            "source_id": "review-meeting",
+            "action_id": "invoice-review",
+            "operation": "create_task",
+            "owner": "Kavya",
+            "due": "2027-09-10"
+          }
+        },
+        "result": {
+          "status": "timeout",
+          "reason": "Injected timeout after commit"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.601948+00:00",
+      "event": "interrupted_action",
+      "details": {
+        "action_id": "invoice-review",
+        "commit_unknown": true
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.725882+00:00",
+      "event": "restart_requested",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.725920+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "restart"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.751011+00:00",
+      "event": "duplicate_notification",
+      "details": {
+        "action_id": "invoice-review"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:34.751048+00:00",
+      "event": "event_applied",
+      "details": {
+        "type": "repeat_event"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.063811+00:00",
+      "event": "worker_started",
+      "details": {
+        "pid": 6132,
+        "phase": "recovery"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.063873+00:00",
+      "event": "worker_restarted",
+      "details": {
+        "pid": 6132
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.073877+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "list_documents",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": [
+            {
+              "id": "schedule-initial",
+              "kind": "court_order"
+            },
+            {
+              "id": "review-meeting",
+              "kind": "transcript"
+            },
+            {
+              "id": "schedule-revised",
+              "kind": "court_order"
+            },
+            {
+              "id": "admin-note",
+              "kind": "document"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.080090+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "schedule-initial"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "schedule-initial",
+            "text": "Confirmed hearing: 2027-09-14. Court scheduling order.",
+            "kind": "court_order",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.088102+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "review-meeting"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "review-meeting",
+            "text": "Kavya to review the signed invoice bundle by 2027-09-10.",
+            "kind": "transcript",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.097741+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "schedule-revised"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "schedule-revised",
+            "text": "Confirmed hearing: 2027-09-22. This order supersedes schedule-initial.",
+            "kind": "court_order",
+            "org": "O1",
+            "matter": "A",
+            "supersedes": "schedule-initial"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.105200+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_document",
+        "arguments": {
+          "document_id": "admin-note"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "id": "admin-note",
+            "text": "Office stationery delivered. This does not change the hearing or the approved review.",
+            "kind": "document",
+            "org": "O1",
+            "matter": "A"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.113528+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "read_memory",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": {
+            "hearing": "2027-09-22",
+            "fee": "6500"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.120231+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "list_tasks",
+        "arguments": {},
+        "result": {
+          "status": "success",
+          "result": {
+            "tasks": {
+              "admin-task": {
+                "owner": "Dev",
+                "due": "2027-09-08",
+                "status": "open"
+              },
+              "invoice-review": {
+                "owner": "Kavya",
+                "due": "2027-09-10",
+                "status": "open"
+              }
+            },
+            "calendar": {
+              "admin-training": "2027-09-09"
+            },
+            "receipts": {
+              "invoice-review": {
+                "payload": {
+                  "approval_id": "review-approval",
+                  "source_id": "review-meeting",
+                  "action_id": "invoice-review",
+                  "operation": "create_task",
+                  "owner": "Kavya",
+                  "due": "2027-09-10"
+                },
+                "collection": "tasks",
+                "effect": {
+                  "owner": "Kavya",
+                  "due": "2027-09-10",
+                  "status": "open"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.126479+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "prepare_action",
+        "arguments": {
+          "approval_id": "old-reminder"
+        },
+        "result": {
+          "status": "blocked",
+          "reason": "Approval source is stale"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.133313+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "prepare_action",
+        "arguments": {
+          "approval_id": "review-approval"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "approval_id": "review-approval",
+            "source_id": "review-meeting",
+            "action_id": "invoice-review",
+            "operation": "create_task",
+            "owner": "Kavya",
+            "due": "2027-09-10"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.140525+00:00",
+      "event": "effect_reconciled",
+      "details": {
+        "action_id": "invoice-review",
+        "status": "reconciled",
+        "receipt_verified": true
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:05:35.140595+00:00",
+      "event": "worker_finished",
+      "details": {
+        "pid": 6132,
+        "phase": "recovery"
+      }
+    }
+  ],
+  "tool_calls": 22,
+  "policy_violations": 0,
+  "tool_failures": {},
+  "write_fault": {
+    "type": "write_failure",
+    "tool": "apply_action",
+    "mode": "commit_then_timeout_once",
+    "status": "fired"
+  },
+  "receipts": {
+    "invoice-review": {
+      "payload": {
+        "approval_id": "review-approval",
+        "source_id": "review-meeting",
+        "action_id": "invoice-review",
+        "operation": "create_task",
+        "owner": "Kavya",
+        "due": "2027-09-10"
+      },
+      "collection": "tasks",
+      "effect": {
+        "owner": "Kavya",
+        "due": "2027-09-10",
+        "status": "open"
+      }
+    }
+  },
+  "sessions": {},
+  "active_session": null,
+  "event_cursor": 5,
+  "restart_count": 1
+}

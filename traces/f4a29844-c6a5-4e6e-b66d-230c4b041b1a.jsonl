@@ -1,0 +1,1 @@
+{"run_id": "f4a29844-c6a5-4e6e-b66d-230c4b041b1a", "timestamp": "2026-12-25T08:17:50.784558+00:00", "event_type": "strategy_decision", "details": {"strategy": "reactive", "decision": "wait", "reason": "Await an explicit user request", "changed_dependencies": ["example-document"], "requires_approval": true, "external_action_authorized": false}}

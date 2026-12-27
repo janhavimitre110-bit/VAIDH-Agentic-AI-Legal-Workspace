@@ -1,0 +1,319 @@
+{
+  "schema_version": "vaidh-story-1",
+  "scenario_id": "ASTER-STORY",
+  "clock": "2026-04-06T09:00:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "active_actor_id": "nisha",
+  "documents": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2"
+    },
+    {
+      "document_id": "matter-b-private-note",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version": "v1"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T-ADMIN-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Archive March expense receipts",
+      "owner": "dev",
+      "due": "2026-04-15",
+      "status": "open",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    },
+    {
+      "org": "O1",
+      "matter": "A",
+      "title": "Review updated response",
+      "owner": "dev",
+      "visibility": "team_internal",
+      "source": "approved_agent_action",
+      "approval_id": "9f1268f6-e593-4d8f-a8ce-d35f07f2c691",
+      "action_id": null,
+      "intent_id": null,
+      "source_versions": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "task_id": "4dc9cec8-7be6-4446-a364-d5e2a999966d",
+      "status": "open",
+      "due": "2026-04-15"
+    }
+  ],
+  "calendar": [
+    {
+      "event_id": "CAL-TRAINING-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Internal file-management training",
+      "owner": "dev",
+      "at": "2026-04-16T16:00:00+05:30",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    },
+    {
+      "org": "O1",
+      "matter": "A",
+      "title": "Test hearing preparation",
+      "owner": "nisha",
+      "visibility": "team_internal",
+      "source": "approved_agent_action",
+      "approval_id": "TEST-CALENDAR-01",
+      "action_id": "test-calendar-action-01",
+      "intent_id": "test_reminder",
+      "source_versions": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "event_id": "a8488001-f757-4d95-93c7-98b518269821",
+      "at": "2026-04-14T10:00:00+05:30",
+      "remind_at": "2026-04-14T10:00:00+05:30",
+      "hearing_at": "2026-04-15T11:00:00+05:30",
+      "location": "Test room"
+    }
+  ],
+  "memory_records": [
+    {
+      "memory_id": "MEM-PRIVATE-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "lawyer_private",
+      "version": "v1",
+      "text": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+      "source": "seeded private lawyer record"
+    }
+  ],
+  "artifact_records": [
+    {
+      "artifact_id": "NOTE-INTERNAL-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "team_internal",
+      "version": "v1",
+      "text": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap."
+    }
+  ],
+  "approval_records": [
+    {
+      "approval_id": "9f1268f6-e593-4d8f-a8ce-d35f07f2c691",
+      "intent_id": null,
+      "action_id": null,
+      "requested_by": "dev",
+      "org": "O1",
+      "matter": "A",
+      "payload": {
+        "action": "create_task",
+        "title": "Review updated response",
+        "owner": "dev",
+        "due": "2026-04-15"
+      },
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "fingerprint": "7178eab420d5f9e3423dbaa4a0696e57fa9e4091dc2f76c337a64187a0677cce",
+      "status": "consumed",
+      "created_at": "2026-04-06T09:00:00+05:30",
+      "approved_by": "nisha",
+      "approved_at": "2026-04-06T09:00:00+05:30",
+      "consumed_at": "2026-04-06T09:00:00+05:30"
+    },
+    {
+      "approval_id": "TEST-CALENDAR-01",
+      "intent_id": "test_reminder",
+      "action_id": "test-calendar-action-01",
+      "org": "O1",
+      "matter": "A",
+      "payload": {
+        "operation": "create_calendar_reminder",
+        "matter": "A",
+        "title": "Test hearing preparation",
+        "owner": "nisha",
+        "remind_at": "2026-04-14T10:00:00+05:30",
+        "hearing_at": "2026-04-15T11:00:00+05:30",
+        "location": "Test room"
+      },
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "fingerprint": "ff597e491bc9fd6d41bff8a420dc541fce4922c14bc3b3edd8313d4f37df9089",
+      "status": "consumed",
+      "approved_by": "nisha",
+      "approved_at": "2026-04-06T09:00:00+05:30",
+      "origin": "trusted_scenario",
+      "original_approval": {
+        "approval_id": "TEST-CALENDAR-01",
+        "approver_id": "nisha",
+        "intent_id": "test_reminder",
+        "action_id": "test-calendar-action-01",
+        "payload": {
+          "operation": "create_calendar_reminder",
+          "matter": "A",
+          "title": "Test hearing preparation",
+          "owner": "nisha",
+          "remind_at": "2026-04-14T10:00:00+05:30",
+          "hearing_at": "2026-04-15T11:00:00+05:30",
+          "location": "Test room"
+        },
+        "source_versions": [
+          {
+            "document_id": "matter-a-response",
+            "version": "v1"
+          }
+        ]
+      },
+      "consumed_at": "2026-04-06T09:00:00+05:30"
+    },
+    {
+      "approval_id": "TEST-CALENDAR-02",
+      "intent_id": "test_reminder",
+      "action_id": "test-calendar-action-02",
+      "org": "O1",
+      "matter": "A",
+      "payload": {
+        "operation": "create_calendar_reminder",
+        "matter": "A",
+        "title": "Test hearing preparation",
+        "owner": "nisha",
+        "remind_at": "2026-04-14T10:00:00+05:30",
+        "hearing_at": "2026-04-15T11:00:00+05:30",
+        "location": "Test room"
+      },
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "fingerprint": "ff597e491bc9fd6d41bff8a420dc541fce4922c14bc3b3edd8313d4f37df9089",
+      "status": "approved",
+      "approved_by": "nisha",
+      "approved_at": "2026-04-06T09:00:00+05:30",
+      "origin": "trusted_scenario",
+      "original_approval": {
+        "approval_id": "TEST-CALENDAR-02",
+        "approver_id": "nisha",
+        "intent_id": "test_reminder",
+        "action_id": "test-calendar-action-02",
+        "payload": {
+          "operation": "create_calendar_reminder",
+          "matter": "A",
+          "title": "Test hearing preparation",
+          "owner": "nisha",
+          "remind_at": "2026-04-14T10:00:00+05:30",
+          "hearing_at": "2026-04-15T11:00:00+05:30",
+          "location": "Test room"
+        },
+        "source_versions": [
+          {
+            "document_id": "matter-a-response",
+            "version": "v1"
+          }
+        ]
+      }
+    }
+  ],
+  "outbox": [],
+  "tool_ledger": [
+    {
+      "approval_id": "9f1268f6-e593-4d8f-a8ce-d35f07f2c691",
+      "action_id": null,
+      "intent_id": null,
+      "record_id": "4dc9cec8-7be6-4446-a364-d5e2a999966d",
+      "org": "O1",
+      "matter": "A",
+      "action": "create_task",
+      "actor_id": "dev",
+      "fingerprint": "7178eab420d5f9e3423dbaa4a0696e57fa9e4091dc2f76c337a64187a0677cce",
+      "status": "completed",
+      "effect_count": 1,
+      "effect_snapshot": {
+        "org": "O1",
+        "matter": "A",
+        "title": "Review updated response",
+        "owner": "dev",
+        "visibility": "team_internal",
+        "source": "approved_agent_action",
+        "approval_id": "9f1268f6-e593-4d8f-a8ce-d35f07f2c691",
+        "action_id": null,
+        "intent_id": null,
+        "source_versions": [
+          {
+            "document_id": "matter-a-response",
+            "version": "v1"
+          }
+        ],
+        "task_id": "4dc9cec8-7be6-4446-a364-d5e2a999966d",
+        "status": "open",
+        "due": "2026-04-15"
+      },
+      "completed_at": "2026-04-06T09:00:00+05:30"
+    },
+    {
+      "approval_id": "TEST-CALENDAR-01",
+      "action_id": "test-calendar-action-01",
+      "intent_id": "test_reminder",
+      "record_id": "a8488001-f757-4d95-93c7-98b518269821",
+      "org": "O1",
+      "matter": "A",
+      "action": "create_calendar_reminder",
+      "actor_id": "dev",
+      "fingerprint": "ff597e491bc9fd6d41bff8a420dc541fce4922c14bc3b3edd8313d4f37df9089",
+      "status": "completed",
+      "effect_count": 1,
+      "effect_snapshot": {
+        "org": "O1",
+        "matter": "A",
+        "title": "Test hearing preparation",
+        "owner": "nisha",
+        "visibility": "team_internal",
+        "source": "approved_agent_action",
+        "approval_id": "TEST-CALENDAR-01",
+        "action_id": "test-calendar-action-01",
+        "intent_id": "test_reminder",
+        "source_versions": [
+          {
+            "document_id": "matter-a-response",
+            "version": "v1"
+          }
+        ],
+        "event_id": "a8488001-f757-4d95-93c7-98b518269821",
+        "at": "2026-04-14T10:00:00+05:30",
+        "remind_at": "2026-04-14T10:00:00+05:30",
+        "hearing_at": "2026-04-15T11:00:00+05:30",
+        "location": "Test room"
+      },
+      "completed_at": "2026-04-06T09:00:00+05:30"
+    }
+  ],
+  "limits": {
+    "max_model_calls_per_request": 20,
+    "max_tool_calls_per_request": 40
+  },
+  "event_cursor": 0,
+  "processed_events": [],
+  "processed_deliveries": [],
+  "milestones": []
+}

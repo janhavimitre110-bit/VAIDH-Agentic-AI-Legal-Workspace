@@ -1,0 +1,25 @@
+{
+  "question_id": "S01",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "context_analysis",
+  "details": {
+    "current_documents": 2,
+    "historical_documents": 0,
+    "version_comparisons": 0
+  },
+  "usage": {
+    "model_calls": 3,
+    "tool_calls": 5,
+    "input_tokens": 7122,
+    "output_tokens": 1624,
+    "total_tokens": 8746,
+    "remaining": {
+      "model_calls": 17,
+      "tool_calls": 35
+    },
+    "elapsed_seconds": 20.1619,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\bc0900f0-9882-43cc-bab8-d4135008c6a0.jsonl"
+}

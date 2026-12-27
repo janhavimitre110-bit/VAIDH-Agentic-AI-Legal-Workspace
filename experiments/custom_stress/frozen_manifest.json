@@ -1,0 +1,9 @@
+{
+  "schema": "custom_stress_v1",
+  "phase": "frozen_final_inputs_exclude_from_prompt_optimisation",
+  "purpose": "Two genuinely combined workflow stress tests. Expected labels are scorer only. Task 4 workflow results may be used as recorded state evidence, never as Task 5 optimiser feedback.",
+  "files": {
+    "cases.json": "cf7eb9e9f698bbd999abaf6b11b5fc2636d15f375b3ec6384ec309a6931537bf",
+    "expected.json": "855e59cafef25977b48e678c3d5971507bf94427c3e51e82aad0d196e0e21581"
+  }
+}

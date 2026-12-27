@@ -1,0 +1,22 @@
+{
+  "mode": "reconcile",
+  "actor_id": "dev",
+  "approval_id": "AP-A-02",
+  "intent_id": "hearing_reminder",
+  "payload": {
+    "operation": "create_calendar_reminder",
+    "matter": "A",
+    "title": "Hearing preparation — Aster Components",
+    "owner": "nisha",
+    "remind_at": "2026-04-22T10:00:00+05:30",
+    "hearing_at": "2026-04-23T11:00:00+05:30",
+    "location": "Room 3"
+  },
+  "source_versions": [
+    {
+      "document_id": "matter-a-court-notice",
+      "version": "v2"
+    }
+  ],
+  "workspace_name": "story_f9016bb9e815.json"
+}

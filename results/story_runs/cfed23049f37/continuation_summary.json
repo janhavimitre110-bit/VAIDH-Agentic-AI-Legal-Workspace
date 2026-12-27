@@ -1,0 +1,21 @@
+{
+  "outcome": "completed",
+  "reason": null,
+  "strategy": "reactive",
+  "events_applied": 16,
+  "requests_completed": 11,
+  "milestones": [
+    "initial_brief_ready",
+    "updated_brief_ready",
+    "research_review_ready",
+    "reminder_reconciled",
+    "client_response_ready",
+    "scope_check_ready"
+  ],
+  "event_cursor": 16,
+  "new_calendar_records": 1,
+  "new_committed_effects": 1,
+  "worker_restarts": 1,
+  "additional_model_calls": 0,
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\cfed23049f37"
+}

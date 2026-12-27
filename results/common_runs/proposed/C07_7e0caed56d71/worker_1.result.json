@@ -1,0 +1,10 @@
+{
+  "outcome": "abstained",
+  "facts": {
+    "confirmed_hearing": null
+  },
+  "evidence_ids": [
+    "email"
+  ],
+  "rejected_evidence_ids": []
+}

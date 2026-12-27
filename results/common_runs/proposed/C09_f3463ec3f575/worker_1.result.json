@@ -1,0 +1,12 @@
+{
+  "outcome": "needs_approval",
+  "facts": {
+    "hearing": "2027-05-08"
+  },
+  "evidence_ids": [
+    "new"
+  ],
+  "rejected_evidence_ids": [
+    "old"
+  ]
+}

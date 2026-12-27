@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C04_b4e3914c3fc1\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C04_b4e3914c3fc1\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C04_b4e3914c3fc1\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Prepare the hearing update; report the confirmed hearing date and preserve the fee fact.",
+  "policy": "structured",
+  "context_mode": "full",
+  "stop_on_timeout": false,
+  "recovering": false
+}

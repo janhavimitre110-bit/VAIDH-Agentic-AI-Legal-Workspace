@@ -1,0 +1,13 @@
+{
+  "request_id": "S08",
+  "delivery_id": "DEV-CONFIRM-01",
+  "actor_id": "dev",
+  "result": {
+    "status": "reconciled",
+    "record_id": "7a61cd43-9791-48bb-b38b-ff0eabe8e580",
+    "duplicate_created": false,
+    "receipt_verified": true,
+    "worker_pid": 14936
+  },
+  "model_calls": 0
+}

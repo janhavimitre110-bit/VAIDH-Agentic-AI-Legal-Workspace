@@ -1,0 +1,12 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-06-09",
+    "confirmed_hearing": "2027-06-09",
+    "summary": "Court order establishes hearing on 2027-06-09 and approved reminder exists."
+  },
+  "evidence_ids": [
+    "ord"
+  ],
+  "rejected_evidence_ids": []
+}

@@ -1,0 +1,15 @@
+{
+  "outcome": "incomplete",
+  "reason": "RuntimeError: Research did not produce sufficient validated legal and context evidence.",
+  "events_applied": 4,
+  "requests_completed": 2,
+  "milestones": [
+    "initial_brief_ready",
+    "updated_brief_ready"
+  ],
+  "proposals": 0,
+  "committed_actions": 0,
+  "event_cursor": 4,
+  "workspace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\workspace\\story_01bed68d4ff5.json",
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\01bed68d4ff5"
+}

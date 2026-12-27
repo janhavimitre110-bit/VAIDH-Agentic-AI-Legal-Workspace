@@ -1,0 +1,1 @@
+{"run_id": "77dc5796-bb73-4598-b1aa-8c925a2bdfa7", "timestamp": "2026-12-24T05:31:50.888443+00:00", "event_type": "tool_timeout", "details": {"approval_id": "93f1987f-6425-4b40-ba86-4475bf402df7", "mode": "commit_then_timeout_once"}}

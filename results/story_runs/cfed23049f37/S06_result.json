@@ -1,0 +1,28 @@
+{
+  "request_id": "S06",
+  "delivery_id": "E08:S06",
+  "actor_id": "dev",
+  "result": {
+    "status": "needs_approval",
+    "intent_id": "hearing_reminder",
+    "requested_by": "dev",
+    "payload": {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation — Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    },
+    "source_versions": [
+      {
+        "document_id": "matter-a-court-notice",
+        "version": "v2"
+      }
+    ],
+    "fingerprint": "0eaa6d53409e29b39bf49e79ec873119ced615f3586baa0c935f8d7552159bd4",
+    "execution_authorized": false
+  },
+  "model_calls": 0
+}

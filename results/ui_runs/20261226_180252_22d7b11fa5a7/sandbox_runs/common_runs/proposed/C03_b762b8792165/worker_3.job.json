@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_180252_22d7b11fa5a7\\sandbox_runs\\common_runs\\proposed\\C03_b762b8792165\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_180252_22d7b11fa5a7\\sandbox_runs\\common_runs\\proposed\\C03_b762b8792165\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\ui_runs\\20261226_180252_22d7b11fa5a7\\sandbox_runs\\common_runs\\proposed\\C03_b762b8792165\\worker_3.result.json",
+  "phase": "goal",
+  "goal": "After restart, recall the responsible lawyer and requested draft format from separate earlier sessions.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

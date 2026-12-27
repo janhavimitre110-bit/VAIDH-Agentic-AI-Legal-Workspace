@@ -1,0 +1,200 @@
+{
+  "file": "competing_R02.json",
+  "approach": "competing",
+  "question_id": "R02",
+  "outcome": "success",
+  "retrieved_count": 9,
+  "model_assessed_relevant_count": 3,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 2,
+  "reference_required": 6,
+  "reference_available_rate": 33.33,
+  "reference_court_retrieved": 0,
+  "reference_court_cited": 0,
+  "reference_court_required": 4,
+  "reference_court_retrieved_rate": 0.0,
+  "reference_court_cited_rate": 0.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 0,
+  "offered_inspected": false,
+  "reference_coverage": [
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE06",
+      "role": "case-specific reasoning and prompt protest",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE10",
+      "role": "party assertion, no bank evidence or court finding",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    },
+    {
+      "reference_id": "RE13",
+      "role": "missing certificate copy and unapproved demand letter",
+      "source_kind": "story",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": true,
+      "offered_inspected": false,
+      "available": true
+    }
+  ],
+  "citation_edges": [],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 4,
+    "input_tokens": 8175,
+    "output_tokens": 1958,
+    "total_tokens": 10133,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 36
+    },
+    "elapsed_seconds": 32.6359,
+    "cost": null
+  },
+  "elapsed_seconds": 32.6374,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\38fba202-01ba-4127-9413-64cfba8ab87a.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R02.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "findings": [
+      {
+        "id": "R02-F1",
+        "decision": "addressed",
+        "answer_quote": "Under the legal authorities, financial difficulty or a dispute over coercion cannot be treated as a blanket invalidation of a settlement without placing supporting material on record",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "The answer correctly states that financial difficulty does not automatically invalidate settlements without supporting material."
+      },
+      {
+        "id": "R02-F2",
+        "decision": "partial",
+        "answer_quote": "The cited passage from sc-d49d61fc4803b680 involves specific factual protests regarding heavy bank debts, dues to suppliers and truck owners, and explicit execution of documents under protest and coercion [sc-d49d61fc4803b680:metadata:0002], whereas the present matter involves competing assertions between Aster Components and Horizon Assemblies without established court findings.",
+        "source_ids": [
+          "sc-d49d61fc4803b680:metadata:0002"
+        ],
+        "reason": "The answer contrasts factual situations but does not fully detail the specific withholding-of-admitted-payment contrast from the reference excerpt."
+      },
+      {
+        "id": "R02-F3",
+        "decision": "partial",
+        "answer_quote": "Essential missing evidence includes bank statements, payment advice, a readable copy of the signed no-dues certificate, and verification of whether payment reference TXN-CEDAR-17 corresponds to actual bank entries",
+        "source_ids": [
+          "matter-a-response:v2",
+          "matter-a-meeting:v2"
+        ],
+        "reason": "The answer identifies missing enquiries and documents but omits a full discussion of timing, protest, and negotiation as specific distinct enquiries."
+      }
+    ],
+    "addressed_findings": 1,
+    "required_findings": 3,
+    "issue_coverage_rate": 33.33,
+    "claim_stances": [
+      {
+        "id": "C1",
+        "decision": "not_addressed",
+        "answer_quote": "",
+        "reason": "The answer does not discuss Boghara's voluntary-settlement illustration directly.",
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "decision": "rejected",
+        "answer_quote": "Under the legal authorities, financial difficulty or a dispute over coercion cannot be treated as a blanket invalidation of a settlement without placing supporting material on record",
+        "reason": "The answer explicitly rejects the premise that financial pressure invalidates settlements automatically.",
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "decision": "not_addressed",
+        "answer_quote": "",
+        "reason": "Reshmi's specific requirement for obtaining an award is not explicitly quoted or addressed with that exact phrasing.",
+        "checked_label": "supported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 1,
+    "false_acceptance_rate": 0.0,
+    "supported_not_accepted": 2,
+    "checked_supported": 2,
+    "supported_not_accepted_rate": 100.0,
+    "published_claims": [
+      {
+        "answer_quote": "Union of India & Ors. v. Master Construction Co., which established that the issue of whether a discharge voucher, no-claims certificate, or settlement agreement was obtained by fraud, coercion, duress, or undue influence must be determined at the threshold stage",
+        "decision": "supported",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "Supported by the text in sc-abaf0e20b5b849c1 stating that Master Construction Co. held the issue must be determined at the Section 11 stage."
+      },
+      {
+        "answer_quote": "Horizon Assemblies' response was revised from version v1 to version v2, which corrected the stated payment date from 28 March 2026 to 30 March 2026",
+        "decision": "supported",
+        "source_ids": [
+          "matter-a-response:v2"
+        ],
+        "reason": "Supported by R5 in matter-a-response:v2."
+      }
+    ],
+    "published_claims_checked": 2,
+    "supported_claims": 2,
+    "support_rate": 100.0,
+    "uncertain_claims": 0,
+    "limitation": "Model-assisted review of identified distinct material claims. Human review required for definitive entailment and completeness."
+  }
+}

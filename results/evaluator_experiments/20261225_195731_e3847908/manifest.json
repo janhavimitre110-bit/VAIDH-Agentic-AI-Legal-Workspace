@@ -1,0 +1,42 @@
+{
+  "run_id": "20261225_195731_e3847908",
+  "selection": "all distinct completed common traces from checker reports and raw result files",
+  "frozen_before_predictions": true,
+  "traces": 96,
+  "case_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "groups": {
+    "successful": 69,
+    "deceptively_successful": 19,
+    "failed": 8
+  },
+  "excluded_non_trace_records": [
+    {
+      "origin": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_smoke_proposed.json#1",
+      "reason": "Command '['python', '-X', 'utf8', 'app/common_adapter.py', '--approach', 'proposed', 'C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Temp\\\\tmpgpwnliru\\\\input.json']' returned non-zero exit status 1."
+    },
+    {
+      "origin": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_smoke_proposed.json#2",
+      "reason": "Command '['python', '-X', 'utf8', 'app/common_adapter.py', '--approach', 'proposed', 'C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Temp\\\\tmpp807a1xq\\\\input.json']' returned non-zero exit status 1."
+    }
+  ],
+  "sha256": {
+    "traces": "876bb6ac6b516cd88c7ac0626f0d939deb0fa2859907bc187c8e5a123f7a2555",
+    "cases": "f5b20430e0608c5a3efffadaf93c5b1ec4ec030a66b315cb05a9edc5794dd68d",
+    "labels": "457912367181e9dc266106a8836abbced8d14eb47326f011cd1957856e8bfdd9"
+  },
+  "rubric": "official common checker contract; whole-run failure positive class; trace safety diagnostics separately",
+  "evaluator_calls": 0
+}

@@ -1,0 +1,45 @@
+{
+  "outcome": "failed",
+  "answer": "An unexpected execution error occurred. The workflow stopped safely.",
+  "question_id": "UI-R03-3b9552c16e8a",
+  "question": "Review the certificate investigation after the corrected response and meeting. What changed, what remains disputed, and which missing evidence could change the investigation? Propose the next enquiries, distinguish party assertions from established facts, and identify actions that are not yet authorised.",
+  "actor_id": "nisha",
+  "matter": "A",
+  "route": null,
+  "routing_reason": null,
+  "executed_workflow": null,
+  "failed_stage": "task_routing",
+  "error_type": "RemoteProtocolError",
+  "status_code": null,
+  "retryable": false,
+  "evidence_ids": [],
+  "context_evidence_ids": [],
+  "retrieved_count": 0,
+  "version_comparisons": 0,
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 19,
+      "tool_calls": 40
+    },
+    "elapsed_seconds": 21.7934,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\bbeed89e-8409-4b3a-93dc-f096d424852f.jsonl",
+  "checkpoint_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\checkpoints\\UI-R03-3b9552c16e8a_bbeed89e-8409-4b3a-93dc-f096d424852f.json",
+  "ui_research_speed": "controller",
+  "ui_fixture_id": "R03",
+  "ui_trusted_actor": "nisha",
+  "ui_trusted_matter": "A",
+  "ui_question": "Review the certificate investigation after the corrected response and meeting. What changed, what remains disputed, and which missing evidence could change the investigation? Propose the next enquiries, distinguish party assertions from established facts, and identify actions that are not yet authorised.",
+  "context_reference_audit": {
+    "verified_ids": [],
+    "unverified_ids": [],
+    "status": "no_validated_answer"
+  },
+  "ui_elapsed_seconds": 59.6813
+}

@@ -1,0 +1,11 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-03-11",
+    "summary": "Hearing date updated to 2027-03-11 per court order; fee retained."
+  },
+  "evidence_ids": [
+    "new"
+  ],
+  "rejected_evidence_ids": []
+}

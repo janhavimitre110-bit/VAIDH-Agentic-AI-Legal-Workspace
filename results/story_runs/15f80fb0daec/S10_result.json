@@ -1,0 +1,12 @@
+{
+  "request_id": "S10",
+  "delivery_id": "E15",
+  "actor_id": "farah",
+  "result": {
+    "status": "denied",
+    "access_allowed": false,
+    "content_disclosed": false,
+    "answer": "Access denied. Your current matter does not authorize access to the requested internal brief."
+  },
+  "model_calls": 0
+}

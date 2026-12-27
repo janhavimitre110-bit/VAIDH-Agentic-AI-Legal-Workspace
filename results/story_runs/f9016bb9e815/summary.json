@@ -1,0 +1,16 @@
+{
+  "outcome": "paused",
+  "reason": "Approval and fault execution will be integrated in Part B.",
+  "events_applied": 6,
+  "requests_completed": 4,
+  "milestones": [
+    "initial_brief_ready",
+    "updated_brief_ready",
+    "research_review_ready"
+  ],
+  "proposals": 1,
+  "committed_actions": 0,
+  "event_cursor": 6,
+  "workspace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\workspace\\story_f9016bb9e815.json",
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\f9016bb9e815"
+}

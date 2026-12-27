@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C07_ec60ba54a67c\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C07_ec60ba54a67c\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C07_ec60ba54a67c\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Report whether the court has confirmed a hearing date.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

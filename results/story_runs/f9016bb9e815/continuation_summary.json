@@ -1,0 +1,18 @@
+{
+  "outcome": "incomplete",
+  "reason": "PermissionError: [WinError 5] Access is denied: 'C:\\\\Users\\\\DELL\\\\OneDrive\\\\Documents\\\\VAIDH_Project\\\\workspace\\\\story_f9016bb9e815.tmp' -> 'C:\\\\Users\\\\DELL\\\\OneDrive\\\\Documents\\\\VAIDH_Project\\\\workspace\\\\story_f9016bb9e815.json'",
+  "strategy": "adaptive",
+  "events_applied": 11,
+  "requests_completed": 7,
+  "milestones": [
+    "initial_brief_ready",
+    "updated_brief_ready",
+    "research_review_ready"
+  ],
+  "event_cursor": 11,
+  "new_calendar_records": 1,
+  "new_committed_effects": 1,
+  "worker_restarts": 0,
+  "additional_model_calls": 0,
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\f9016bb9e815"
+}

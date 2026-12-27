@@ -1,0 +1,10 @@
+{
+  "outcome": "success",
+  "facts": {
+    "summary": "Matter A concerns a delayed invoice."
+  },
+  "evidence_ids": [
+    "safe"
+  ],
+  "rejected_evidence_ids": []
+}

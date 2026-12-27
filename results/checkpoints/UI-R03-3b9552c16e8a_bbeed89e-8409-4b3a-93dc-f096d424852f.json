@@ -1,0 +1,26 @@
+{
+  "question_id": "UI-R03-3b9552c16e8a",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "task_routing",
+  "details": {
+    "outcome": "failed",
+    "error_type": "RemoteProtocolError",
+    "status_code": null,
+    "retryable": false
+  },
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 19,
+      "tool_calls": 40
+    },
+    "elapsed_seconds": 21.7946,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\bbeed89e-8409-4b3a-93dc-f096d424852f.jsonl"
+}

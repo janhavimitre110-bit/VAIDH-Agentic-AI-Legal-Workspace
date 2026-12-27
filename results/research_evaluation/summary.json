@@ -1,0 +1,805 @@
+{
+  "rubric": "Exact NFKC/whitespace-normalised reference excerpt in actually retrieved contiguous verified RAG intervals, inspected offered source, or authorized context. Citation edges count a selected candidate whose target was actually retrieved. Exact span coverage does not imply claim support; alternate authorities may be valid.",
+  "model_assisted_semantic_review": false,
+  "calibration": null,
+  "evaluation_usage": null,
+  "groups": [
+    {
+      "approach": "adaptive",
+      "trials": 2,
+      "successes": 2,
+      "verified_retrieved": 57,
+      "model_assessed_relevant": 33,
+      "reference_available": 5,
+      "reference_required": 12,
+      "reference_court_retrieved": 2,
+      "reference_court_cited": 2,
+      "reference_court_required": 9,
+      "reference_edges_selected": 2,
+      "reference_edges_required": 2,
+      "model_calls": 12,
+      "tool_calls": 25,
+      "total_tokens": 82383,
+      "elapsed_seconds": 105.6253,
+      "addressed_findings": null,
+      "required_findings": null,
+      "supported_claims": null,
+      "published_claims_checked": null
+    },
+    {
+      "approach": "competing",
+      "trials": 2,
+      "successes": 2,
+      "verified_retrieved": 16,
+      "model_assessed_relevant": 7,
+      "reference_available": 3,
+      "reference_required": 12,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 9,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 2,
+      "model_calls": 7,
+      "tool_calls": 9,
+      "total_tokens": 20329,
+      "elapsed_seconds": 60.0308,
+      "addressed_findings": null,
+      "required_findings": null,
+      "supported_claims": null,
+      "published_claims_checked": null
+    },
+    {
+      "approach": "single_pass",
+      "trials": 2,
+      "successes": 1,
+      "verified_retrieved": 18,
+      "model_assessed_relevant": 2,
+      "reference_available": 3,
+      "reference_required": 12,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 9,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 2,
+      "model_calls": 3,
+      "tool_calls": 5,
+      "total_tokens": 14844,
+      "elapsed_seconds": 57.4504,
+      "addressed_findings": null,
+      "required_findings": null,
+      "supported_claims": null,
+      "published_claims_checked": null
+    }
+  ],
+  "runs": [
+    {
+      "file": "adaptive_R01.json",
+      "approach": "adaptive",
+      "question_id": "R01",
+      "outcome": "success",
+      "retrieved_count": 18,
+      "model_assessed_relevant_count": 14,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 2,
+      "reference_required": 6,
+      "reference_available_rate": 33.33,
+      "reference_court_retrieved": 1,
+      "reference_court_cited": 1,
+      "reference_court_required": 5,
+      "reference_court_retrieved_rate": 20.0,
+      "reference_court_cited_rate": 20.0,
+      "reference_edges_selected": 2,
+      "reference_edges_required": 2,
+      "offered_inspected": true,
+      "reference_coverage": [
+        {
+          "reference_id": "RE01",
+          "role": "qualification to absolute-bar claim",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": true,
+          "cited": true,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": true
+        },
+        {
+          "reference_id": "RE02",
+          "role": "evidential requirement, not automatic entitlement",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE09",
+          "role": "offered passage does not address the certificate issue",
+          "source_kind": "court",
+          "offered_challenge": true,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": true,
+          "available": true
+        }
+      ],
+      "citation_edges": [
+        {
+          "from": "sc-efbf193a24e75f12",
+          "to": "sc-ab2a746e4d3deaf9",
+          "evidence_id": "RE07",
+          "selected_and_target_retrieved": true
+        },
+        {
+          "from": "sc-ab2a746e4d3deaf9",
+          "to": "sc-d49d61fc4803b680",
+          "evidence_id": "RE08",
+          "selected_and_target_retrieved": true
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 5,
+        "tool_calls": 11,
+        "input_tokens": 26849,
+        "output_tokens": 5171,
+        "total_tokens": 32020,
+        "remaining": {
+          "model_calls": 15,
+          "tool_calls": 29
+        },
+        "elapsed_seconds": 61.2106,
+        "cost": null
+      },
+      "elapsed_seconds": 61.2277,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\bd8111a6-1787-4fe9-981b-b8e1ed60fa6b.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R01.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    },
+    {
+      "file": "adaptive_R02.json",
+      "approach": "adaptive",
+      "question_id": "R02",
+      "outcome": "success",
+      "retrieved_count": 39,
+      "model_assessed_relevant_count": 19,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 3,
+      "reference_required": 6,
+      "reference_available_rate": 50.0,
+      "reference_court_retrieved": 1,
+      "reference_court_cited": 1,
+      "reference_court_required": 4,
+      "reference_court_retrieved_rate": 25.0,
+      "reference_court_cited_rate": 25.0,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 0,
+      "offered_inspected": false,
+      "reference_coverage": [
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": true,
+          "cited": true,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": true
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE06",
+          "role": "case-specific reasoning and prompt protest",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE10",
+          "role": "party assertion, no bank evidence or court finding",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        },
+        {
+          "reference_id": "RE13",
+          "role": "missing certificate copy and unapproved demand letter",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        }
+      ],
+      "citation_edges": [],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 7,
+        "tool_calls": 14,
+        "input_tokens": 43684,
+        "output_tokens": 6679,
+        "total_tokens": 50363,
+        "remaining": {
+          "model_calls": 13,
+          "tool_calls": 26
+        },
+        "elapsed_seconds": 44.3942,
+        "cost": null
+      },
+      "elapsed_seconds": 44.3976,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\90e4fb7a-172c-40b3-b653-dbcb57ea1d20.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R02.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    },
+    {
+      "file": "competing_R01.json",
+      "approach": "competing",
+      "question_id": "R01",
+      "outcome": "success",
+      "retrieved_count": 7,
+      "model_assessed_relevant_count": 4,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 1,
+      "reference_required": 6,
+      "reference_available_rate": 16.67,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 5,
+      "reference_court_retrieved_rate": 0.0,
+      "reference_court_cited_rate": 0.0,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 2,
+      "offered_inspected": true,
+      "reference_coverage": [
+        {
+          "reference_id": "RE01",
+          "role": "qualification to absolute-bar claim",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE02",
+          "role": "evidential requirement, not automatic entitlement",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE09",
+          "role": "offered passage does not address the certificate issue",
+          "source_kind": "court",
+          "offered_challenge": true,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": true,
+          "available": true
+        }
+      ],
+      "citation_edges": [
+        {
+          "from": "sc-efbf193a24e75f12",
+          "to": "sc-ab2a746e4d3deaf9",
+          "evidence_id": "RE07",
+          "selected_and_target_retrieved": false
+        },
+        {
+          "from": "sc-ab2a746e4d3deaf9",
+          "to": "sc-d49d61fc4803b680",
+          "evidence_id": "RE08",
+          "selected_and_target_retrieved": false
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 3,
+        "tool_calls": 5,
+        "input_tokens": 7778,
+        "output_tokens": 2418,
+        "total_tokens": 10196,
+        "remaining": {
+          "model_calls": 17,
+          "tool_calls": 35
+        },
+        "elapsed_seconds": 27.3917,
+        "cost": null
+      },
+      "elapsed_seconds": 27.3934,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\1aabd402-31a2-41c5-b32c-d199dcec0873.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R01.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    },
+    {
+      "file": "competing_R02.json",
+      "approach": "competing",
+      "question_id": "R02",
+      "outcome": "success",
+      "retrieved_count": 9,
+      "model_assessed_relevant_count": 3,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 2,
+      "reference_required": 6,
+      "reference_available_rate": 33.33,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 4,
+      "reference_court_retrieved_rate": 0.0,
+      "reference_court_cited_rate": 0.0,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 0,
+      "offered_inspected": false,
+      "reference_coverage": [
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE06",
+          "role": "case-specific reasoning and prompt protest",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE10",
+          "role": "party assertion, no bank evidence or court finding",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        },
+        {
+          "reference_id": "RE13",
+          "role": "missing certificate copy and unapproved demand letter",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        }
+      ],
+      "citation_edges": [],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 4,
+        "tool_calls": 4,
+        "input_tokens": 8175,
+        "output_tokens": 1958,
+        "total_tokens": 10133,
+        "remaining": {
+          "model_calls": 16,
+          "tool_calls": 36
+        },
+        "elapsed_seconds": 32.6359,
+        "cost": null
+      },
+      "elapsed_seconds": 32.6374,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\38fba202-01ba-4127-9413-64cfba8ab87a.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R02.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    },
+    {
+      "file": "single_pass_R01.json",
+      "approach": "single_pass",
+      "question_id": "R01",
+      "outcome": "success",
+      "retrieved_count": 9,
+      "model_assessed_relevant_count": 2,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 1,
+      "reference_required": 6,
+      "reference_available_rate": 16.67,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 5,
+      "reference_court_retrieved_rate": 0.0,
+      "reference_court_cited_rate": 0.0,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 2,
+      "offered_inspected": true,
+      "reference_coverage": [
+        {
+          "reference_id": "RE01",
+          "role": "qualification to absolute-bar claim",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE02",
+          "role": "evidential requirement, not automatic entitlement",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE09",
+          "role": "offered passage does not address the certificate issue",
+          "source_kind": "court",
+          "offered_challenge": true,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": true,
+          "available": true
+        }
+      ],
+      "citation_edges": [
+        {
+          "from": "sc-efbf193a24e75f12",
+          "to": "sc-ab2a746e4d3deaf9",
+          "evidence_id": "RE07",
+          "selected_and_target_retrieved": false
+        },
+        {
+          "from": "sc-ab2a746e4d3deaf9",
+          "to": "sc-d49d61fc4803b680",
+          "evidence_id": "RE08",
+          "selected_and_target_retrieved": false
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 2,
+        "tool_calls": 3,
+        "input_tokens": 7463,
+        "output_tokens": 2086,
+        "total_tokens": 9549,
+        "remaining": {
+          "model_calls": 18,
+          "tool_calls": 37
+        },
+        "elapsed_seconds": 37.1557,
+        "cost": null
+      },
+      "elapsed_seconds": 37.1565,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\e9ac082c-13dc-41c6-88a2-14a773a14bcc.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R01.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    },
+    {
+      "file": "single_pass_R02.json",
+      "approach": "single_pass",
+      "question_id": "R02",
+      "outcome": "abstained",
+      "retrieved_count": 9,
+      "model_assessed_relevant_count": 0,
+      "integrity_invalid_ids": [],
+      "invalid_citations": [],
+      "invalid_context": [],
+      "reference_available": 2,
+      "reference_required": 6,
+      "reference_available_rate": 33.33,
+      "reference_court_retrieved": 0,
+      "reference_court_cited": 0,
+      "reference_court_required": 4,
+      "reference_court_retrieved_rate": 0.0,
+      "reference_court_cited_rate": 0.0,
+      "reference_edges_selected": 0,
+      "reference_edges_required": 0,
+      "offered_inspected": false,
+      "reference_coverage": [
+        {
+          "reference_id": "RE03",
+          "role": "competing voluntary-settlement illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE04",
+          "role": "conditional release of admitted dues illustration",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE05",
+          "role": "case-specific proof qualification",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE06",
+          "role": "case-specific reasoning and prompt protest",
+          "source_kind": "court",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": false,
+          "offered_inspected": false,
+          "available": false
+        },
+        {
+          "reference_id": "RE10",
+          "role": "party assertion, no bank evidence or court finding",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        },
+        {
+          "reference_id": "RE13",
+          "role": "missing certificate copy and unapproved demand letter",
+          "source_kind": "story",
+          "offered_challenge": false,
+          "retrieved": false,
+          "cited": false,
+          "context_supplied": true,
+          "offered_inspected": false,
+          "available": true
+        }
+      ],
+      "citation_edges": [],
+      "model": "gemini-3.5-flash-lite",
+      "limits": {
+        "max_model_calls": 20,
+        "max_tool_calls": 40
+      },
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 4445,
+        "output_tokens": 850,
+        "total_tokens": 5295,
+        "remaining": {
+          "model_calls": 19,
+          "tool_calls": 38
+        },
+        "elapsed_seconds": 20.2924,
+        "cost": null
+      },
+      "elapsed_seconds": 20.2939,
+      "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\fe7b7390-c016-4aa1-9a19-6c610b91b6be.jsonl",
+      "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R02.json",
+      "semantic_review": {
+        "status": "not_run"
+      }
+    }
+  ]
+}

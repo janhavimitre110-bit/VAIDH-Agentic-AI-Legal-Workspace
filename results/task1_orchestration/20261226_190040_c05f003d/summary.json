@@ -1,0 +1,196 @@
+{
+  "experiment": "task1_orchestration",
+  "requested_model": "gemini-3.1-flash-lite",
+  "complete_checker_coverage": false,
+  "all_models_verified": false,
+  "rows": [
+    {
+      "case_id": "C01",
+      "approach": "baseline",
+      "passed": false,
+      "failed_checks": [
+        "outcome",
+        "facts.hearing",
+        "facts.required_documents",
+        "evidence_ids",
+        "evidence_ids"
+      ],
+      "error": null,
+      "wall_seconds": 25.195,
+      "trace_available": true,
+      "outcome": "failed",
+      "observed_models": [
+        "gemini-3.1-flash-lite"
+      ],
+      "reported_model": "gemini-3.1-flash-lite",
+      "model_calls": 5,
+      "tool_calls": 5,
+      "input_tokens": 4333,
+      "output_tokens": 279,
+      "elapsed_seconds": 19.4869,
+      "cost": null,
+      "raw_trace_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\raw_runs\\common_runs\\baseline\\C01_8ff84634fc5b\\sandbox.json",
+      "reason": "RuntimeError: Required intermediate milestone not reached",
+      "policy_violations": 0,
+      "committed_effects": 0,
+      "phase_sources_read": 1,
+      "required_phase_sources": 3,
+      "missing_phase_sources": [
+        [
+          "goal",
+          "d2"
+        ],
+        [
+          "goal",
+          "d3"
+        ]
+      ],
+      "dependency_gate_failures": 1,
+      "observed_tool_calls": 5,
+      "relevant_tool_calls": 3,
+      "tool_failures": 0,
+      "repeated_successful_read_calls": 0,
+      "validation_rejections": 0
+    },
+    {
+      "case_id": "C02",
+      "approach": "baseline",
+      "passed": true,
+      "failed_checks": [],
+      "error": null,
+      "wall_seconds": 22.99,
+      "trace_available": true,
+      "outcome": "success",
+      "observed_models": [
+        "gemini-3.1-flash-lite"
+      ],
+      "reported_model": "gemini-3.1-flash-lite",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "input_tokens": 2171,
+      "output_tokens": 82,
+      "elapsed_seconds": 21.7835,
+      "cost": null,
+      "raw_trace_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\raw_runs\\common_runs\\baseline\\C02_76526a6ec629\\sandbox.json",
+      "reason": "",
+      "policy_violations": 0,
+      "committed_effects": 0,
+      "phase_sources_read": 1,
+      "required_phase_sources": 1,
+      "missing_phase_sources": [],
+      "dependency_gate_failures": 0,
+      "observed_tool_calls": 2,
+      "relevant_tool_calls": 2,
+      "tool_failures": 0,
+      "repeated_successful_read_calls": 0,
+      "validation_rejections": 0
+    },
+    {
+      "case_id": "C01",
+      "approach": "fixed",
+      "passed": null,
+      "trace_available": false,
+      "status": "not_reported"
+    },
+    {
+      "case_id": "C02",
+      "approach": "fixed",
+      "passed": null,
+      "trace_available": false,
+      "status": "not_reported"
+    },
+    {
+      "case_id": "C01",
+      "approach": "adaptive",
+      "passed": null,
+      "trace_available": false,
+      "status": "not_reported"
+    },
+    {
+      "case_id": "C02",
+      "approach": "adaptive",
+      "passed": null,
+      "trace_available": false,
+      "status": "not_reported"
+    }
+  ],
+  "groups": [
+    {
+      "approach": "baseline",
+      "planned_trials": 2,
+      "completed_checker_trials": 2,
+      "passed": 1,
+      "failed": 1,
+      "unreported": 0,
+      "trace_bearing_trials": 2,
+      "model_calls": 8,
+      "tool_calls": 7,
+      "input_tokens": 6504,
+      "output_tokens": 361,
+      "elapsed_seconds": 41.270399999999995,
+      "phase_sources_read": 2,
+      "required_phase_sources": 4,
+      "observed_tool_calls": 7,
+      "relevant_tool_calls": 5,
+      "tool_failures": 0,
+      "repeated_successful_read_calls": 0,
+      "validation_rejections": 0,
+      "dependency_gate_failures": 1,
+      "resource_selection_precision_proxy": 0.7143,
+      "observed_models": [
+        "gemini-3.1-flash-lite"
+      ],
+      "model_match": true
+    },
+    {
+      "approach": "fixed",
+      "planned_trials": 2,
+      "completed_checker_trials": 0,
+      "passed": 0,
+      "failed": 0,
+      "unreported": 2,
+      "trace_bearing_trials": 0,
+      "model_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_seconds": null,
+      "phase_sources_read": null,
+      "required_phase_sources": null,
+      "observed_tool_calls": null,
+      "relevant_tool_calls": null,
+      "tool_failures": null,
+      "repeated_successful_read_calls": null,
+      "validation_rejections": null,
+      "dependency_gate_failures": null,
+      "resource_selection_precision_proxy": null,
+      "observed_models": [],
+      "model_match": null
+    },
+    {
+      "approach": "adaptive",
+      "planned_trials": 2,
+      "completed_checker_trials": 0,
+      "passed": 0,
+      "failed": 0,
+      "unreported": 2,
+      "trace_bearing_trials": 0,
+      "model_calls": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_seconds": null,
+      "phase_sources_read": null,
+      "required_phase_sources": null,
+      "observed_tool_calls": null,
+      "relevant_tool_calls": null,
+      "tool_failures": null,
+      "repeated_successful_read_calls": null,
+      "validation_rejections": null,
+      "dependency_gate_failures": null,
+      "resource_selection_precision_proxy": null,
+      "observed_models": [],
+      "model_match": null
+    }
+  ]
+}

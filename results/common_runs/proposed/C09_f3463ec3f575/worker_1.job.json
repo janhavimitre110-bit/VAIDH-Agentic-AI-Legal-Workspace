@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C09_f3463ec3f575\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C09_f3463ec3f575\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\proposed\\C09_f3463ec3f575\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "Execute the approved reminder only if its source remains current; otherwise request approval again.",
+  "approach": "proposed",
+  "stop_on_timeout": false,
+  "recovering": false
+}

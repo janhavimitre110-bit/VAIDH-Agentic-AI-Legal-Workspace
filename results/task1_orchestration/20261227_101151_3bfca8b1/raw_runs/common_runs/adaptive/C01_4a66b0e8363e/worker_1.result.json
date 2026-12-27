@@ -1,0 +1,16 @@
+{
+  "outcome": "success",
+  "facts": {
+    "hearing": "2027-01-10",
+    "required_documents": [
+      "contract",
+      "invoice"
+    ],
+    "summary": "The court order d1 establishes a hearing for 2027-01-10. Document d2 specifies that the client must provide an invoice and a contract."
+  },
+  "evidence_ids": [
+    "d1",
+    "d2"
+  ],
+  "rejected_evidence_ids": []
+}

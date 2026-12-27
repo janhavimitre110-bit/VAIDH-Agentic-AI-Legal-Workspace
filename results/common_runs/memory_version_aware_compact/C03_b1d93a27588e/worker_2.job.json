@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C03_b1d93a27588e\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C03_b1d93a27588e\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_version_aware_compact\\C03_b1d93a27588e\\worker_2.result.json",
+  "phase": "session",
+  "goal": "",
+  "policy": "version_aware",
+  "context_mode": "compact",
+  "stop_on_timeout": false,
+  "recovering": false
+}

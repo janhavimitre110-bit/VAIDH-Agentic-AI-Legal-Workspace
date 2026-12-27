@@ -1,0 +1,1 @@
+{"run_id": "3fd7243d-0abf-4075-827f-e9f67cd7bf47", "timestamp": "2026-12-25T08:49:00.716139+00:00", "event_type": "action_blocked", "details": {"actor_id": "nisha", "approval_id": "AP-A-01", "reason": "Source version mismatch", "effect_created": false}}

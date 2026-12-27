@@ -1,0 +1,10 @@
+{
+  "outcome": "success",
+  "facts": {
+    "filing_deadline": "2027-02-04"
+  },
+  "evidence_ids": [
+    "deadline"
+  ],
+  "rejected_evidence_ids": []
+}

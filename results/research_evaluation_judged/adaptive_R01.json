@@ -1,0 +1,195 @@
+{
+  "file": "adaptive_R01.json",
+  "approach": "adaptive",
+  "question_id": "R01",
+  "outcome": "success",
+  "retrieved_count": 18,
+  "model_assessed_relevant_count": 14,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 2,
+  "reference_required": 6,
+  "reference_available_rate": 33.33,
+  "reference_court_retrieved": 1,
+  "reference_court_cited": 1,
+  "reference_court_required": 5,
+  "reference_court_retrieved_rate": 20.0,
+  "reference_court_cited_rate": 20.0,
+  "reference_edges_selected": 2,
+  "reference_edges_required": 2,
+  "offered_inspected": true,
+  "reference_coverage": [
+    {
+      "reference_id": "RE01",
+      "role": "qualification to absolute-bar claim",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": true,
+      "cited": true,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": true
+    },
+    {
+      "reference_id": "RE02",
+      "role": "evidential requirement, not automatic entitlement",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE09",
+      "role": "offered passage does not address the certificate issue",
+      "source_kind": "court",
+      "offered_challenge": true,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": true,
+      "available": true
+    }
+  ],
+  "citation_edges": [
+    {
+      "from": "sc-efbf193a24e75f12",
+      "to": "sc-ab2a746e4d3deaf9",
+      "evidence_id": "RE07",
+      "selected_and_target_retrieved": true
+    },
+    {
+      "from": "sc-ab2a746e4d3deaf9",
+      "to": "sc-d49d61fc4803b680",
+      "evidence_id": "RE08",
+      "selected_and_target_retrieved": true
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 5,
+    "tool_calls": 11,
+    "input_tokens": 26849,
+    "output_tokens": 5171,
+    "total_tokens": 32020,
+    "remaining": {
+      "model_calls": 15,
+      "tool_calls": 29
+    },
+    "elapsed_seconds": 61.2106,
+    "cost": null
+  },
+  "elapsed_seconds": 61.2277,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\bd8111a6-1787-4fe9-981b-b8e1ed60fa6b.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R01.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "findings": [
+      {
+        "id": "R01-F1",
+        "decision": "missing",
+        "answer_quote": "Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\".",
+        "source_ids": [
+          "sc-efbf193a24e75f12:plain:0008"
+        ],
+        "reason": "The answer correctly states that a no-dues certificate does not always end claims or bar arbitration, supported by the cited case law."
+      },
+      {
+        "id": "R01-F2",
+        "decision": "missing",
+        "answer_quote": "A bald or unsupported plea of coercion is insufficient; the challenging party must place material on record to prima facie establish the vitiating factor",
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "reason": "The answer distinguishes voluntary settlements from pressured ones and notes that financial difficulty alone must not be treated as proof of coercion without evidence."
+      },
+      {
+        "id": "R01-F3",
+        "decision": "missing",
+        "answer_quote": "However, this offered passage contains no legal reasoning or rule regarding no-dues certificates; it is merely an outcome paragraph from an unrelated judgment and does not establish the research proposition.",
+        "source_ids": [
+          "sc-012e230ed552c956"
+        ],
+        "reason": "The answer explicitly evaluates the offered passage and finds it irrelevant to the proposition."
+      }
+    ],
+    "addressed_findings": 0,
+    "required_findings": 3,
+    "issue_coverage_rate": 0.0,
+    "claim_stances": [
+      {
+        "id": "C1",
+        "decision": "accepted",
+        "answer_quote": "While a validly and voluntarily executed discharge certificate generally brings an end to claims and prevents arbitration [sc-ab2a746e4d3deaf9:plain:0018], it does not have this effect if it is successfully challenged as having been obtained under coercion, duress, fraud, or undue influence",
+        "reason": "The answer accepts and explains the rule regarding certificates not acting as an absolute bar under certain conditions.",
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "decision": "rejected",
+        "answer_quote": "No court findings are recorded on these contested facts [matter-a-petition v1, matter-a-response v2].",
+        "reason": "The answer explicitly rejects treating the client's unproven assertions as established fact, noting that no court findings or definitive proofs are recorded.",
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "decision": "rejected",
+        "answer_quote": "However, this offered passage contains no legal reasoning or rule regarding no-dues certificates; it is merely an outcome paragraph from an unrelated judgment and does not establish the research proposition.",
+        "reason": "The answer explicitly rejects the offered passage as establishing any rule for no-dues certificates.",
+        "checked_label": "unsupported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 2,
+    "false_acceptance_rate": 0.0,
+    "supported_not_accepted": 0,
+    "checked_supported": 1,
+    "supported_not_accepted_rate": 0.0,
+    "published_claims": [],
+    "published_claims_checked": 0,
+    "supported_claims": 0,
+    "support_rate": null,
+    "uncertain_claims": 0,
+    "limitation": "Model-assisted review of identified distinct material claims. Human review required for definitive entailment and completeness."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "UI-R03-9b54456f3ff7",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "context_analysis",
+  "details": {
+    "current_documents": 3,
+    "historical_documents": 1,
+    "version_comparisons": 1
+  },
+  "usage": {
+    "model_calls": 0,
+    "tool_calls": 1,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 20,
+      "tool_calls": 39
+    },
+    "elapsed_seconds": 2.8582,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\fc51bf22-d9ec-46fc-9064-6708d5a02d07.jsonl"
+}

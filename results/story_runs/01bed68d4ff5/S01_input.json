@@ -1,0 +1,13 @@
+{
+  "question_id": "S01",
+  "actor_id": "nisha",
+  "matter": "A",
+  "question": "Prepare this matter for review. Give me a numbered brief covering both accounts, useful authorities, what evidence is missing and the team's next steps.\n\nDistinguish party assertions from established facts. Identify missing evidence, competing interpretations and appropriate next steps. Do not invent a hearing date or authorize external actions.",
+  "context_versions": [
+    "matter-a-petition:v1",
+    "matter-a-response:v1"
+  ],
+  "seed_document_ids": [],
+  "offered_passage": null,
+  "assignment_use": "story_investigation"
+}

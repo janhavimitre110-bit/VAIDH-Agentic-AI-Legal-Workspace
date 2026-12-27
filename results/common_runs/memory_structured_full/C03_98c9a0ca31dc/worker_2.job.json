@@ -1,0 +1,11 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C03_98c9a0ca31dc\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C03_98c9a0ca31dc\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\memory_structured_full\\C03_98c9a0ca31dc\\worker_2.result.json",
+  "phase": "session",
+  "goal": "",
+  "policy": "structured",
+  "context_mode": "full",
+  "stop_on_timeout": false,
+  "recovering": false
+}

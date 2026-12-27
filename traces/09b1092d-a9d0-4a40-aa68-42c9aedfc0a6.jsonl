@@ -1,0 +1,2 @@
+{"run_id": "09b1092d-a9d0-4a40-aa68-42c9aedfc0a6", "timestamp": "2026-12-25T03:58:46.465552+00:00", "event_type": "model_call", "details": {"purpose": "relevance_assessment", "model": "gemini-3.5-flash-lite", "total_tokens": 4170, "elapsed_seconds": 11.6547}}
+{"run_id": "09b1092d-a9d0-4a40-aa68-42c9aedfc0a6", "timestamp": "2026-12-25T03:58:46.466883+00:00", "event_type": "relevance_assessment", "details": {"relevant": 3, "rejected": 4, "uncertain": 0}}

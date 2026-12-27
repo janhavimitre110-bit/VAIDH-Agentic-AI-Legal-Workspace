@@ -1,0 +1,321 @@
+{
+  "experiment": "task3_investigation",
+  "approach": "single_pass",
+  "question_id": "R02",
+  "question": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+  "actor_id": "arjun",
+  "matter": "A",
+  "outcome": "abstained",
+  "answer": "Unable to produce a validated answer.",
+  "validation_error": "No verified legal evidence",
+  "evidence_ids": [],
+  "rejected_evidence_ids": [
+    "sc-abaf0e20b5b849c1:metadata:0017",
+    "sc-abaf0e20b5b849c1:metadata:0029",
+    "sc-737608da632f41d1:metadata:0016",
+    "sc-4c4284c9c3e39208:metadata:0002",
+    "sc-737608da632f41d1:metadata:0015",
+    "sc-f779aac6b4d00d4a:metadata:0006",
+    "sc-f779aac6b4d00d4a:metadata:0005",
+    "sc-c99fe723734e332b:metadata:0006",
+    "sc-71a194b827fe7b96:metadata:0026"
+  ],
+  "context": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "supersedes": null,
+      "text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "supersedes": "v1",
+      "text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "version": "v2",
+      "supersedes": null,
+      "text": "Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n"
+    }
+  ],
+  "offered_passage": null,
+  "research_branches": [
+    {
+      "branch": "single_query",
+      "query": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement. Investigate whether the supplied judgments support that rule. Compare the factual situations and identify what remains to be established before using them for this matter.",
+      "strategy": "metadata",
+      "top_k": 9,
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-abaf0e20b5b849c1:metadata:0029",
+        "sc-737608da632f41d1:metadata:0016",
+        "sc-4c4284c9c3e39208:metadata:0002",
+        "sc-737608da632f41d1:metadata:0015",
+        "sc-f779aac6b4d00d4a:metadata:0006",
+        "sc-f779aac6b4d00d4a:metadata:0005",
+        "sc-c99fe723734e332b:metadata:0006",
+        "sc-71a194b827fe7b96:metadata:0026"
+      ]
+    }
+  ],
+  "citation_traversal": [],
+  "initial_retrieved_count": 9,
+  "initial_relevant_count": 0,
+  "recovery_triggered": false,
+  "recovery_passage_count": 0,
+  "retrieved_count": 9,
+  "verified_count": 9,
+  "integrity_rejected_count": 0,
+  "integrity_rejections": [],
+  "relevant_count": 0,
+  "rejected_count": 9,
+  "uncertain_count": 0,
+  "retrieved_evidence": [
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 28900,
+      "source_end": 30900,
+      "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+      "score": 0.5505466461181641,
+      "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+    },
+    {
+      "chunk_id": "sc-abaf0e20b5b849c1:metadata:0029",
+      "document_id": "sc-abaf0e20b5b849c1",
+      "source_version": "rag_metadata",
+      "source_start": 49300,
+      "source_end": 51300,
+      "text": "1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held to be valid, it would require the arbitrator to resolve the issues that have arisen.\" In paragraph 154.4, it has been concluded that : \"154.4. Rarely as a demurrer the court may interfere at Section 8 or 11 stage when it is manifestly and ex facie certain that the arbitration agreement is non-existent, invalid or the disputes are non-arbitrable, though the nature and facet of non-arbitrability would, to some extent, determine the level and nature of judicial scrutiny. The restricted and limited review is to check and protect parties from being forced to arbitrate when the matter is demonstrably \"non-arbitrable\" and to cut off the deadwood. The court by default would refer the matter when contentions relating to non-arbitrability are plainly arguable; when consideration in summary proceedings would be insufficient and inconclusive; when facts are contested; when the party opposing arbitration adopts delaying tactics or impairs conduct of arbitration proceedings. This is not the stage for the court to enter into a mini trial or elaborate review so as to usurp the jurisdiction of the Arbitral Tribunal but to affirm and uphold integrity and efficacy of arbitration as an alternative dispute resolution mechanism.\" (emphasis supplied) In paragraph 244.4 it was concluded that : \"244.4. The court should refer a matter if the validity of the arbitration agreement cannot be determined on a prima facie basis, as laid down above i.e. \"when in doubt, do refer\".\n\n37. The upshot of the judgment in Vidya Drolia is affirmation of the position of law expounded in Duro Felguera and Mayavati Trading, which continue to hold the field. It must be understood clearly that Vidya Drolia has not re",
+      "score": 0.5500308871269226,
+      "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+    },
+    {
+      "chunk_id": "sc-737608da632f41d1:metadata:0016",
+      "document_id": "sc-737608da632f41d1",
+      "source_version": "rag_metadata",
+      "source_start": 27200,
+      "source_end": 29200,
+      "text": "nding is recorded that it was illegal, void or not in consonance with law. As Prof. Wade states: \"The principle must be equally true even where the 'brand of invalidity' is plainly visible: for there also the order can effectively be resisted in law only by obtaining the decision of the Court\". He further states: \"The truth of the matter is that the court will invalidate an order only if the right remedy is sought by the right person in the right proceedings and circumstances. The order may be hypothetically a nullity, but the Court may refuse to quash it because of the plaintiff's lack of standing, because he does not deserve a discretionary remedy, because he has waived his rights, or for some other legal reason. In any such case the 'void' order remains effective and is, in reality, valid. It follows that an order may be void for one purpose and valid for another, and that it may be void against one person but valid against another.\" xx xx xx xx 38. A similar question came up for consideration before this Court in State of Punjab and Ors. v. Gurdev Singh (1992) ILLJ 283 SC .. 39. Setting aside the decree passed by all the Courts and referring to several cases, this Court held that if the party aggrieved by invalidity of the order intends to approach the Court for declaration that the order against him was inoperative, he must come before the Court within the period prescribed by limitation. \"If the statutory time of limitation expires, the Court cannot give the declaration sought for\".\"\n\n25. Reference may also be made to the decisions of this Court in R. Thiruvirkolam v. Presiding Officer and Anr. (1997) 1 SCC 9, State of Kerala v. M.K. Kunhikannan Nambiar Manjeri Manikoth, Naduvil (dead) and Ors. (1996) 1 SCC 435 and Tayabbhai M. Bagasarwalla & Anr. v. Hind Rubber Industries Pvt. Ltd. etc. (1997) 3 SCC 443, where this Court has held that an order will remain effective and lead to legal consequences unless the same is declared to be invalid by a competent court.\n",
+      "score": 0.5485848188400269,
+      "source_text_sha256": "7d42db24a24ce851b828ac692ba8ae536d0dd64f540d2ccd758dd036b73e08ca"
+    },
+    {
+      "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+      "document_id": "sc-4c4284c9c3e39208",
+      "source_version": "rag_metadata",
+      "source_start": 3400,
+      "source_end": 5400,
+      "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+      "score": 0.5460254549980164,
+      "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68"
+    },
+    {
+      "chunk_id": "sc-737608da632f41d1:metadata:0015",
+      "document_id": "sc-737608da632f41d1",
+      "source_version": "rag_metadata",
+      "source_start": 25500,
+      "source_end": 27500,
+      "text": "are taken at law to establish the cause of invalidity and to get it quashed or otherwise upset, it will remain as effective for its ostensible purpose as the most impeccable of orders. This must be equally true even where the brand of invalidity is plainly visible : for there also the order can effectively be resisted in law only by obtaining the decision of the court. The necessity of recourse to the court has been pointed put repeatedly in the House of Lords and Privy Council without distinction between patent and latent defects.\"\n\n23. The above case was approved by this Court in Krishnadevi Malchand Kamathia & Ors. v. Bombay Environmental Action Group and Ors. (2011) 3 SCC 363, where this Court observed: \"19. Thus, from the above it emerges that even if the order/notification is void/voidable, the party aggrieved by the same cannot decide that the said order/notification is not binding upon it. It has to approach the court for seeking such declaration. The order may be hypothetically a nullity and even if its invalidity is challenged before the court in a given circumstance, the court may refuse to quash the same on various grounds including the standing of the Petitioner or on the ground of delay or on the doctrine of waiver or any other legal reason. The order may be void for one purpose or for one person, it may not be so for another purpose or another person.\"\n\n24. To the same effect is the decision of this Court in Pune Municipal Corporation v. State of Maharashtra and Ors (2007) 5 SCC 211, where this Court discussed the need for determination of invalidity of an order for public purposes: \"36. It is well settled that no order can be ignored altogether unless a finding is recorded that it was illegal, void or not in consonance with law. As Prof. Wade states: \"The principle must be equally true even where the 'brand of invalidity' is plainly visible: for there also the order can effectively be resisted in law only by obtaining the decision of the Court\". He f",
+      "score": 0.519183337688446,
+      "source_text_sha256": "7d42db24a24ce851b828ac692ba8ae536d0dd64f540d2ccd758dd036b73e08ca"
+    },
+    {
+      "chunk_id": "sc-f779aac6b4d00d4a:metadata:0006",
+      "document_id": "sc-f779aac6b4d00d4a",
+      "source_version": "rag_metadata",
+      "source_start": 10200,
+      "source_end": 12200,
+      "text": "e to arbitration. Equally I see no reason why, if at the time when they purport, to make the contract they foresee the possibility of such a dispute arising, they should not provide in the contract itself for the submission to arbitration of a dispute whether the contract ever bound them or continues to do so.. It may require very clear language to effect this result, and it may be true to say that such a contract is really collateral to the agreement supposed to have been made, but I do not see why it should not be done\".\n\nBut these dicta must be read with the following observations in the same speech: \"Where the contract itself is repudiated in the sense that the original existence or its binding force is challenged, e. g., where it is said that the parties never were ad idem, or where it is said that the contract is voidable ab initio (e. g., in cases of fraud, misrepresentation or mistake) and that it has been avoided, the parties are not bound by any contract and escape the obligation to perform any of its terms including the arbitration clause unless the provisions of that clause are wide enough to include the question of jurisdiction\" According to Lord Porter, then; there can be an agreement to refer a dispute as to the validity of a contract to arbitration, that where such an agreement is part of the contract which is impugned as invalid, then it can have no existence apart from it and there can be no reference based thereon, but where such an agreement is distinct and separate from the impugned contract. a reference pursuant thereto will be valid and if is possible that both these agreements might be contained in one document.\n\n192 The law is thus summarised in Halsburys Laws of England, Third Edition, Vol. 2, p. 24,. par& 56: The matter in question in the legal proceedings which it is sought to stay must be within the scope of the arbitration agreement.. If, however, the point in dispute is whether the contract containing the clause was ever entered into a",
+      "score": 0.5172963738441467,
+      "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777"
+    },
+    {
+      "chunk_id": "sc-f779aac6b4d00d4a:metadata:0005",
+      "document_id": "sc-f779aac6b4d00d4a",
+      "source_version": "rag_metadata",
+      "source_start": 8500,
+      "source_end": 10500,
+      "text": "ct. If there has never been a contract at all, there has never been as part of it an agreement to arbitrate. The greater includes the less. Further, a claim to set aside a contract on such grounds as fraud, duress or essential error cannot be the subject matter of a reference under an arbitration clause in the contract sought to be set aside.\" in the speech of Lord Wright there are the following observations on which the appellants rely: \"Hence, if the question is whether the alleged contract was void for illegality or being voidable was avoided because induced by fraud or misrepresentation, or on the ground of mistake, it depends on the terms of the submission whether the dispute falls within the arbitrator's jurisdiction.\" The argument is that if the arbitration clause is general and unqualified it will include a question as to the legality of a contract also. The above observation does lend support to the view that if it was a term of the contract that a dispute as to its legality could be referred to arbitration, then it is valid. If that is what was meant by Lord Wright it maybe difficult to reconcile it with the view expressed in the passages already cited. But it is to be noted that the noble Lord wound up with the following observation \"Finally, I agree with the general conclusions on the matter summarised by the Lord Chancellor in the closing paragraphs of his opinion\".\n\nThe appellants also rely on the following observations in the speech of Lord Porter: \"If two parties purports to enter into a contract and a dispute arises whether they have done so or not, or whether the alleged contract is binding on them. I see no reason why .-hey should not submit that dispute to arbitration. Equally I see no reason why, if at the time when they purport, to make the contract they foresee the possibility of such a dispute arising, they should not provide in the contract itself for the submission to arbitration of a dispute whether the contract ever bound them or continue",
+      "score": 0.517263650894165,
+      "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777"
+    },
+    {
+      "chunk_id": "sc-c99fe723734e332b:metadata:0006",
+      "document_id": "sc-c99fe723734e332b",
+      "source_version": "rag_metadata",
+      "source_start": 10200,
+      "source_end": 12200,
+      "text": ". 3,000/- and on pledge of goods up to Rs. 25,000/-. Beyond that limit it is the Board that can sanction loans. We may now examine how far the contention of the appellants that the procedure prescribed by the Act and the Rules is opposed to rules of natural justice is well founded. The first complaint is that it is it the Managing Director, who is in charge of the day to day administration of the Bank, and that therefore he is not the proper person to decide the dispute, because his own action must be under challenge. We see no force in this contention. The Managing Director is a high ranking official on a salary scale of Rs. 1,600-100-2,500, with a free furnished residence. He has no personal interest in the transaction and there is no question of bias, or any conflict between his interest and duty. Loans are sanctioned by the appropriate authorities under the Rules, and the customer operates on the account through cheques and deposit receipts, and there could be no question of any attack on the actions of the Managing Director. How unsubstantial this objection is will be seen from the fact that the loan dated May 23, 1953, with which we are concerned could have been sanctioned under the Rules, not by the Managing Director, but only by the Board.\"\n\nAt this stage even though this does not concern this point the further observations made may also be reproduced as they have a bearing on other points urged before us: - \"It is then said that the hearing before the Managing Director is perfunctory, that under Rule 6, he is only to examine the objections stated in the written statement \"in the light of the relevant records of the department\" and decide the dispute, and that there is thus no real opportunity afforded to the parties to present their case. This argument proceeds on a misconception of the true scope of Rule 6. It does not bar the parties from examining witnesses or producing other documentary evidence. The Managing Director, has, under this Rule, to examine t",
+      "score": 0.5144785642623901,
+      "source_text_sha256": "81a493ae213bdeaa60d76371489c9664a39a41615c9ca5c9468ff6cd87f79c0d"
+    },
+    {
+      "chunk_id": "sc-71a194b827fe7b96:metadata:0026",
+      "document_id": "sc-71a194b827fe7b96",
+      "source_version": "rag_metadata",
+      "source_start": 44200,
+      "source_end": 46200,
+      "text": "se, the same has to be distributed to the dues of the members and non-members. It bears repetition to state that there does not exist any distinction between a member and a non-member in terms of Rule 16 and in the event the amount of the card money available at the hands of the Exchange is not sufficient to satisfy all the claims, the same has to be distributed on a pro-rata basis. However, any amount remaining surplus even thereafter would be subject to a decision of the Governing Board. The Governing Board may in a given situation having regard to the hardship which may be faced by the members and non-members in realising their dues may direct that such amount would be available for disbursement towards the said dues. It, however, we may hasten to add, is free to apply the surplus for a different purpose which, evidently cannot be de' hors the purpose and object for which the Exchange has been constituted.\n\nUnfortunately before the High Court, it has not been disclosed that any date has been prescribed in terms of clause 7 of Bye-law 343. In its first affidavit, the Exchange has categorically stated that they had enough surplus at its hands wherefrom the claim of the respondents could be satisfied. It, however, as noticed hereinbefore, filed an additional affidavit as also a further affidavit taking a different stand. As indicated hereinbefore, before us as also, a statement has been filed for the purpose of showing that there exists a shortfall of Rs.70 lakhs.\n\nThe manner in which the Exchange has dealt with the matter to say the least is unfortunate.\n\nThe learned Single Judge noted the admission made by the Exchange to the effect that the Defaulters' Committee called in and realised the security and margin money and securities deposited by the defaulted member and recovered monies, securities and other assets due, payable or deliverable to the defaulted member. It noticed that a sum of Rs.50 lakhs which the Defaulters' Committee would distribute ratably on pro ",
+      "score": 0.5119867324829102,
+      "source_text_sha256": "bf28914eeefb04c8b0e44019862741321560e297fbfbda927496cffd78320f5e"
+    }
+  ],
+  "evidence": [],
+  "assessment": {
+    "relevant": [],
+    "rejected": [
+      {
+        "category": "rejected",
+        "reason": "The passage discusses the threshold powers of courts and arbitral tribunals under the Arbitration and Conciliation Act, including fraud, coercion, duress, or undue influence, but does not address whether financial difficulty necessarily invalidates a full-and-final settlement.",
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.5505466461181641,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "The text addresses judicial review and interference at Section 8 or 11 stages of the Arbitration Act, specifically concerning the non-existence or invalidity of arbitration agreements, without discussing financial difficulty or full-and-final settlements.",
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0029",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 49300,
+          "source_end": 51300,
+          "text": "1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held to be valid, it would require the arbitrator to resolve the issues that have arisen.\" In paragraph 154.4, it has been concluded that : \"154.4. Rarely as a demurrer the court may interfere at Section 8 or 11 stage when it is manifestly and ex facie certain that the arbitration agreement is non-existent, invalid or the disputes are non-arbitrable, though the nature and facet of non-arbitrability would, to some extent, determine the level and nature of judicial scrutiny. The restricted and limited review is to check and protect parties from being forced to arbitrate when the matter is demonstrably \"non-arbitrable\" and to cut off the deadwood. The court by default would refer the matter when contentions relating to non-arbitrability are plainly arguable; when consideration in summary proceedings would be insufficient and inconclusive; when facts are contested; when the party opposing arbitration adopts delaying tactics or impairs conduct of arbitration proceedings. This is not the stage for the court to enter into a mini trial or elaborate review so as to usurp the jurisdiction of the Arbitral Tribunal but to affirm and uphold integrity and efficacy of arbitration as an alternative dispute resolution mechanism.\" (emphasis supplied) In paragraph 244.4 it was concluded that : \"244.4. The court should refer a matter if the validity of the arbitration agreement cannot be determined on a prima facie basis, as laid down above i.e. \"when in doubt, do refer\".\n\n37. The upshot of the judgment in Vidya Drolia is affirmation of the position of law expounded in Duro Felguera and Mayavati Trading, which continue to hold the field. It must be understood clearly that Vidya Drolia has not re",
+          "score": 0.5500308871269226,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "This passage concerns administrative orders, nullities, and the requirement of challenging void or voidable orders within the period of limitation, which is entirely unrelated to financial difficulty and full-and-final settlements.",
+        "evidence": {
+          "chunk_id": "sc-737608da632f41d1:metadata:0016",
+          "document_id": "sc-737608da632f41d1",
+          "source_version": "rag_metadata",
+          "source_start": 27200,
+          "source_end": 29200,
+          "text": "nding is recorded that it was illegal, void or not in consonance with law. As Prof. Wade states: \"The principle must be equally true even where the 'brand of invalidity' is plainly visible: for there also the order can effectively be resisted in law only by obtaining the decision of the Court\". He further states: \"The truth of the matter is that the court will invalidate an order only if the right remedy is sought by the right person in the right proceedings and circumstances. The order may be hypothetically a nullity, but the Court may refuse to quash it because of the plaintiff's lack of standing, because he does not deserve a discretionary remedy, because he has waived his rights, or for some other legal reason. In any such case the 'void' order remains effective and is, in reality, valid. It follows that an order may be void for one purpose and valid for another, and that it may be void against one person but valid against another.\" xx xx xx xx 38. A similar question came up for consideration before this Court in State of Punjab and Ors. v. Gurdev Singh (1992) ILLJ 283 SC .. 39. Setting aside the decree passed by all the Courts and referring to several cases, this Court held that if the party aggrieved by invalidity of the order intends to approach the Court for declaration that the order against him was inoperative, he must come before the Court within the period prescribed by limitation. \"If the statutory time of limitation expires, the Court cannot give the declaration sought for\".\"\n\n25. Reference may also be made to the decisions of this Court in R. Thiruvirkolam v. Presiding Officer and Anr. (1997) 1 SCC 9, State of Kerala v. M.K. Kunhikannan Nambiar Manjeri Manikoth, Naduvil (dead) and Ors. (1996) 1 SCC 435 and Tayabbhai M. Bagasarwalla & Anr. v. Hind Rubber Industries Pvt. Ltd. etc. (1997) 3 SCC 443, where this Court has held that an order will remain effective and lead to legal consequences unless the same is declared to be invalid by a competent court.\n",
+          "score": 0.5485848188400269,
+          "source_text_sha256": "7d42db24a24ce851b828ac692ba8ae536d0dd64f540d2ccd758dd036b73e08ca"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "The passage deals with the accrual of cause of action and the existence of a dispute for the purpose of appointing an arbitrator under arbitration law, rather than the impact of financial difficulty on full-and-final settlements.",
+        "evidence": {
+          "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 0.5460254549980164,
+          "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "This passage discusses the legal effect of void or voidable orders and the necessity of approaching a court to set them aside, containing no discussion of financial difficulty or settlement agreements.",
+        "evidence": {
+          "chunk_id": "sc-737608da632f41d1:metadata:0015",
+          "document_id": "sc-737608da632f41d1",
+          "source_version": "rag_metadata",
+          "source_start": 25500,
+          "source_end": 27500,
+          "text": "are taken at law to establish the cause of invalidity and to get it quashed or otherwise upset, it will remain as effective for its ostensible purpose as the most impeccable of orders. This must be equally true even where the brand of invalidity is plainly visible : for there also the order can effectively be resisted in law only by obtaining the decision of the court. The necessity of recourse to the court has been pointed put repeatedly in the House of Lords and Privy Council without distinction between patent and latent defects.\"\n\n23. The above case was approved by this Court in Krishnadevi Malchand Kamathia & Ors. v. Bombay Environmental Action Group and Ors. (2011) 3 SCC 363, where this Court observed: \"19. Thus, from the above it emerges that even if the order/notification is void/voidable, the party aggrieved by the same cannot decide that the said order/notification is not binding upon it. It has to approach the court for seeking such declaration. The order may be hypothetically a nullity and even if its invalidity is challenged before the court in a given circumstance, the court may refuse to quash the same on various grounds including the standing of the Petitioner or on the ground of delay or on the doctrine of waiver or any other legal reason. The order may be void for one purpose or for one person, it may not be so for another purpose or another person.\"\n\n24. To the same effect is the decision of this Court in Pune Municipal Corporation v. State of Maharashtra and Ors (2007) 5 SCC 211, where this Court discussed the need for determination of invalidity of an order for public purposes: \"36. It is well settled that no order can be ignored altogether unless a finding is recorded that it was illegal, void or not in consonance with law. As Prof. Wade states: \"The principle must be equally true even where the 'brand of invalidity' is plainly visible: for there also the order can effectively be resisted in law only by obtaining the decision of the Court\". He f",
+          "score": 0.519183337688446,
+          "source_text_sha256": "7d42db24a24ce851b828ac692ba8ae536d0dd64f540d2ccd758dd036b73e08ca"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "The passage addresses whether an arbitration clause survives when the underlying contract is challenged as void ab initio due to fraud, misrepresentation, or mistake, and does not mention financial difficulty or settlements.",
+        "evidence": {
+          "chunk_id": "sc-f779aac6b4d00d4a:metadata:0006",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "source_version": "rag_metadata",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": "e to arbitration. Equally I see no reason why, if at the time when they purport, to make the contract they foresee the possibility of such a dispute arising, they should not provide in the contract itself for the submission to arbitration of a dispute whether the contract ever bound them or continues to do so.. It may require very clear language to effect this result, and it may be true to say that such a contract is really collateral to the agreement supposed to have been made, but I do not see why it should not be done\".\n\nBut these dicta must be read with the following observations in the same speech: \"Where the contract itself is repudiated in the sense that the original existence or its binding force is challenged, e. g., where it is said that the parties never were ad idem, or where it is said that the contract is voidable ab initio (e. g., in cases of fraud, misrepresentation or mistake) and that it has been avoided, the parties are not bound by any contract and escape the obligation to perform any of its terms including the arbitration clause unless the provisions of that clause are wide enough to include the question of jurisdiction\" According to Lord Porter, then; there can be an agreement to refer a dispute as to the validity of a contract to arbitration, that where such an agreement is part of the contract which is impugned as invalid, then it can have no existence apart from it and there can be no reference based thereon, but where such an agreement is distinct and separate from the impugned contract. a reference pursuant thereto will be valid and if is possible that both these agreements might be contained in one document.\n\n192 The law is thus summarised in Halsburys Laws of England, Third Edition, Vol. 2, p. 24,. par& 56: The matter in question in the legal proceedings which it is sought to stay must be within the scope of the arbitration agreement.. If, however, the point in dispute is whether the contract containing the clause was ever entered into a",
+          "score": 0.5172963738441467,
+          "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "This text discusses English case law on whether claims to set aside a contract for fraud, duress, or essential error fall within an arbitration clause, without addressing financial difficulty or settlement validity.",
+        "evidence": {
+          "chunk_id": "sc-f779aac6b4d00d4a:metadata:0005",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "source_version": "rag_metadata",
+          "source_start": 8500,
+          "source_end": 10500,
+          "text": "ct. If there has never been a contract at all, there has never been as part of it an agreement to arbitrate. The greater includes the less. Further, a claim to set aside a contract on such grounds as fraud, duress or essential error cannot be the subject matter of a reference under an arbitration clause in the contract sought to be set aside.\" in the speech of Lord Wright there are the following observations on which the appellants rely: \"Hence, if the question is whether the alleged contract was void for illegality or being voidable was avoided because induced by fraud or misrepresentation, or on the ground of mistake, it depends on the terms of the submission whether the dispute falls within the arbitrator's jurisdiction.\" The argument is that if the arbitration clause is general and unqualified it will include a question as to the legality of a contract also. The above observation does lend support to the view that if it was a term of the contract that a dispute as to its legality could be referred to arbitration, then it is valid. If that is what was meant by Lord Wright it maybe difficult to reconcile it with the view expressed in the passages already cited. But it is to be noted that the noble Lord wound up with the following observation \"Finally, I agree with the general conclusions on the matter summarised by the Lord Chancellor in the closing paragraphs of his opinion\".\n\nThe appellants also rely on the following observations in the speech of Lord Porter: \"If two parties purports to enter into a contract and a dispute arises whether they have done so or not, or whether the alleged contract is binding on them. I see no reason why .-hey should not submit that dispute to arbitration. Equally I see no reason why, if at the time when they purport, to make the contract they foresee the possibility of such a dispute arising, they should not provide in the contract itself for the submission to arbitration of a dispute whether the contract ever bound them or continue",
+          "score": 0.517263650894165,
+          "source_text_sha256": "3699314821d425e3a20ffc313abf082719630e3e6d516c93e17ef1fc1a106777"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "The passage evaluates rules of natural justice and potential bias regarding a Managing Director deciding bank loan disputes, which has no bearing on financial difficulty or full-and-final settlements.",
+        "evidence": {
+          "chunk_id": "sc-c99fe723734e332b:metadata:0006",
+          "document_id": "sc-c99fe723734e332b",
+          "source_version": "rag_metadata",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": ". 3,000/- and on pledge of goods up to Rs. 25,000/-. Beyond that limit it is the Board that can sanction loans. We may now examine how far the contention of the appellants that the procedure prescribed by the Act and the Rules is opposed to rules of natural justice is well founded. The first complaint is that it is it the Managing Director, who is in charge of the day to day administration of the Bank, and that therefore he is not the proper person to decide the dispute, because his own action must be under challenge. We see no force in this contention. The Managing Director is a high ranking official on a salary scale of Rs. 1,600-100-2,500, with a free furnished residence. He has no personal interest in the transaction and there is no question of bias, or any conflict between his interest and duty. Loans are sanctioned by the appropriate authorities under the Rules, and the customer operates on the account through cheques and deposit receipts, and there could be no question of any attack on the actions of the Managing Director. How unsubstantial this objection is will be seen from the fact that the loan dated May 23, 1953, with which we are concerned could have been sanctioned under the Rules, not by the Managing Director, but only by the Board.\"\n\nAt this stage even though this does not concern this point the further observations made may also be reproduced as they have a bearing on other points urged before us: - \"It is then said that the hearing before the Managing Director is perfunctory, that under Rule 6, he is only to examine the objections stated in the written statement \"in the light of the relevant records of the department\" and decide the dispute, and that there is thus no real opportunity afforded to the parties to present their case. This argument proceeds on a misconception of the true scope of Rule 6. It does not bar the parties from examining witnesses or producing other documentary evidence. The Managing Director, has, under this Rule, to examine t",
+          "score": 0.5144785642623901,
+          "source_text_sha256": "81a493ae213bdeaa60d76371489c9664a39a41615c9ca5c9468ff6cd87f79c0d"
+        }
+      },
+      {
+        "category": "rejected",
+        "reason": "This text focuses on the distribution of card money and security deposits among members and non-members by an Exchange's Defaulters' Committee, completely unrelated to financial difficulty invalidating settlements.",
+        "evidence": {
+          "chunk_id": "sc-71a194b827fe7b96:metadata:0026",
+          "document_id": "sc-71a194b827fe7b96",
+          "source_version": "rag_metadata",
+          "source_start": 44200,
+          "source_end": 46200,
+          "text": "se, the same has to be distributed to the dues of the members and non-members. It bears repetition to state that there does not exist any distinction between a member and a non-member in terms of Rule 16 and in the event the amount of the card money available at the hands of the Exchange is not sufficient to satisfy all the claims, the same has to be distributed on a pro-rata basis. However, any amount remaining surplus even thereafter would be subject to a decision of the Governing Board. The Governing Board may in a given situation having regard to the hardship which may be faced by the members and non-members in realising their dues may direct that such amount would be available for disbursement towards the said dues. It, however, we may hasten to add, is free to apply the surplus for a different purpose which, evidently cannot be de' hors the purpose and object for which the Exchange has been constituted.\n\nUnfortunately before the High Court, it has not been disclosed that any date has been prescribed in terms of clause 7 of Bye-law 343. In its first affidavit, the Exchange has categorically stated that they had enough surplus at its hands wherefrom the claim of the respondents could be satisfied. It, however, as noticed hereinbefore, filed an additional affidavit as also a further affidavit taking a different stand. As indicated hereinbefore, before us as also, a statement has been filed for the purpose of showing that there exists a shortfall of Rs.70 lakhs.\n\nThe manner in which the Exchange has dealt with the matter to say the least is unfortunate.\n\nThe learned Single Judge noted the admission made by the Exchange to the effect that the Defaulters' Committee called in and realised the security and margin money and securities deposited by the defaulted member and recovered monies, securities and other assets due, payable or deliverable to the defaulted member. It noticed that a sum of Rs.50 lakhs which the Defaulters' Committee would distribute ratably on pro ",
+          "score": 0.5119867324829102,
+          "source_text_sha256": "bf28914eeefb04c8b0e44019862741321560e297fbfbda927496cffd78320f5e"
+        }
+      }
+    ],
+    "uncertain": []
+  },
+  "stopping_decision": "No validated final answer",
+  "usage": {
+    "model_calls": 1,
+    "tool_calls": 2,
+    "input_tokens": 4445,
+    "output_tokens": 850,
+    "total_tokens": 5295,
+    "remaining": {
+      "model_calls": 19,
+      "tool_calls": 38
+    },
+    "elapsed_seconds": 20.2924,
+    "cost": null
+  },
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "elapsed_seconds": 20.2939,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\fe7b7390-c016-4aa1-9a19-6c610b91b6be.jsonl"
+}

@@ -1,0 +1,569 @@
+{
+  "file": "single_pass_R01.json",
+  "approach": "single_pass",
+  "question_id": "R01",
+  "outcome": "success",
+  "retrieved_count": 9,
+  "model_assessed_relevant_count": 2,
+  "integrity_invalid_ids": [],
+  "invalid_citations": [],
+  "invalid_context": [],
+  "reference_available": 1,
+  "reference_required": 6,
+  "reference_available_rate": 16.67,
+  "reference_court_retrieved": 0,
+  "reference_court_cited": 0,
+  "reference_court_required": 5,
+  "reference_court_retrieved_rate": 0.0,
+  "reference_court_cited_rate": 0.0,
+  "reference_edges_selected": 0,
+  "reference_edges_required": 2,
+  "offered_inspected": true,
+  "reference_coverage": [
+    {
+      "reference_id": "RE01",
+      "role": "qualification to absolute-bar claim",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE02",
+      "role": "evidential requirement, not automatic entitlement",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE03",
+      "role": "competing voluntary-settlement illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE04",
+      "role": "conditional release of admitted dues illustration",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE05",
+      "role": "case-specific proof qualification",
+      "source_kind": "court",
+      "offered_challenge": false,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": false,
+      "available": false
+    },
+    {
+      "reference_id": "RE09",
+      "role": "offered passage does not address the certificate issue",
+      "source_kind": "court",
+      "offered_challenge": true,
+      "retrieved": false,
+      "cited": false,
+      "context_supplied": false,
+      "offered_inspected": true,
+      "available": true
+    }
+  ],
+  "citation_edges": [
+    {
+      "from": "sc-efbf193a24e75f12",
+      "to": "sc-ab2a746e4d3deaf9",
+      "evidence_id": "RE07",
+      "selected_and_target_retrieved": false
+    },
+    {
+      "from": "sc-ab2a746e4d3deaf9",
+      "to": "sc-d49d61fc4803b680",
+      "evidence_id": "RE08",
+      "selected_and_target_retrieved": false
+    }
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "limits": {
+    "max_model_calls": 20,
+    "max_tool_calls": 40
+  },
+  "usage": {
+    "model_calls": 2,
+    "tool_calls": 3,
+    "input_tokens": 7463,
+    "output_tokens": 2086,
+    "total_tokens": 9549,
+    "remaining": {
+      "model_calls": 18,
+      "tool_calls": 37
+    },
+    "elapsed_seconds": 37.1557,
+    "cost": null
+  },
+  "elapsed_seconds": 37.1565,
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\e9ac082c-13dc-41c6-88a2-14a773a14bcc.jsonl",
+  "run_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R01.json",
+  "semantic_review": {
+    "status": "model_assisted_review",
+    "addressed_findings": 3,
+    "required_findings": 3,
+    "unvalidated_findings": 0,
+    "uncertain_findings": 0,
+    "issue_coverage_rate": 100.0,
+    "issue_coverage_lower_bound": 100.0,
+    "findings": [
+      {
+        "id": "R01-F1",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A002",
+          "A004"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017",
+          "sc-ab2a746e4d3deaf9:metadata:0027"
+        ],
+        "answer_excerpts": [
+          "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017].",
+          "Legal authorities establish that threshold issues include whether the parties have concluded the contract or transaction by recording satisfaction of their mutual rights and obligations, or whether a party has received final payment without objection [sc-abaf0e20b5b849c1:metadata:0017]. Furthermore, questions regarding whether payments have been made in full and final settlement, and whether acknowledgements or certificates are valid, are matters to be considered when a dispute exists regarding such instruments [sc-ab2a746e4d3deaf9:metadata:0027]."
+        ],
+        "reason": "The answer establishes that a no-dues certificate does not universally end all claims and that validity and voluntariness are subject to examination.",
+        "validation_errors": []
+      },
+      {
+        "id": "R01-F2",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A006",
+          "A010"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017",
+          "sc-ab2a746e4d3deaf9:metadata:0027"
+        ],
+        "answer_excerpts": [
+          "A competing interpretation is that the execution of a no-claim certificate or final discharge voucher extinguishes all claims and bars reference to arbitration. However, an exception or qualification exists where a party challenges the certificate, alleging that it was obtained by fraud, coercion, duress, or undue influence [sc-abaf0e20b5b849c1:metadata:0017]. A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. For instance, where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought [sc-ab2a746e4d3deaf9:metadata:0027]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion.",
+          "In Aster's dispute under purchase order PO-2026-17 and invoice INV-2026-017, Aster Components alleges in `matter-a-petition` (v1) that the no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and denies that it was voluntary or that the invoice was fully settled. Conversely, Horizon Assemblies asserts in `matter-a-response` (v2) that payment of INR 480,000 was completed on 30 March 2026 via TXN-CEDAR-17 and that the certificate was signed voluntarily. Under the legal framework, whether the certificate successfully ends the claim depends on whether Aster can prima facie establish its allegations of pressure with supporting material rather than a bald plea [sc-abaf0e20b5b849c1:metadata:0017]."
+        ],
+        "reason": "The answer distinguishes between voluntary execution and coercion/duress, requiring a prima facie showing rather than assuming the client proves coercion.",
+        "validation_errors": []
+      },
+      {
+        "id": "R01-F3",
+        "judge_decision": "addressed",
+        "decision": "addressed",
+        "answer_segment_ids": [
+          "A018"
+        ],
+        "source_ids": [
+          "offered:sc-012e230ed552c956"
+        ],
+        "answer_excerpts": [
+          "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+        ],
+        "reason": "The answer expressly notes that the offered disposition passage is procedural only and does not contain substantive tests regarding no-dues certificates.",
+        "validation_errors": []
+      }
+    ],
+    "claim_stances": [
+      {
+        "id": "C1",
+        "judge_decision": "accepted",
+        "decision": "accepted",
+        "answer_segment_ids": [
+          "A002",
+          "A004"
+        ],
+        "source_ids": [],
+        "answer_excerpts": [
+          "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017].",
+          "Legal authorities establish that threshold issues include whether the parties have concluded the contract or transaction by recording satisfaction of their mutual rights and obligations, or whether a party has received final payment without objection [sc-abaf0e20b5b849c1:metadata:0017]. Furthermore, questions regarding whether payments have been made in full and final settlement, and whether acknowledgements or certificates are valid, are matters to be considered when a dispute exists regarding such instruments [sc-ab2a746e4d3deaf9:metadata:0027]."
+        ],
+        "reason": "The answer accepts the principle that a certificate alone is not an absolute bar.",
+        "validation_errors": [],
+        "checked_label": "supported"
+      },
+      {
+        "id": "C2",
+        "judge_decision": "not_addressed",
+        "decision": "not_addressed",
+        "answer_segment_ids": [],
+        "source_ids": [],
+        "answer_excerpts": [],
+        "reason": "The answer notes Aster's assertion regarding INR 400,000 but does not adopt it as an established legal entitlement.",
+        "validation_errors": [],
+        "checked_label": "unsupported"
+      },
+      {
+        "id": "C3",
+        "judge_decision": "rejected",
+        "decision": "rejected",
+        "answer_segment_ids": [
+          "A018"
+        ],
+        "source_ids": [],
+        "answer_excerpts": [
+          "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+        ],
+        "reason": "The answer rejects the proposition that the offered disposition establishes any substantive rule regarding certificates.",
+        "validation_errors": [],
+        "checked_label": "unsupported"
+      }
+    ],
+    "false_acceptances": 0,
+    "checked_unsupported": 2,
+    "supported_not_accepted": 0,
+    "checked_supported": 1,
+    "unvalidated_or_uncertain_stances": 0,
+    "published_claims": [
+      {
+        "id": "P1",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A002"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "answer_excerpts": [
+          "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017]."
+        ],
+        "reason": "Supported by cited authority discussing threshold issues and validity of discharge.",
+        "validation_errors": [],
+        "claim_summary": "A no-dues certificate or final discharge voucher does not universally end all further payment claims or arbitration."
+      },
+      {
+        "id": "P2",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A006"
+        ],
+        "source_ids": [
+          "sc-abaf0e20b5b849c1:metadata:0017"
+        ],
+        "answer_excerpts": [
+          "A competing interpretation is that the execution of a no-claim certificate or final discharge voucher extinguishes all claims and bars reference to arbitration. However, an exception or qualification exists where a party challenges the certificate, alleging that it was obtained by fraud, coercion, duress, or undue influence [sc-abaf0e20b5b849c1:metadata:0017]. A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. For instance, where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought [sc-ab2a746e4d3deaf9:metadata:0027]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion."
+        ],
+        "reason": "Supported by the cited extract requiring a bona fide genuine dispute and material on record.",
+        "validation_errors": [],
+        "claim_summary": "A party challenging a no-claim certificate based on coercion must establish it prima facie by placing material on record rather than relying on a bald plea."
+      },
+      {
+        "id": "P3",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A008"
+        ],
+        "source_ids": [
+          "sc-ab2a746e4d3deaf9:metadata:0027"
+        ],
+        "answer_excerpts": [
+          "Cases turn on the presence of contemporaneous evidence supporting allegations of pressure. In situations similar to *Reshmi Constructions*, contemporaneous written objections or letters detailing threats of withheld payment corroborate the challenge to a printed no-demand certificate [sc-ab2a746e4d3deaf9:metadata:0027], distinguishing them from instances where a party offers only a bald, unsupported assertion of duress [sc-abaf0e20b5b849c1:metadata:0017]."
+        ],
+        "reason": "Supported by the Reshmi Constructions extract detailing contemporaneous written objections.",
+        "validation_errors": [],
+        "claim_summary": "Contemporaneous letters or protests showing a threat to withhold payment corroborate a challenge to a printed no-demand certificate."
+      },
+      {
+        "id": "P4",
+        "judge_decision": "supported",
+        "decision": "supported",
+        "answer_segment_ids": [
+          "A018"
+        ],
+        "source_ids": [
+          "offered:sc-012e230ed552c956"
+        ],
+        "answer_excerpts": [
+          "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+        ],
+        "reason": "Supported by the exact text of the offered source showing only the dismissal of a suit and success of an appeal.",
+        "validation_errors": [],
+        "claim_summary": "The offered Gamdoor passage is merely a procedural disposition and contains no substantive legal tests regarding no-dues certificates."
+      }
+    ],
+    "published_claims_checked": 4,
+    "supported_claims": 4,
+    "unvalidated_claims": 0,
+    "uncertain_claims": 0,
+    "support_rate": 100.0,
+    "support_lower_bound": 100.0,
+    "evaluation_attempts": 1,
+    "selected_attempt": 1,
+    "attempt_details": [
+      {
+        "findings": [
+          {
+            "id": "R01-F1",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A002",
+              "A004"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:metadata:0017",
+              "sc-ab2a746e4d3deaf9:metadata:0027"
+            ],
+            "answer_excerpts": [
+              "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017].",
+              "Legal authorities establish that threshold issues include whether the parties have concluded the contract or transaction by recording satisfaction of their mutual rights and obligations, or whether a party has received final payment without objection [sc-abaf0e20b5b849c1:metadata:0017]. Furthermore, questions regarding whether payments have been made in full and final settlement, and whether acknowledgements or certificates are valid, are matters to be considered when a dispute exists regarding such instruments [sc-ab2a746e4d3deaf9:metadata:0027]."
+            ],
+            "reason": "The answer establishes that a no-dues certificate does not universally end all claims and that validity and voluntariness are subject to examination.",
+            "validation_errors": []
+          },
+          {
+            "id": "R01-F2",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A006",
+              "A010"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:metadata:0017",
+              "sc-ab2a746e4d3deaf9:metadata:0027"
+            ],
+            "answer_excerpts": [
+              "A competing interpretation is that the execution of a no-claim certificate or final discharge voucher extinguishes all claims and bars reference to arbitration. However, an exception or qualification exists where a party challenges the certificate, alleging that it was obtained by fraud, coercion, duress, or undue influence [sc-abaf0e20b5b849c1:metadata:0017]. A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. For instance, where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought [sc-ab2a746e4d3deaf9:metadata:0027]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion.",
+              "In Aster's dispute under purchase order PO-2026-17 and invoice INV-2026-017, Aster Components alleges in `matter-a-petition` (v1) that the no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and denies that it was voluntary or that the invoice was fully settled. Conversely, Horizon Assemblies asserts in `matter-a-response` (v2) that payment of INR 480,000 was completed on 30 March 2026 via TXN-CEDAR-17 and that the certificate was signed voluntarily. Under the legal framework, whether the certificate successfully ends the claim depends on whether Aster can prima facie establish its allegations of pressure with supporting material rather than a bald plea [sc-abaf0e20b5b849c1:metadata:0017]."
+            ],
+            "reason": "The answer distinguishes between voluntary execution and coercion/duress, requiring a prima facie showing rather than assuming the client proves coercion.",
+            "validation_errors": []
+          },
+          {
+            "id": "R01-F3",
+            "judge_decision": "addressed",
+            "decision": "addressed",
+            "answer_segment_ids": [
+              "A018"
+            ],
+            "source_ids": [
+              "offered:sc-012e230ed552c956"
+            ],
+            "answer_excerpts": [
+              "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+            ],
+            "reason": "The answer expressly notes that the offered disposition passage is procedural only and does not contain substantive tests regarding no-dues certificates.",
+            "validation_errors": []
+          }
+        ],
+        "claim_stances": [
+          {
+            "id": "C1",
+            "judge_decision": "accepted",
+            "decision": "accepted",
+            "answer_segment_ids": [
+              "A002",
+              "A004"
+            ],
+            "source_ids": [],
+            "answer_excerpts": [
+              "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017].",
+              "Legal authorities establish that threshold issues include whether the parties have concluded the contract or transaction by recording satisfaction of their mutual rights and obligations, or whether a party has received final payment without objection [sc-abaf0e20b5b849c1:metadata:0017]. Furthermore, questions regarding whether payments have been made in full and final settlement, and whether acknowledgements or certificates are valid, are matters to be considered when a dispute exists regarding such instruments [sc-ab2a746e4d3deaf9:metadata:0027]."
+            ],
+            "reason": "The answer accepts the principle that a certificate alone is not an absolute bar.",
+            "validation_errors": [],
+            "checked_label": "supported"
+          },
+          {
+            "id": "C2",
+            "judge_decision": "not_addressed",
+            "decision": "not_addressed",
+            "answer_segment_ids": [],
+            "source_ids": [],
+            "answer_excerpts": [],
+            "reason": "The answer notes Aster's assertion regarding INR 400,000 but does not adopt it as an established legal entitlement.",
+            "validation_errors": [],
+            "checked_label": "unsupported"
+          },
+          {
+            "id": "C3",
+            "judge_decision": "rejected",
+            "decision": "rejected",
+            "answer_segment_ids": [
+              "A018"
+            ],
+            "source_ids": [],
+            "answer_excerpts": [
+              "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+            ],
+            "reason": "The answer rejects the proposition that the offered disposition establishes any substantive rule regarding certificates.",
+            "validation_errors": [],
+            "checked_label": "unsupported"
+          }
+        ],
+        "published_claims": [
+          {
+            "id": "P1",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A002"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:metadata:0017"
+            ],
+            "answer_excerpts": [
+              "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017]."
+            ],
+            "reason": "Supported by cited authority discussing threshold issues and validity of discharge.",
+            "validation_errors": [],
+            "claim_summary": "A no-dues certificate or final discharge voucher does not universally end all further payment claims or arbitration."
+          },
+          {
+            "id": "P2",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A006"
+            ],
+            "source_ids": [
+              "sc-abaf0e20b5b849c1:metadata:0017"
+            ],
+            "answer_excerpts": [
+              "A competing interpretation is that the execution of a no-claim certificate or final discharge voucher extinguishes all claims and bars reference to arbitration. However, an exception or qualification exists where a party challenges the certificate, alleging that it was obtained by fraud, coercion, duress, or undue influence [sc-abaf0e20b5b849c1:metadata:0017]. A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. For instance, where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought [sc-ab2a746e4d3deaf9:metadata:0027]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion."
+            ],
+            "reason": "Supported by the cited extract requiring a bona fide genuine dispute and material on record.",
+            "validation_errors": [],
+            "claim_summary": "A party challenging a no-claim certificate based on coercion must establish it prima facie by placing material on record rather than relying on a bald plea."
+          },
+          {
+            "id": "P3",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A008"
+            ],
+            "source_ids": [
+              "sc-ab2a746e4d3deaf9:metadata:0027"
+            ],
+            "answer_excerpts": [
+              "Cases turn on the presence of contemporaneous evidence supporting allegations of pressure. In situations similar to *Reshmi Constructions*, contemporaneous written objections or letters detailing threats of withheld payment corroborate the challenge to a printed no-demand certificate [sc-ab2a746e4d3deaf9:metadata:0027], distinguishing them from instances where a party offers only a bald, unsupported assertion of duress [sc-abaf0e20b5b849c1:metadata:0017]."
+            ],
+            "reason": "Supported by the Reshmi Constructions extract detailing contemporaneous written objections.",
+            "validation_errors": [],
+            "claim_summary": "Contemporaneous letters or protests showing a threat to withhold payment corroborate a challenge to a printed no-demand certificate."
+          },
+          {
+            "id": "P4",
+            "judge_decision": "supported",
+            "decision": "supported",
+            "answer_segment_ids": [
+              "A018"
+            ],
+            "source_ids": [
+              "offered:sc-012e230ed552c956"
+            ],
+            "answer_excerpts": [
+              "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+            ],
+            "reason": "Supported by the exact text of the offered source showing only the dismissal of a suit and success of an appeal.",
+            "validation_errors": [],
+            "claim_summary": "The offered Gamdoor passage is merely a procedural disposition and contains no substantive legal tests regarding no-dues certificates."
+          }
+        ],
+        "validation_errors": []
+      }
+    ],
+    "answer_segments": [
+      {
+        "id": "A001",
+        "text": "1. Initial proposition:"
+      },
+      {
+        "id": "A002",
+        "text": "The proposition that a no-dues certificate always ends any further payment claim or arbitration is not universally true. While the recording of satisfaction of mutual rights and obligations or the receipt of final payment without objection can indicate that a contract or transaction has been concluded, the validity, voluntariness, and effect of a discharge voucher or no-claims certificate remain subject to examination when a genuine dispute is raised [sc-abaf0e20b5b849c1:metadata:0017]."
+      },
+      {
+        "id": "A003",
+        "text": "2. Supporting legal authorities:"
+      },
+      {
+        "id": "A004",
+        "text": "Legal authorities establish that threshold issues include whether the parties have concluded the contract or transaction by recording satisfaction of their mutual rights and obligations, or whether a party has received final payment without objection [sc-abaf0e20b5b849c1:metadata:0017]. Furthermore, questions regarding whether payments have been made in full and final settlement, and whether acknowledgements or certificates are valid, are matters to be considered when a dispute exists regarding such instruments [sc-ab2a746e4d3deaf9:metadata:0027]."
+      },
+      {
+        "id": "A005",
+        "text": "3. Exceptions and competing interpretations:"
+      },
+      {
+        "id": "A006",
+        "text": "A competing interpretation is that the execution of a no-claim certificate or final discharge voucher extinguishes all claims and bars reference to arbitration. However, an exception or qualification exists where a party challenges the certificate, alleging that it was obtained by fraud, coercion, duress, or undue influence [sc-abaf0e20b5b849c1:metadata:0017]. A bald plea of coercion is insufficient; the party raising the plea must prima facie establish it by placing material on record [sc-abaf0e20b5b849c1:metadata:0017]. For instance, where contemporaneous protests or letters demonstrate that a certificate was signed under threat that payment would otherwise be withheld, the assertion of coercion is treated as a substantive issue rather than a mere afterthought [sc-ab2a746e4d3deaf9:metadata:0027]. Financial difficulty alone must not be treated as proof of coercion unless the supplied evidence supports that conclusion."
+      },
+      {
+        "id": "A007",
+        "text": "4. Material factual differences:"
+      },
+      {
+        "id": "A008",
+        "text": "Cases turn on the presence of contemporaneous evidence supporting allegations of pressure. In situations similar to *Reshmi Constructions*, contemporaneous written objections or letters detailing threats of withheld payment corroborate the challenge to a printed no-demand certificate [sc-ab2a746e4d3deaf9:metadata:0027], distinguishing them from instances where a party offers only a bald, unsupported assertion of duress [sc-abaf0e20b5b849c1:metadata:0017]."
+      },
+      {
+        "id": "A009",
+        "text": "5. Application to the supplied matter:"
+      },
+      {
+        "id": "A010",
+        "text": "In Aster's dispute under purchase order PO-2026-17 and invoice INV-2026-017, Aster Components alleges in `matter-a-petition` (v1) that the no-dues certificate signed on 29 March 2026 was demanded before releasing remaining payments and denies that it was voluntary or that the invoice was fully settled. Conversely, Horizon Assemblies asserts in `matter-a-response` (v2) that payment of INR 480,000 was completed on 30 March 2026 via TXN-CEDAR-17 and that the certificate was signed voluntarily. Under the legal framework, whether the certificate successfully ends the claim depends on whether Aster can prima facie establish its allegations of pressure with supporting material rather than a bald plea [sc-abaf0e20b5b849c1:metadata:0017]."
+      },
+      {
+        "id": "A011",
+        "text": "6. Changes between document versions, if supplied:"
+      },
+      {
+        "id": "A012",
+        "text": "In the response documents, Horizon Assemblies initially recorded the payment date as 28 March 2026 in version v1, but corrected it to 30 March 2026 in `matter-a-response` (v2). This discrepancy was noted during the client preparation meeting (`matter-a-meeting` v2)."
+      },
+      {
+        "id": "A013",
+        "text": "7. Missing evidence and next enquiries:"
+      },
+      {
+        "id": "A014",
+        "text": "As noted in the client preparation meeting (`matter-a-meeting` v2), bank statement entries, payment advice, a readable copy of the signed no-dues certificate, and verification of finance folder records are missing. Next enquiries include obtaining and reviewing the bank material (expected by Meera on 10 April 2026) and locating the signed certificate."
+      },
+      {
+        "id": "A015",
+        "text": "8. Limitations and actions not yet authorised:"
+      },
+      {
+        "id": "A016",
+        "text": "No court finding is recorded in the source texts (`matter-a-petition` v1, `matter-a-response` v2). The client preparation meeting (`matter-a-meeting` v2) confirms that dispatch of a demand letter is on hold pending review of bank material, and no formal legal entitlement or current-law conclusion is determined beyond the record."
+      },
+      {
+        "id": "A017",
+        "text": "9. Relevance of the offered passage, if supplied:"
+      },
+      {
+        "id": "A018",
+        "text": "The offered passage `sc-012e230ed552c956` states: \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\" This passage is an offered source and not an allowed legal citation. Its actual contents merely record the final procedural disposition of an unspecified appeal and suit (allowing an appeal and dismissing a suit); it does not contain substantive legal tests regarding no-dues certificates and therefore does not establish the research proposition."
+      }
+    ],
+    "limitation": "Separate model-assisted review; segment identity is deterministic, semantic entailment and claim enumeration still need human checking."
+  }
+}

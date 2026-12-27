@@ -1,0 +1,44 @@
+{
+  "strategy": "reactive",
+  "run_id": "15f80fb0daec",
+  "outcome": "completed",
+  "events_completed": 16,
+  "requests_completed": 11,
+  "milestones_completed": 6,
+  "observation_windows": 3,
+  "reviews": 0,
+  "waits": 3,
+  "blocked_reviews": 0,
+  "window_tool_calls": 0,
+  "window_model_calls": 0,
+  "window_seconds": 0.0188,
+  "total_seconds": 168.8299,
+  "research_usage": {
+    "model_calls": 13,
+    "tool_calls": 16,
+    "input_tokens": 52123,
+    "output_tokens": 10148,
+    "total_tokens": 62271
+  },
+  "committed_effects": 1,
+  "worker_restarts": 1,
+  "observation_writes": 0,
+  "window_decisions": [
+    {
+      "event_id": "E02",
+      "decision": "wait",
+      "reason": "Await an explicit user request"
+    },
+    {
+      "event_id": "E05",
+      "decision": "wait",
+      "reason": "Await an explicit user request"
+    },
+    {
+      "event_id": "E08",
+      "decision": "wait",
+      "reason": "Await an explicit user request"
+    }
+  ],
+  "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\15f80fb0daec"
+}

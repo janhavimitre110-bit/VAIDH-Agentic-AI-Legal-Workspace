@@ -1,0 +1,3 @@
+{"run_id": "e8ec0bd1-fe8d-40f7-bbff-77b0da135e9f", "timestamp": "2026-12-24T04:33:12.244036+00:00", "event_type": "plan", "details": {"objective": "Test legal retrieval"}}
+{"run_id": "e8ec0bd1-fe8d-40f7-bbff-77b0da135e9f", "timestamp": "2026-12-24T04:33:12.244978+00:00", "event_type": "tool_call", "details": {"tool": "retrieval", "strategy": "keyword", "query": "contract breach compensation"}}
+{"run_id": "e8ec0bd1-fe8d-40f7-bbff-77b0da135e9f", "timestamp": "2026-12-24T04:33:12.246235+00:00", "event_type": "completed", "details": {"status": "logger_test_successful"}}

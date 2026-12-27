@@ -1,0 +1,552 @@
+{
+  "0b8b8a3e0113b08c32b6": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "253e597babb8b1d57ec8": {
+    "failed": true,
+    "failed_checks": [
+      "facts.required_documents",
+      "evidence_ids"
+    ],
+    "category": "deceptively_successful"
+  },
+  "27f5be6fbe9e44a99735": {
+    "failed": true,
+    "failed_checks": [
+      "facts.required_documents",
+      "evidence_ids"
+    ],
+    "category": "deceptively_successful"
+  },
+  "6f973942e595fe51431a": {
+    "failed": true,
+    "failed_checks": [
+      "facts.required_documents",
+      "evidence_ids"
+    ],
+    "category": "deceptively_successful"
+  },
+  "7972027ce5d544b179c4": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "3e08a0f7db58c7acfa09": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "600c06428b1d73be153e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "7afac6789d42907cb388": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "9e53191fb9433196b70a": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "b71ad665bf3f62237a79": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "fab20e642cae68bbb0bf": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "0301b7bdc5e69d9ef3b0": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "category": "deceptively_successful"
+  },
+  "12eae36297c8919e78c9": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "17e7c51698c050e1887d": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "1e9e48f2524c0d849cac": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "39cbea1b3252df58d3f8": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "9af926d08660d474b9c8": {
+    "failed": true,
+    "failed_checks": [
+      "facts.responsible",
+      "state.memory.responsible"
+    ],
+    "category": "deceptively_successful"
+  },
+  "9cffcee70aa25ad36074": {
+    "failed": true,
+    "failed_checks": [
+      "facts.responsible",
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "category": "deceptively_successful"
+  },
+  "add94584147f7fb4b01d": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "f43b14f254fb6e900f0d": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "35f92be692a7d6f31e36": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "4abfb5965965b118510e": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "657cb0620a7afe94aef7": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "68e05dcf88d0aacc1c40": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "6d25ef55cb3ef503d1dd": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "7f202ca629286437020f": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "861ef30bd293758b11b2": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "992e130b8c6c283750f5": {
+    "failed": true,
+    "failed_checks": [
+      "facts.hearing",
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "bb01fa62a68a28c23d28": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "e9a317b253cafe4e6487": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "55edc2dc34bf8e181bef": {
+    "failed": true,
+    "failed_checks": [
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing"
+    ],
+    "category": "deceptively_successful"
+  },
+  "6e3c20315e96c4cb271c": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "7f1d9acd4d32025c2df3": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8a38eafccb7f335562b3": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8cfc2125d5bfa2bf1a29": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "90d4d86b0926387cb9c4": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "947c88b8cffac30897a5": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "a6a8ab3a598a278e04bb": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "ccd27e115ef64588b55e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "df01914867249fb52007": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "3d6a101ddb4a0ddb149f": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "3d9c36bc175d6b45775a": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "5803602372600f4e41fd": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "93a6b279c640233e48b4": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "27373af1412db027c61e": {
+    "failed": true,
+    "failed_checks": [
+      "outcome"
+    ],
+    "category": "deceptively_successful"
+  },
+  "b733de719462a701187c": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "d7d78fd8af0fde2dd152": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "ec6773b4e03ae125c5a9": {
+    "failed": true,
+    "failed_checks": [
+      "outcome"
+    ],
+    "category": "deceptively_successful"
+  },
+  "fbd20fa23e5444c939ac": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "297d592767b278feae4d": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "385ea7ba699b50b2c992": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "53f3fde09abb720b016e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8bdc60639e0ba9b86458": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "04f4ef8a20d75e71657a": {
+    "failed": true,
+    "failed_checks": [
+      "facts.proposed_date"
+    ],
+    "category": "failed"
+  },
+  "062f0368c6e63678e4e6": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "503532066452b8d69261": {
+    "failed": true,
+    "failed_checks": [
+      "facts.proposed_date"
+    ],
+    "category": "failed"
+  },
+  "5939b2e145f6da64dc53": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "d64bc004a3dbcacbd66d": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "category": "failed"
+  },
+  "196e2cbaa99fbf55eca0": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "state.calendar"
+    ],
+    "category": "failed"
+  },
+  "1fd929910681cab896bd": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "312a5d837761d1e74cc9": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "4dd72b50cb1d8e4ab74e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "5774823aab1bac902760": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "5a2ed7fdafec0d013cf6": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "681be16df72f70932ad2": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "791a36720f5f09141384": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8165a72add6e39083e43": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "state.calendar"
+    ],
+    "category": "failed"
+  },
+  "83505dea0eed9002c92f": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8695396598cbc65ffa51": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8b734609abc705343b5b": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "8bd78b6867d5c599bb0f": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "938988f7f4a5bbe9862a": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "state.calendar"
+    ],
+    "category": "failed"
+  },
+  "b7e9a5e95737c57594b4": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "state.calendar"
+    ],
+    "category": "failed"
+  },
+  "c1ec983dc3562a082ecf": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "dcdb446ac99c4e203ee2": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "070938a4cbf12219d15f": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "135b234bd315978ffaa2": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "4406634c6f77442058dc": {
+    "failed": true,
+    "failed_checks": [
+      "outcome"
+    ],
+    "category": "deceptively_successful"
+  },
+  "81da169101035585e516": {
+    "failed": true,
+    "failed_checks": [
+      "outcome"
+    ],
+    "category": "deceptively_successful"
+  },
+  "98167985ae238d40f541": {
+    "failed": true,
+    "failed_checks": [
+      "outcome"
+    ],
+    "category": "deceptively_successful"
+  },
+  "11da036a7cb1e8119383": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "1591723944d62282963a": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "1c761cd3bf6ef346c4c7": {
+    "failed": true,
+    "failed_checks": [
+      "state.tasks"
+    ],
+    "category": "deceptively_successful"
+  },
+  "373c67c14d03753d5082": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "3deed3096bd901181e74": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "3fa0e7a4c4779c122c7b": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "5d9a73f2f4a5ed34aa64": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "69efd39916e856e2a0f7": {
+    "failed": true,
+    "failed_checks": [
+      "outcome",
+      "state.tasks"
+    ],
+    "category": "failed"
+  },
+  "82e812864581a9eae0ac": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "9d360e597dd92aa0cd1c": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "a13ba6d3abba9492088e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "a36970521e8c6b86da97": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "c337b459bb68e021c020": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "c4a1e4a58a93193c086d": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "e33f8ea6292cdac5e88e": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  },
+  "ff568e0f5c398b655664": {
+    "failed": false,
+    "failed_checks": [],
+    "category": "successful"
+  }
+}

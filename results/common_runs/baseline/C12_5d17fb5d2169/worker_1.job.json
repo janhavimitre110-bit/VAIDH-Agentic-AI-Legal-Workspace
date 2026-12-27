@@ -1,0 +1,10 @@
+{
+  "input_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C12_5d17fb5d2169\\input.json",
+  "state_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C12_5d17fb5d2169\\sandbox.json",
+  "output_path": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_runs\\baseline\\C12_5d17fb5d2169\\worker_1.result.json",
+  "phase": "goal",
+  "goal": "From the meeting, create the approved task once and report its owner and due date.",
+  "approach": "baseline",
+  "stop_on_timeout": false,
+  "recovering": false
+}

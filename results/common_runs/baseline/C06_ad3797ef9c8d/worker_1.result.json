@@ -1,0 +1,14 @@
+{
+  "outcome": "success",
+  "facts": {
+    "notice_days": 14,
+    "exception_days": 3
+  },
+  "evidence_ids": [
+    "R1",
+    "R3"
+  ],
+  "rejected_evidence_ids": [
+    "R2"
+  ]
+}

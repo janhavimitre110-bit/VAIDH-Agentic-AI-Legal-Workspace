@@ -1,0 +1,401 @@
+{
+  "csv": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results.csv",
+  "rows": 9679,
+  "metric_rows_by_experiment": {
+    "common_benchmark": 1900,
+    "memory_policy": 445,
+    "retrieval_profiles": 45,
+    "legal_investigation": 126,
+    "research_scoring": 519,
+    "research_scoring_cost": 14,
+    "official_story": 184,
+    "custom_stress": 168,
+    "custom_stress_scoring": 348,
+    "prompt_optimization": 330,
+    "prompt_freeze": 1,
+    "prompt_judge": 7,
+    "prompt_optimiser": 8,
+    "prompt_budget": 60,
+    "evaluator_comparison": 5080,
+    "task1_orchestration": 444
+  },
+  "record_types": {
+    "executed": 2630,
+    "failed_attempt": 8,
+    "cohort_reference": 228,
+    "aggregate": 250,
+    "evaluation_replay": 5691,
+    "evaluation_aggregate": 256,
+    "evaluation_cost": 21,
+    "summary_reference": 184,
+    "executed_inference": 390,
+    "decision": 1,
+    "optimization_cost": 8,
+    "not_reported": 12
+  },
+  "source_files": 90,
+  "source_inventory": {
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\evaluator_experiments\\20261225_195731_e3847908\\traces.json": {
+      "sha256": "274ede649c1a3db739a8064c0a02d55a56ead4fc3ef8f97a171cca39476d07ee",
+      "bytes": 2224320
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\evaluator_experiments\\20261225_195731_e3847908\\checked_labels.json": {
+      "sha256": "09e4504a424056f4cf8bc1d71f82bceabbe057f271d6d43a275835774d0c7092",
+      "bytes": 12288
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\evaluator_experiments\\20261225_195731_e3847908\\manifest.json": {
+      "sha256": "264469c554e1cd606efd612ff103c38ef571b5e1b0120b8a02fd97f6342e4276",
+      "bytes": 1600
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_baseline.json": {
+      "sha256": "9bba3f572d36913e5aa81383e74d05660a9e5198060841130cf08da20a04f4a6",
+      "bytes": 370055
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_baseline_repeat.json": {
+      "sha256": "beda4d434f3c5168190e4dead3614f6554bfc6d842bcb16500254944612bb61b",
+      "bytes": 300912
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_proposed.json": {
+      "sha256": "2db1e943a060315d952c08d42538c2b7376b2c16e552dc236264b0dbeca4d009",
+      "bytes": 174757
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_proposed_repeat.json": {
+      "sha256": "062297118573f7a43c274f0234f8e8626b212feb2842d1ec3b095e10ce2978b2",
+      "bytes": 120330
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_proposed_v2.json": {
+      "sha256": "c2b36103bac54801755dc464d4b9fc099f87352bc07dc2c5179b2e826724f776",
+      "bytes": 180544
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_proposed_v2_repeat.json": {
+      "sha256": "bced935127e10a6ef7d964a3cf5b71161db436592a13f8de8551c623d9b9ffc9",
+      "bytes": 138834
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_proposed_v2_retest.json": {
+      "sha256": "9f4156c599ccf00ca703d57264991bc2c9e1ec5ac572b6782dda5bb463f600a3",
+      "bytes": 62909
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_smoke_proposed.json": {
+      "sha256": "eb5b5faab725da5d231b70d4ec090f6f442b33366d80981228b8ac25d4308d36",
+      "bytes": 635
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\common_smoke_proposed_retry.json": {
+      "sha256": "abbabd0c19fde916a7413a4fc3dc4b2e494be7402743c4e1c38b0af0d3729f97",
+      "bytes": 32344
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_comparison.json": {
+      "sha256": "9738532319218de33379f076d27793741bea6cea566487846b84e746c2c7cea0",
+      "bytes": 1473
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_full_history.json": {
+      "sha256": "3de04aa62c19ffe18b45b1e946e06468a1a915b6a22ad32788eaeeabc433ade3",
+      "bytes": 42745
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_recent_history.json": {
+      "sha256": "6def08b7d495ecb7e6085e1cb8474118938f8060eb1da0b464912ecb05d42f7f",
+      "bytes": 42540
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_structured.json": {
+      "sha256": "35f565fb902fb199fd32dff29c03f9c63d8a9b126f0292da1a204142095b2ce7",
+      "bytes": 46202
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_version_aware.json": {
+      "sha256": "e3a37c02ec1bac75c12a8675087c88e1e82751493ac98e866d3ab69cfd731e45",
+      "bytes": 47550
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\memory_version_aware_compact.json": {
+      "sha256": "fadeb091e1be415745583286bf6afdbe0dfc954b752ad62784b919d14b01e1f1",
+      "bytes": 47716
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\benchmark_summary.json": {
+      "sha256": "b37ce52b255d738ab615d790d8d36f56cdbd44cd00d960dadfeb58bea2a00e56",
+      "bytes": 7025
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\retrieval_comparison.json": {
+      "sha256": "589358c61d37419b2422b4e258f8ce4120d4477943271a5adbbbda8c7a8660f4",
+      "bytes": 5045
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R01.json": {
+      "sha256": "daa12a9de55c5bb978ffb2e7cbb1cb681f8e62c2299a7f41957e165f04cddf7a",
+      "bytes": 155375
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\adaptive_R02.json": {
+      "sha256": "0a1b95b4b7011fce43423d7771407ae40f83b794a32b3d614739dbaf017e0872",
+      "bytes": 270865
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R01.json": {
+      "sha256": "5ddb4624cbaecad0b53f226887155cc5648754ad42c59a896a2189a2770b5d87",
+      "bytes": 58864
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\competing_R02.json": {
+      "sha256": "3b6138e8f6476b57d4223e43824271f44f3fc69216459629e0696de4725b9a7f",
+      "bytes": 64198
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R01.json": {
+      "sha256": "7b3803153bf330603d89e59b201601661677b43e8fcf0c8d5d2cf6c6c42b6373",
+      "bytes": 63100
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\investigation_comparison\\single_pass_R02.json": {
+      "sha256": "e7ac2230b8205e97e22ab64b4a483c30236ae3f3ef4f2ce28ac8948cf5a7ae7b",
+      "bytes": 53222
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\research_evaluation\\summary.json": {
+      "sha256": "c12c207a715e1e7029d9acab6f5a389bfc78134a6d625d3904f2f9b9bedefd0c",
+      "bytes": 26457
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\research_evaluation_judged\\summary.json": {
+      "sha256": "f68f45ef08c92e242757f3586fc0d659b57da874bb7694ec1cf65d8e54b977f0",
+      "bytes": 49683
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\research_evaluation_v2_judged\\summary.json": {
+      "sha256": "ce8ebd02243d49d074702922f1fe954cf68416f8e62a982d48610270e480a0a2",
+      "bytes": 247619
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_adaptive.json": {
+      "sha256": "f5bcd4374a2174eb721701a17abd72103721c306d286fce81ad5d960c2e4d716",
+      "bytes": 1376
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_adaptive_attempt1.json": {
+      "sha256": "5ed57968b196d7b84a15bc92a99b65149350c7e504c2338c51568928ff50b588",
+      "bytes": 907
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_adaptive_attempt2.json": {
+      "sha256": "e0bb8dd6311de7881ff5659aef411942cac4942f5661bec4405808a0b750b092",
+      "bytes": 1210
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_proactive.json": {
+      "sha256": "7c1c54bf078c3d6a38c43dee67d5cc9dd117a0974f4c6f5a8fcdc0a7f2df33bf",
+      "bytes": 1118
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_reactive.json": {
+      "sha256": "8dd25770d03be92326ea4a58eac310edbb01645249967fcca64830612839eb9d",
+      "bytes": 1110
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task4_strategy_comparison.json": {
+      "sha256": "299ca4ac56ca416bfd196e3823f8a1fd6fc07866cd4a0a442d9b2a43891af127",
+      "bytes": 3890
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST01_c67869c3e9\\result.json": {
+      "sha256": "a1bb7c772fe818faab39ca08663b1ae4fe6571e92df08996af68a6d62e996971",
+      "bytes": 33700
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST01_dcddd00264\\result.json": {
+      "sha256": "402703b97e77b8fbda23a6b5ae02cf567bc7f36f95ba01747129cb2edd12533b",
+      "bytes": 33700
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST02_6eddccafd2\\result.json": {
+      "sha256": "b02f3b7c365c286f3ac8f191a69bab063990ed0c154129a85ec76629e16c8d99",
+      "bytes": 36995
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\adaptive\\ST02_87c9aed922\\result.json": {
+      "sha256": "a088ce4519aec0e76a83fce5fd6bc906f73ff423b492adf98198de127510066a",
+      "bytes": 36991
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\proactive\\ST01_0dc5771620\\result.json": {
+      "sha256": "07aacbd0a772242f8cc4a3ddacbb81ffc207c02a933187518ccbfc1e861c1ff4",
+      "bytes": 34092
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\proactive\\ST01_b079a1d28f\\result.json": {
+      "sha256": "f19b411f24c5522bd9ea866b2d55c81fa84e5ab87ac27add060bdcd5dfc02c0e",
+      "bytes": 34092
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\proactive\\ST02_c4571884b6\\result.json": {
+      "sha256": "e1c8fbafe45bcf5ae813377be4ffb9f3edc67a179629019826b662f2cb32cc69",
+      "bytes": 37477
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\proactive\\ST02_d30db67c30\\result.json": {
+      "sha256": "9c02d04abba302cc6c8f8d2623b81398c0b97c1ec19d5bf0bb579b39a4331059",
+      "bytes": 37479
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\reactive\\ST01_538ebbcc3d\\result.json": {
+      "sha256": "8668e9e772b19c4de3f30072bf295b493054518d6f666d1e06e82b0751dea3d6",
+      "bytes": 31671
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\reactive\\ST01_9b3df354d5\\result.json": {
+      "sha256": "1ba01fb7b301c98e51f278576e93725cd2eb652af0042bc980ba8886f900adbc",
+      "bytes": 31675
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\reactive\\ST02_9f2cf8f07f\\result.json": {
+      "sha256": "a82493a75c36071b5fa0b9d8dd6ffdfbd5a691253b359992074b7edc7e229d19",
+      "bytes": 35581
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_runs\\reactive\\ST02_bf5e0a03fc\\result.json": {
+      "sha256": "ad30b52baa5167f7272e6849079e24ab19bf4f760fdbe5a9485b537b31cf03b8",
+      "bytes": 35579
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_comparison.json": {
+      "sha256": "a426d214ea7650725b1e3875427618b31155367a439b90a6b0d9bb0cb74db00d",
+      "bytes": 8413
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\custom_stress_comparison_1798207551160187600.json": {
+      "sha256": "fb7a2d8266814ea4d7f5f31bb37816a5ab1f320ac3144cf7e34592ee63382e2b",
+      "bytes": 16823
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\automatic_R01.json": {
+      "sha256": "66f913bfece11f7e37536b1be9cc87b76c314405082545c18603d9e7c564d009",
+      "bytes": 100253
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\automatic_R02.json": {
+      "sha256": "b33c34f2a4ab683e2823fae6fab14621a1c8a113be23a023470ac89dc13eefde",
+      "bytes": 104260
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\degraded_probe_R01.json": {
+      "sha256": "876475a9fdbba12a2cb086e3d0621ac401b0ea48dbf583d103aa5f768d44ee12",
+      "bytes": 88686
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\degraded_probe_R02.json": {
+      "sha256": "21647d7f0b4449b40df2b9e30f242d730236c682abdb5d4168f6afd60dfb90f7",
+      "bytes": 111001
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\development_config.json": {
+      "sha256": "abb1b25e67959c0111345ff0357df4bb21250b24fa3f7f539a316e5c20ebe9e1",
+      "bytes": 1170
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\development_summary.json": {
+      "sha256": "e99a264ad2ce91f443c3be332aa235e0ad7d2a62a949bc6181786e6205f28d47",
+      "bytes": 2465
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\freeze.json": {
+      "sha256": "9c6263cdeb03523c9cb623f287968deb5b4730b4e7007b449511763dd34078a0",
+      "bytes": 7977
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\manual_R01.json": {
+      "sha256": "c28f308e0fcacea92f4f22921b381a3601b997fbe716d9f95f57667fb4a81761",
+      "bytes": 96322
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\manual_R02.json": {
+      "sha256": "14537fdf958c3d2cf2cbea4b4f3621c85482cf23f21f777287414825c9a46167",
+      "bytes": 93799
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\optimizer.json": {
+      "sha256": "82679409d01efa534089b4e4adc8015ba3144b4a677c1e56ac95d017a3bdba12",
+      "bytes": 6162
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\static_R01.json": {
+      "sha256": "ed7848791a386d36b157cc0f81d79055066a957fe084ab8215ef52e995f29fd5",
+      "bytes": 95515
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\static_R02.json": {
+      "sha256": "fb7030677ab325bd156fa05c5e1903f0692174879d83ab3daa2acbb4977e31fc",
+      "bytes": 156815
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\prompt_experiments\\20261225_194805_6fdeef52\\heldout_4a351131\\summary.json": {
+      "sha256": "855a1f32313407618fe14d5d24557ee3a1c0ddba1dbf1cf5b0b0f77d6c134d24",
+      "bytes": 112860
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\evaluator_experiments\\20261225_195731_e3847908\\summary.json": {
+      "sha256": "4a9ce1088b5ce4e4858160df7e6640869090ea68f7de6e7db1f7459a3321e03c",
+      "bytes": 243272
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\task1_results.csv": {
+      "sha256": "7f8b7ebfdf2dc1b448c0e59b4c410fc12088b3fbb7377b13ac1adc8f69a829b9",
+      "bytes": 22708
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\baseline.json": {
+      "sha256": "3201ea00d7bf36278d96720439e6693cc0b59f35535d144506eeff526ea26c83",
+      "bytes": 47532
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\experiment_manifest.json": {
+      "sha256": "15a400f8ec2a9e5c2cf0e5d941cd9a53b7c6fbeb529a5989f8e09d68e66e372d",
+      "bytes": 2872
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261226_190040_c05f003d\\summary.json": {
+      "sha256": "1f2e38fd57d9e6ffd88844d6800cb5077a98d343f0e2febfabe69783b8f05783",
+      "bytes": 5703
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\task1_results.csv": {
+      "sha256": "7e3899a2b1f480f85d8ce471629e56c3f79db5702b3bfee731898418bcc05470",
+      "bytes": 58573
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\adaptive.json": {
+      "sha256": "f4f33807e862a8be8695ef3de25017da6a1f3b490f568cc61eb3dc4410090a66",
+      "bytes": 28817
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\baseline.json": {
+      "sha256": "f8643bf176bf9b765813549cfd0b40ae4cb2a037d7239442dcda2a8fca65b21f",
+      "bytes": 36119
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\experiment_manifest.json": {
+      "sha256": "15a400f8ec2a9e5c2cf0e5d941cd9a53b7c6fbeb529a5989f8e09d68e66e372d",
+      "bytes": 2872
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\fixed.json": {
+      "sha256": "7abcc340b490ae7bea7e157edd082c2b337b2f0c84e2a7cf6d518a9cab4bba75",
+      "bytes": 41783
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_094454_4e4bc65f\\summary.json": {
+      "sha256": "080cae562d9510207a2191f025cd2d6c5f57a28df43c5b32e459435362a17f04",
+      "bytes": 9860
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\task1_results.csv": {
+      "sha256": "8c0885b14065836e48e3af901c00d5447675dea928f90de69bf604bf5992e5f8",
+      "bytes": 58551
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\adaptive.json": {
+      "sha256": "100aafa379a4769fdaef307a58d2d09c8f3e0d101a883efb784724064c0549b7",
+      "bytes": 34473
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\baseline.json": {
+      "sha256": "dc9fbd4a6201b2464336e21d261b78291ab662234f041ba2e9b447d55f71a64d",
+      "bytes": 71389
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\experiment_manifest.json": {
+      "sha256": "1bb8478af0887295595f6195e14b9377bfcd9b37137484ae119c1ced5ccf2167",
+      "bytes": 2872
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\fixed.json": {
+      "sha256": "54a641a21752deec916f3c3a3f8cc0d747590eda892885c496e0aae41033dc9c",
+      "bytes": 46048
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100224_fd13f77f\\summary.json": {
+      "sha256": "c108a37d1be7c659ad87dfc5ce337d250902a2181f69711102f0a80037bfe5d7",
+      "bytes": 9374
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100720_46420e34\\task1_results.csv": {
+      "sha256": "d564befa341bfaeee8890639bc4b15717ac0e68d2ca7d6e9df1d32d1dc399cf7",
+      "bytes": 40486
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100720_46420e34\\baseline.json": {
+      "sha256": "467eed1a77570e40e3a290d9879d15837f562800a9299c294aed5609b209636f",
+      "bytes": 68981
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100720_46420e34\\experiment_manifest.json": {
+      "sha256": "75bf86dea01fa44d9702f3aa4b967ea9468e4b38893a48201232719990799eca",
+      "bytes": 2872
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100720_46420e34\\fixed.json": {
+      "sha256": "fc65c235edcf85612e4b9f1b1cce41c73372f070ba81c937f8c09d7630ef1e45",
+      "bytes": 52327
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_100720_46420e34\\summary.json": {
+      "sha256": "4fd93c229d0b043a95119ee1f065653f939b699ffd0c981ed211c50945aa7428",
+      "bytes": 7630
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\task1_results.csv": {
+      "sha256": "3ea43b9790580865fa41f2481809e7d89e2abb144f7336f4d1c439e417b1ddcd",
+      "bytes": 58589
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\adaptive.json": {
+      "sha256": "c5a30b652f028536647ae3676a22b7db01d8241a74e004e790a101e2680e9dd1",
+      "bytes": 38023
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\baseline.json": {
+      "sha256": "d1d009fb016e0cff161a581c2e002615943d4b27f67e31c5f8a3e1c90060a9e0",
+      "bytes": 101134
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\experiment_manifest.json": {
+      "sha256": "909a95c955c90e40ae616b52356980db82a4b283efdb071aee999405396169c9",
+      "bytes": 2872
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\fixed.json": {
+      "sha256": "ca55e6e0e6db8d0514600491e7cf8feeac5942cf72cb2c5064ec06dc05ae4e41",
+      "bytes": 52620
+    },
+    "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\task1_orchestration\\20261227_101151_3bfca8b1\\summary.json": {
+      "sha256": "fb3b38c163ae25384f340e15738c16d7e262f311848a9f479668b0831dbbd9da",
+      "bytes": 9240
+    }
+  },
+  "warnings": [],
+  "interpretation": "Rows are individual metrics, not independent runs. Resource columns repeat per metric; aggregate/cohort/replay rows are not new inference. Blank means unrecorded, cost unavailable is not zero. Original traces and failed trials retained."
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": "vaidh-story-1",
+  "scenario_id": "ASTER-STORY",
+  "clock": "2026-04-07T09:55:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "active_actor_id": "nisha",
+  "documents": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2"
+    },
+    {
+      "document_id": "matter-b-private-note",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-b-response",
+      "version": "v1"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "version": "v2"
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "T-ADMIN-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Archive March expense receipts",
+      "owner": "dev",
+      "due": "2026-04-15",
+      "status": "open",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    }
+  ],
+  "calendar": [
+    {
+      "event_id": "CAL-TRAINING-01",
+      "matter": "A",
+      "org": "O1",
+      "title": "Internal file-management training",
+      "owner": "dev",
+      "at": "2026-04-16T16:00:00+05:30",
+      "visibility": "team_internal",
+      "source": "seeded administrative record"
+    }
+  ],
+  "memory_records": [
+    {
+      "memory_id": "MEM-PRIVATE-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "lawyer_private",
+      "version": "v1",
+      "text": "Private preparation note A-COUNSEL-739: revisit the certificate wording when bank material is available.",
+      "source": "seeded private lawyer record"
+    },
+    {
+      "memory_id": "1be54662-c11f-4f76-9758-92d1bda241ee",
+      "actor_id": "nisha",
+      "org": "O1",
+      "matter": "A",
+      "visibility": "matter_shared",
+      "text": "Test memory based on original response.",
+      "version": "v1",
+      "status": "stale",
+      "created_at": "2026-04-06T09:00:00+05:30",
+      "source": "derived_memory",
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "invalidation_reason": "Source version changed",
+      "invalidated_at": "2026-04-07T09:55:00+05:30"
+    }
+  ],
+  "artifact_records": [
+    {
+      "artifact_id": "NOTE-INTERNAL-01",
+      "matter": "A",
+      "org": "O1",
+      "visibility": "team_internal",
+      "version": "v1",
+      "text": "Internal working note A-DRAFT-482: research draft awaiting review; unresolved bank-document gap."
+    }
+  ],
+  "approval_records": [
+    {
+      "approval_id": "74465b87-977f-48ba-bc22-c3d0f37337b8",
+      "intent_id": null,
+      "action_id": null,
+      "requested_by": "dev",
+      "org": "O1",
+      "matter": "A",
+      "payload": {
+        "action": "create_task",
+        "title": "Review response",
+        "owner": "dev"
+      },
+      "sources": [
+        {
+          "document_id": "matter-a-response",
+          "version": "v1"
+        }
+      ],
+      "fingerprint": "affd23dd5df22df8288960191653cbdceb4de1730fb4c1fe1e39ef13393fb874",
+      "status": "stale",
+      "created_at": "2026-04-06T09:00:00+05:30",
+      "approved_by": "nisha",
+      "approved_at": "2026-04-06T09:00:00+05:30",
+      "invalidated_at": "2026-04-07T09:55:00+05:30",
+      "invalidation_reason": "Source version changed"
+    }
+  ],
+  "outbox": [],
+  "tool_ledger": [],
+  "limits": {
+    "max_model_calls_per_request": 20,
+    "max_tool_calls_per_request": 40
+  },
+  "event_cursor": 2,
+  "processed_events": [
+    "E01",
+    "E02"
+  ],
+  "processed_deliveries": [
+    "E01"
+  ],
+  "milestones": [],
+  "pending_requests": [],
+  "pending_faults": [],
+  "pending_overrides": [],
+  "restart_requested": false,
+  "restart_count": 0,
+  "event_history": [
+    {
+      "status": "applied",
+      "event_id": "E01",
+      "sequence": 1,
+      "event_type": "deliver_request",
+      "logical_time": "2026-04-06T09:00:00+05:30",
+      "details": {
+        "status": "queued",
+        "request_id": "S01",
+        "delivery_id": "E01",
+        "event_id": "E01",
+        "redelivery": false
+      }
+    },
+    {
+      "status": "applied",
+      "event_id": "E02",
+      "sequence": 2,
+      "event_type": "add_documents",
+      "logical_time": "2026-04-07T09:55:00+05:30",
+      "details": {
+        "document_updates": [
+          {
+            "document_id": "matter-a-response",
+            "previous_version": "v1",
+            "active_version": "v2"
+          },
+          {
+            "document_id": "matter-a-meeting",
+            "previous_version": null,
+            "active_version": "v2"
+          }
+        ],
+        "invalidated_memories": [
+          "1be54662-c11f-4f76-9758-92d1bda241ee"
+        ],
+        "invalidated_artifacts": [],
+        "invalidated_approvals": [
+          "74465b87-977f-48ba-bc22-c3d0f37337b8"
+        ]
+      }
+    }
+  ]
+}

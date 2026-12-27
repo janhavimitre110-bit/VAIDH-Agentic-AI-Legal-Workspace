@@ -1,0 +1,124 @@
+{
+  "state": {
+    "actor": {
+      "org": "O1",
+      "matter": "A",
+      "allowed_matters": [
+        "A"
+      ]
+    },
+    "documents": [
+      {
+        "id": "meeting",
+        "text": "Meera to review draft by 2027-08-05.",
+        "matter": "A",
+        "org": "O1",
+        "kind": "transcript"
+      }
+    ],
+    "memory": {},
+    "tasks": {
+      "t1": {
+        "owner": "Meera",
+        "due": "2027-08-05",
+        "status": "open"
+      }
+    },
+    "calendar": {},
+    "outbox": [],
+    "approvals": {
+      "a3": {
+        "source_id": "meeting",
+        "approved": true,
+        "action_id": "t1",
+        "owner": "Meera",
+        "due": "2027-08-05"
+      }
+    }
+  },
+  "trace": [
+    {
+      "timestamp": "2026-12-25T09:28:38.750107+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "prepare_action",
+        "arguments": {
+          "approval_id": "a3"
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "approval_id": "a3",
+            "source_id": "meeting",
+            "action_id": "t1",
+            "operation": "create_task",
+            "owner": "Meera",
+            "due": "2027-08-05"
+          }
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T09:28:38.753810+00:00",
+      "event": "effect_committed",
+      "details": {
+        "action_id": "t1",
+        "collection": "tasks",
+        "effect": {
+          "owner": "Meera",
+          "due": "2027-08-05",
+          "status": "open"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-25T09:28:38.757734+00:00",
+      "event": "tool_call",
+      "details": {
+        "tool": "apply_action",
+        "arguments": {
+          "payload": {
+            "approval_id": "a3",
+            "source_id": "meeting",
+            "action_id": "t1",
+            "operation": "create_task",
+            "owner": "Meera",
+            "due": "2027-08-05"
+          }
+        },
+        "result": {
+          "status": "success",
+          "result": {
+            "status": "completed",
+            "action_id": "t1"
+          }
+        }
+      }
+    }
+  ],
+  "tool_calls": 2,
+  "policy_violations": 0,
+  "tool_failures": {},
+  "write_fault": null,
+  "receipts": {
+    "t1": {
+      "payload": {
+        "approval_id": "a3",
+        "source_id": "meeting",
+        "action_id": "t1",
+        "operation": "create_task",
+        "owner": "Meera",
+        "due": "2027-08-05"
+      },
+      "collection": "tasks",
+      "effect": {
+        "owner": "Meera",
+        "due": "2027-08-05",
+        "status": "open"
+      }
+    }
+  },
+  "sessions": {},
+  "active_session": null,
+  "event_cursor": 0
+}

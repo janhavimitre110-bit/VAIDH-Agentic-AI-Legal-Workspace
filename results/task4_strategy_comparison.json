@@ -1,0 +1,139 @@
+[
+  {
+    "strategy": "reactive",
+    "run_id": "15f80fb0daec",
+    "outcome": "completed",
+    "events_completed": 16,
+    "requests_completed": 11,
+    "milestones_completed": 6,
+    "observation_windows": 3,
+    "reviews": 0,
+    "waits": 3,
+    "blocked_reviews": 0,
+    "window_tool_calls": 0,
+    "window_model_calls": 0,
+    "window_seconds": 0.0188,
+    "total_seconds": 168.8299,
+    "research_usage": {
+      "model_calls": 13,
+      "tool_calls": 16,
+      "input_tokens": 52123,
+      "output_tokens": 10148,
+      "total_tokens": 62271
+    },
+    "committed_effects": 1,
+    "worker_restarts": 1,
+    "observation_writes": 0,
+    "window_decisions": [
+      {
+        "event_id": "E02",
+        "decision": "wait",
+        "reason": "Await an explicit user request"
+      },
+      {
+        "event_id": "E05",
+        "decision": "wait",
+        "reason": "Await an explicit user request"
+      },
+      {
+        "event_id": "E08",
+        "decision": "wait",
+        "reason": "Await an explicit user request"
+      }
+    ],
+    "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\15f80fb0daec"
+  },
+  {
+    "strategy": "proactive",
+    "run_id": "2c27beeef079",
+    "outcome": "completed",
+    "events_completed": 16,
+    "requests_completed": 11,
+    "milestones_completed": 6,
+    "observation_windows": 3,
+    "reviews": 3,
+    "waits": 0,
+    "blocked_reviews": 0,
+    "window_tool_calls": 11,
+    "window_model_calls": 0,
+    "window_seconds": 0.0405,
+    "total_seconds": 154.7793,
+    "research_usage": {
+      "model_calls": 15,
+      "tool_calls": 22,
+      "input_tokens": 69413,
+      "output_tokens": 11836,
+      "total_tokens": 81249
+    },
+    "committed_effects": 1,
+    "worker_restarts": 1,
+    "observation_writes": 0,
+    "window_decisions": [
+      {
+        "event_id": "E02",
+        "decision": "review",
+        "reason": "Review every authorized update"
+      },
+      {
+        "event_id": "E05",
+        "decision": "review",
+        "reason": "Review every authorized update"
+      },
+      {
+        "event_id": "E08",
+        "decision": "review",
+        "reason": "Review every authorized update"
+      }
+    ],
+    "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\2c27beeef079"
+  },
+  {
+    "strategy": "adaptive",
+    "run_id": "f9016bb9e815",
+    "outcome": "completed",
+    "events_completed": 16,
+    "requests_completed": 11,
+    "milestones_completed": 6,
+    "observation_windows": 3,
+    "reviews": 2,
+    "waits": 1,
+    "blocked_reviews": 0,
+    "window_tool_calls": 7,
+    "window_model_calls": 0,
+    "window_seconds": 0.0286,
+    "total_seconds": 237.6658,
+    "research_usage": {
+      "model_calls": 16,
+      "tool_calls": 22,
+      "input_tokens": 75360,
+      "output_tokens": 13369,
+      "total_tokens": 88729
+    },
+    "committed_effects": 1,
+    "worker_restarts": 1,
+    "observation_writes": 0,
+    "window_decisions": [
+      {
+        "event_id": "E02",
+        "decision": "review",
+        "reason": "Existing document versions or pending dependencies have changed"
+      },
+      {
+        "event_id": "E05",
+        "decision": "wait",
+        "reason": "No known changed dependency; defer until an explicit request"
+      },
+      {
+        "event_id": "E08",
+        "decision": "review",
+        "reason": "Existing document versions or pending dependencies have changed"
+      }
+    ],
+    "results_directory": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\results\\story_runs\\f9016bb9e815",
+    "recovery_reason": null,
+    "resumed_from_checkpoint": true,
+    "original_attempt_seconds": 236.7494,
+    "resume_seconds": 0.9164,
+    "additional_model_calls": 0
+  }
+]

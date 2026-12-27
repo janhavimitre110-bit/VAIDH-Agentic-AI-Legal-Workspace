@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+traces/
+workspace/.env
+.env.local
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+vaidh_env/
+*.tmp

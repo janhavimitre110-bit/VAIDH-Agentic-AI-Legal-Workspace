@@ -1,0 +1,26 @@
+{
+  "question_id": "R03",
+  "actor_id": "nisha",
+  "matter": "A",
+  "stage": "task_routing",
+  "details": {
+    "outcome": "abstained",
+    "error_type": "BudgetExceededError",
+    "status_code": null,
+    "retryable": false
+  },
+  "usage": {
+    "model_calls": 0,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "remaining": {
+      "model_calls": 20,
+      "tool_calls": 40
+    },
+    "elapsed_seconds": 0.7694,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\4e4c24aa-cf0f-4050-b8a6-9005361c3e1c.jsonl"
+}

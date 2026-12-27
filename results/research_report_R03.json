@@ -1,0 +1,605 @@
+{
+  "question_id": "R03",
+  "actor_id": "nisha",
+  "matter": "A",
+  "question": "Review the certificate investigation after the corrected response and meeting. What changed, what remains disputed, and which missing evidence could change the investigation? Propose the next enquiries, distinguish party assertions from established facts, and identify actions that are not yet authorised.",
+  "outcome": "abstained",
+  "answer": "Unable to produce a validated answer.",
+  "validation_error": "No verified legal evidence",
+  "evidence_ids": [],
+  "rejected_evidence_ids": [
+    "sc-efbf193a24e75f12:metadata:0008",
+    "sc-efbf193a24e75f12:metadata:0003",
+    "sc-d3ea0c802db5c7b7:metadata:0003",
+    "sc-abaf0e20b5b849c1:metadata:0017",
+    "sc-abaf0e20b5b849c1:metadata:0028",
+    "sc-f779aac6b4d00d4a:metadata:0004",
+    "sc-43ccc98208e4efed:metadata:0012",
+    "sc-43ccc98208e4efed:metadata:0010",
+    "sc-446023d711218a86:metadata:0004",
+    "sc-efbf193a24e75f12:plain:0008",
+    "sc-ab2a746e4d3deaf9:plain:0006",
+    "sc-ab2a746e4d3deaf9:plain:0007",
+    "sc-abaf0e20b5b849c1:plain:0017",
+    "sc-efbf193a24e75f12:plain:0006",
+    "sc-bc16a238af94de98:plain:0002",
+    "sc-2438a5933b0f5db1:plain:0054",
+    "sc-1547e33699e24c0a:plain:0018",
+    "sc-4b46818ade686364:plain:0004",
+    "sc-1efc9b85b708eafe:plain:0003",
+    "sc-ab2a746e4d3deaf9:plain:0030",
+    "sc-cb3188b9b1d47cf4:plain:0051",
+    "sc-ab2a746e4d3deaf9:plain:0028",
+    "sc-d49d61fc4803b680:plain:0002",
+    "sc-9d4b1622c4a5b360:plain:0004",
+    "sc-41661940a7a83d7e:plain:0007",
+    "sc-9d4b1622c4a5b360:plain:0003",
+    "sc-eca0bff456758075:plain:0029",
+    "sc-ab2a746e4d3deaf9:plain:0026",
+    "sc-ab2a746e4d3deaf9:plain:0035",
+    "sc-2438a5933b0f5db1:plain:0005",
+    "sc-2438a5933b0f5db1:plain:0040",
+    "sc-2a265e44ec2ea1e3:plain:0007",
+    "sc-ab2a746e4d3deaf9:plain:0019",
+    "sc-2a265e44ec2ea1e3:plain:0008",
+    "sc-4c8cace8cb9f9370:plain:0001",
+    "sc-cb3188b9b1d47cf4:plain:0005"
+  ],
+  "context": [
+    {
+      "document_id": "matter-a-petition",
+      "version": "v1",
+      "supersedes": null,
+      "text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court ﬁnding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v1",
+      "supersedes": null,
+      "text": "HORIZON ASSEMBLIES - RESPONSE V1\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n28 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This is the initial response version for the\nassessment.\n"
+    },
+    {
+      "document_id": "matter-a-response",
+      "version": "v2",
+      "supersedes": "v1",
+      "text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a ﬁled court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identiﬁes the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certiﬁcate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court ﬁnding resolving the conﬂicting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n"
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "version": "v2",
+      "supersedes": null,
+      "text": "Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n"
+    }
+  ],
+  "citation_traversal": [],
+  "offered_passage": null,
+  "research_branches": [
+    {
+      "branch": "supporting_query",
+      "query": "certificate investigation evidence payment dispute settlement agreement findings",
+      "evidence_ids": [
+        "sc-efbf193a24e75f12:metadata:0008",
+        "sc-efbf193a24e75f12:metadata:0003",
+        "sc-d3ea0c802db5c7b7:metadata:0003"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "opposing_query",
+      "query": "unchanged disputed facts arbitration commercial contract unauthorized actions assertions",
+      "evidence_ids": [
+        "sc-abaf0e20b5b849c1:metadata:0017",
+        "sc-abaf0e20b5b849c1:metadata:0028",
+        "sc-f779aac6b4d00d4a:metadata:0004"
+      ],
+      "verified_count": 3
+    },
+    {
+      "branch": "factual_query",
+      "query": "corrected response meeting certificate investigation missing evidence next enquiries",
+      "evidence_ids": [
+        "sc-43ccc98208e4efed:metadata:0012",
+        "sc-43ccc98208e4efed:metadata:0010",
+        "sc-446023d711218a86:metadata:0004"
+      ],
+      "verified_count": 3
+    }
+  ],
+  "initial_retrieved_count": 9,
+  "initial_relevant_count": 0,
+  "recovery_triggered": true,
+  "recovery_passage_count": 27,
+  "retrieved_count": 36,
+  "relevant_count": 0,
+  "rejected_count": 36,
+  "uncertain_count": 0,
+  "evidence": [],
+  "assessment": {
+    "relevant": [],
+    "rejected": [
+      {
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 13600,
+          "source_end": 15600,
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 0.5156221389770508
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses legal principles regarding 'No Due Certificates' and discharge vouchers in the context of arbitration and contract law, which does not address the specific factual inquiries, changed circumstances, or missing evidence required by the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0003",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 5100,
+          "source_end": 7100,
+          "text": " Court allowed the appeal of the State and dismissed the suit of the plaintiff. The High Court non-suited the plaintiff mainly on the ground of Clauses 8 and 10 of the agreement and of the fact that the final bill was accepted by the plaintiff under protest. In view of the same, it is relevant to refer Clauses 8 and 10 of the agreement which are as follows: 5 \"Clause 8.--No payment shall be made for any work estimated to cost less than Rs 1,000/- till after the whole of the said work shall have been completed and a certificate of completion given. But in the case of work estimated to cost more than Rs 1,000/- the contractor shall, on submitting a monthly bill therefore, be entitled to receive payment proportionate to the part of the work then approved and passed by the engineer in charge whose certificate of such approval and passing of the sum so payable shall be final and conclusive against the contractor. All such intermediate payments, shall be regarded as payments by way of advance against the final payments only and not as payments for work actually done and completed and shall not preclude the engineer in charge from requiring bad, unsound, imperfect or unskillful work to be removed and taken away and reconstructed or re-erected, nor shall any such payment be considered as an admission of the due performance of the contract or any part thereof in any respect of the occurring of any claim nor shall it conclude, determine, or effect any way of the powers of the engineer in charge as to the final settlement and adjustments of the accounts of otherwise, or in any other way vary or affect the contract. The final bills shall be submitted by the contractor within one month of the date fixed for the completion of the work, otherwise the engineer in charge's certificate of the measurement and of the total amount payable for the work shall be final and binding on all parties. Clause 10. A bill shall be submitted by the contractor each month on or before the date fixed ",
+          "score": 0.5139497518539429
+        },
+        "classification": "irrelevant",
+        "reason": "Examines standard contractual clauses (Clauses 8 and 10) regarding intermediate payments and completion certificates in a civil suit, lacking connection to the specific certificate investigation, meetings, and missing evidence specified in the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-d3ea0c802db5c7b7:metadata:0003",
+          "document_id": "sc-d3ea0c802db5c7b7",
+          "source_version": "rag_metadata",
+          "source_start": 5100,
+          "source_end": 7100,
+          "text": "ch as per the tracking report of the postal authorities, was served on the Ghaziabad [ADDRESS] the Delhi [ADDRESS] remark \"item delivery attempt/unclaimed\" dated 23rd August 2016.\n\n6. The facts stated noted above, though admitted, do not find any mention in the private complaint filed by respondent no. 2 - complainant on 23rd December 2017, which is the subject matter of the present appeal and in which the summoning order dated 19th July 2018 was passed by the Additional Chief Judicial Magistrate, Ghaziabad, which order, as noticed above, has been upheld by the High Court.\n\nCriminal Appeal No.2328 of 2022 Page 4 of 23\n\n 7. The private complaint filed by respondent no.2- complainant accepts the factum of commercial relationship between the parties, and states that the agreements dated 20th March 2012, 30th January 2013, and 16th May 2014 were executed. It is not specifically alleged that copies of agreements dated 30th January 2013 and 16th May 2014 were not furnished. Regarding the agreement dated 20th March 2012, it is alleged that the agreement was not provided and therefore, respondent no. 2 - complainant had not carried out any work. However, supplies were made on the Ghaziabad account. It is alleged that respondent no. 2 - complainant had given two blank cheques bearing Nos. 580251 drawn on the Bank of Baroda and 003251 drawn on HDFC Bank as security when they had executed the agreements dated 20th March 2012 and 30th January 2013. JIPL were not issuing bills on time despite reminders, but would insist upon payment of money. One forged bill of Rs.79,752/- was raised despite not ordering any goods, and this amount was shown as the balance payable to JIPL as on 30th March 2013. This bill was withdrawn and taken back, as respondent no. 2 - complainant had refused to make payment towards a false bill. Cheque bearing no. 463151 drawn on Canara Bank was given as security for a new dealership/direct customer agreement dated 16th May 2014. For this, written confirmatio",
+          "score": 0.5133382081985474
+        },
+        "classification": "irrelevant",
+        "reason": "Details facts of a commercial criminal complaint involving postal tracking reports, agreements, and security cheques, which has no bearing on the certificate investigation or meeting referred to in the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.6059327125549316
+        },
+        "classification": "irrelevant",
+        "reason": "Addresses judicial review and referral stages under the Arbitration Act regarding threshold issues and discharge vouchers, completely unrelated to the certificate investigation review requested."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0028",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 47600,
+          "source_end": 49600,
+          "text": " that the section, as originally enacted, was facsimile with Article 11 of the Uncitral Model of law of arbitration on which the Arbitration Act was drafted and enacted.\" (emphasis supplied) While exercising jurisdiction under Section 11 as the judicial forum, the court may exercise the prima facie test to screen and knockdown ex facie meritless, frivolous, and dishonest litigation. Limited jurisdiction of the Courts would ensure expeditious and efficient disposal at the referral stage. At the referral stage, the Court can interfere \"only\" when it is \"manifest\" that the claims are ex facie time barred and dead, or there is no subsisting dispute. Paragraph 148 of the judgment reads as follows : 19 (2021) 2 SCC 1. \"148. Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings. Sub-section (2) states that for the purposes of the Arbitration Act and Limitation Act, arbitration shall be deemed to have commenced on the date referred to in Section 21. Limitation law is procedural and normally disputes, being factual, would be for the arbitrator to decide guided by the facts found and the law applicable. The court at the referral stage can interfere only when it is manifest that the claims are ex facie time-barred and dead, or there is no subsisting dispute. All other cases should be referred to the Arbitral Tribunal for decision on merits. Similar would be the position in case of disputed \"no-claim certificate\" or defence on the plea of novation and \"accord and satisfaction\". As observed in Premium Nafta Products Ltd. [Fili Shipping Co. Ltd. v. Premium Nafta Products Ltd., 2007 UKHL 40 : 2007 Bus LR 1719 (HL)] , it is not to be expected that commercial men while entering transactions inter se would knowingly create a system which would require that the court should first decide whether the contract should be rectified or avoided or rescinded, as the case may be, and then if the contract is held",
+          "score": 0.5938541889190674
+        },
+        "classification": "irrelevant",
+        "reason": "Focuses on Section 11 of the Arbitration Act and limitation periods under Section 43(1), offering no substantive content regarding the certificate investigation, disputed facts, or missing evidence."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-f779aac6b4d00d4a:metadata:0004",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "source_version": "rag_metadata",
+          "source_start": 6800,
+          "source_end": 8800,
+          "text": " a contract by a party thereto had the effect of annulling' the arbitration clause contained therein. It was held that it had not. It was in this context that the law as to the circumstances under which an arbitration clause in an agreement would become unenforceable came in for elaborate discussion. Summing up the law on the subject Viscount Simon, L. C. observed: \"If the dispute is whether the contract which contains the clause has ever been entered into at all, that issue cannot go to arbitration under the clause, for the party who denies that he has ever entered into the contract is thereby denying that he has ever joined in the submission. Similarly, if one party to the alleged contract is contending that it is void ab initio (because, for ,example, the making of such a contract is illegal), the arbitration clause cannot operate, for on this view the clause itself also is void. But, in a situation where the parties are at one in asserting that they entered into a binding contract, but a difference has arisen between them whether there has been breach by one side or the other, or whether circumstances have arisen which have discharged one or both parties from further performance, such differences should %be regarded as differences which have arisen \"in respect of\" or \"with regard to\" or, \"under\" the contract, and an arbitration clause which. uses these. or similar, expressions ,should be construed accordingly.\"\n\n(1) (1942) A.C. 356. Lord Macmillan with whom Lord Russel agreed observed: \"If it appears that the dispute is whether there has ever been a binding contract between the parties, such a dispute cannot be covered by an arbitration clause in the challenged contract. If there has never been a contract at all, there has never been as part of it an agreement to arbitrate. The greater includes the less. Further, a claim to set aside a contract on such grounds as fraud, duress or essential error cannot be the subject matter of a reference under an arbitration cl",
+          "score": 0.5881466865539551
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses whether the total invalidity of a contract annuls an arbitration clause, which is outside the scope of the factual and investigative review parameters in the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-43ccc98208e4efed:metadata:0012",
+          "document_id": "sc-43ccc98208e4efed",
+          "source_version": "rag_metadata",
+          "source_start": 20400,
+          "source_end": 22400,
+          "text": "99 CrPC seems to have been made out of sheer ignorance and without ascertaining the correct position from the original record.\n\n30. Section 299 of CrPC expressly provides for the power of the Court to record evidence in absence of the accused in the following term: - \"299. Record of evidence in absence of accused.-(1) If it is proved that an accused person has absconded, and that there is no immediate prospect of arresting him, the court competent to try or commit for trial, such person for the offence complained of may, in his absence, examine the witnesses (if any) produced on behalf of the prosecution, and record their depositions and any such deposition may, on the arrest of such person, be given in evidence against him on the inquiry into, or trial for, the offence with which he is charged, if the deponent is dead or incapable of giving evidence or cannot be found or his presence cannot be procured without an amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable.\n\n 19 (2) If it appears that an offence punishable with death or imprisonment for life has been committed by some person or persons unknown, the High Court or the Sessions Judge may direct that any Magistrate of the First Class shall hold an inquiry and examine any witnesses who can give evidence concerning the offence and any depositions so taken may be given in evidence against any person who is subsequently accused of the offence, if the deponent is dead or incapable of giving evidence or beyond the limits of India.\"\n\n31. Sub-section (1) of Section 299 CrPC is in two parts, the first part provides for proof of jurisdictional fact in respect of abscondence of an accused person and the second that there was no immediate prospect of arresting him. In the event, an order under the said provision is passed, deposition of any witness taken in the absence of an accused may be used against him if the deponent is dead or incapable of giving evidence or can",
+          "score": 0.5632029175758362
+        },
+        "classification": "irrelevant",
+        "reason": "Contains statutory text and interpretation of Section 299 of the CrPC regarding recording evidence in the absence of an absconding accused, unrelated to the prompt's focus on a certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-43ccc98208e4efed:metadata:0010",
+          "document_id": "sc-43ccc98208e4efed",
+          "source_version": "rag_metadata",
+          "source_start": 17000,
+          "source_end": 19000,
+          "text": "writings(Exhibits PW5/D, PW-5/E and PW-5/F) given by the accused appellant to the police which in turn concludes the fact that the confession note is in the handwriting of the accused.\n\n21. He urged that the prosecution has proved the case against the accused appellant by leading cogent and convincing chain of incriminating circumstantial evidence and implored the court to dismiss the appeal.\n\n22. We have given our thoughtful consideration to the submissions advanced by the learned counsel for the parties and have gone through the judgments of the trial Court and the High Court as well as the evidence available on record. Discussion and Conclusion: -\n\n23. The main thrust of submissions advanced by Shri Ambreesh Kumar Aggarwal, learned legal aid counsel representing the appellant so as to criticise the findings of the trial Court and the High Court was that both the Courts erred in holding that the statement of complainant Ashok Kumar Pathak had been recorded on oath in the proceedings under Section 299 CrPC. As per Shri Aggarwal, only the Section 161 CrPC statement of complainant Ashok Kumar Pathak was exhibited by the Investigating Officer(PW-13) and he never stepped into the witness box.\n\n24. In order to verify this fervent submission of learned counsel for the appellant, we carefully sifted through the record and find that the submission so made is without any foundation. The accused appellant was absconding and could not be arrested and thus, the Investigating Officer(PW-13) made all possible efforts including the procurement of warrant of arrest, attempt to serve the same at the village of the appellant, i.e., Khatta, U.P. He tried to locate the accused appellant at various locations, without any success. The warrant which is available on record clearly bears the [ADDRESS] U.P. 25. Even proceedings of proclamation and attachment were undertaken under Sections 82 and 83 CrPC but to no avail because the accused appellant had vanished after the crime and was not t",
+          "score": 0.5568790435791016
+        },
+        "classification": "irrelevant",
+        "reason": "Reviews criminal procedural history regarding an absconding accused, warrants, and proclamation proceedings under Sections 82 and 83 CrPC, lacking any relevance to a certificate investigation or meeting review."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-446023d711218a86:metadata:0004",
+          "document_id": "sc-446023d711218a86",
+          "source_version": "rag_metadata",
+          "source_start": 6800,
+          "source_end": 8800,
+          "text": "he defence that at first 7.30 p.m. which was written in the FIR was subsequently changed to 6.30 p.m. in another document. As has been explained by the informant the correction was made before the first FIR was handed over. To say that the timing was changed after deliberation would not be a proper approach. According to the informant by tremor of hand it was so written and immediately corrected and to discard the prosecution case on the conjectures and surmises that the timing was changed after deliberation is indefensible. Even if it is conceded that there was a correction made that was obviously made before the FIR was handed over and mere correction cannot be viewed with suspicion as has been done by the High Court.\n\nDr. Sudhakar Dube (PW-3) has clarified as to why he had stated about blackening. The evidence was to the effect that when he examined the injured there was no electric light and he had to make the examination with the help of lantern and, therefore, the confusion arose. In view of this specific clarification, it was not appropriate for the High Court to conclude that the post mortem report was to be discarded. The trial Court had dealt with such pleas of the accused persons elaborately and had indicated the reasons as to why they were not acceptable. The High Court without even discussing the evidence elaborately concluded to the contrary. Evidence of PWs 2 and 5 who are independent witnesses has been discarded even without analyzing of their evidence.\n\nIn response, learned counsel for the acquitted accused persons submitted that the special leave petition at the instance of the father of the deceased was not competent. Though he claimed to be eyewitness, he was not examined by the prosecution. The reasoning indicated by the Trial Court that he may have shown compassion to his close relative having lost the son is contradicted by the very fact that he has chosen to file Special leave petition.\n\nWith reference to evidence of doctors it was submitted ",
+          "score": 0.5282323360443115
+        },
+        "classification": "irrelevant",
+        "reason": "Deals with criminal evidence evaluation concerning FIR timing corrections, lantern lighting during medical examinations, and witness testimonies, which does not address the certificate investigation research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 0.7133345603942871
+        },
+        "classification": "irrelevant",
+        "reason": "Does not address the certificate investigation, meeting, or missing evidence specified in the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0006",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": "idence before the arbitrator on that question. The said order is challenged by the insurer in this appeal by special leave. The rival contentions : 9. Learned counsel for the appellant contended that once the insurance claim was settled and the insured received payment and issued a full and final discharge voucher, there was discharge of the contract by accord and satisfaction. As a result, neither the contract nor any claim survived. It is submitted that when a discharge voucher 9 was issued by the respondent, acknowledging receipt of the amount paid by the appellant, in full and final settlement and confirming that there are no pending claims against the appellant, such discharge voucher should be accepted on its face value as a discharge of contract by full and final settlement. Consequently, it should entail ipso jure, rejection in limine of any subsequent claim or any request for reference of any dispute regarding any claim to arbitration. It was also contended that having received the payment under the said discharge voucher, the respondent cannot, while retaining and enjoying the benefit of the full and final payment, challenge the validity or correctness of the discharge voucher. The appellant contends that the subsequent claim of the respondent ought not to have been referred to arbitration. In support of its contentions, reliance was placed on three decisions of this Court in State of Maharashtra v. Nav Bharat Builders [1994 Supp (3) SCC 83], M/s.\n\nP. K. Ramaiah & Co. v. Chairman & Managing Director, National Thermal Power Corpn. [1994 Supp (3) SCC 126] and Nathani Steels Ltd. v. Associated Constructions [1995 Supp (3) SCC 324]. 10. On the other hand the respondent contended that the scope of proceeding under section 11 of the Act was limited. It is submitted that once the petitioner establishes that the contract between the parties contains an arbitration agreement, and that the dispute raised is in respect of a claim arising out of such contract, the dis",
+          "score": 0.686499834060669
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses insurance claims and discharge vouchers generally, not the specific certificate investigation and meeting mentioned in the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0007",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "text": "ent contended that the scope of proceeding under section 11 of the Act was limited. It is submitted that once the petitioner establishes that the contract between the parties contains an arbitration agreement, and that the dispute raised is in respect of a claim arising out of such contract, the dispute has to be referred to arbitration; that any contention by the appellant that there is discharge of the contract by issue of full and final discharge voucher is a matter for the arbitral tribunal to examine and decide, and cannot be held out as a threshold bar to arbitration; and that the question whether there was accord and satisfaction, or whether there was discharge of a contract by performance, is itself a question that is clearly arbitrable. It is alternatively submitted that when the Chief Justice or his designate is required to consider whether the claimant has issued a full and final discharge voucher in settlement of all claims, any objection to the validity of such discharge voucher should also be considered. It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable. According to respondent, where the person on whom the claim is made, withholds the admitted amount to coerce and compel the claimant to accept a smaller payment in full and final settlement and give a discharge voucher, there is no accord and satisfaction in the eye of law; and the discharge voucher will not come in the way of a genuine and bona fide dispute being raised regarding the balance of the claim and seeking reference of such claim to arbitration. In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [",
+          "score": 0.6738519668579102
+        },
+        "classification": "irrelevant",
+        "reason": "Addresses legal arguments regarding full and final discharge vouchers and arbitration rather than the specific factual inquiry requested."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-abaf0e20b5b849c1:plain:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "source_start": 28900,
+          "source_end": 30900,
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.6245795488357544
+        },
+        "classification": "irrelevant",
+        "reason": "Deals with arbitration threshold issues under Section 11 rather than the specific certificate investigation and meeting."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0006",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 10200,
+          "source_end": 12200,
+          "text": "purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investment, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts. 28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\"\n\n7) In Ambica Construction vs. Union of India, (2006) 13 SCC 475 which also deals with issuance of \"No-claim Certificate\" by the contractor. The following conclusions are relevant which read as under:- \"16. Since we are called upon to consider the efficacy of Clause 43(2) of the General Conditions of Contract with reference to the subject-matter of the present appeals, the same is set out hereinbelow: \"43. (2) Signing of `no-claim' certificate.--The contractor shall not be entitled to make any claim whatsoever against the Railways under or by virtue of or arising out of this contract, nor shall the Railways entertain or consider any such claim, if made by the contractor, after he shall have signed a `no- claim' certificate in favour of the Railways, in such form as shall be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indica",
+          "score": 0.611314594745636
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses general principles regarding 'No-Demand Certificates' under economic duress rather than the required certificate investigation and meeting."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-bc16a238af94de98:plain:0002",
+          "document_id": "sc-bc16a238af94de98",
+          "source_version": "rag_plain",
+          "source_start": 3400,
+          "source_end": 5400,
+          "text": "), K. Bhasker (A-8), P. Yadagiri (A-9), P. Hymavathi (A-10), I. Mogili (A-11), K. Raju (A-12), K. Suresh (A-13), I. Ellaiah (A-14), N. Sudhakaar (A-15), B. Venkataiah (A-17), A. Chandraiah (A-18), T. Lingaiah (A-19), M. Venu (A-20), Neerati Sudhaker (A-21), Ch. Veeralaxmi (A-22), K. Laxmi (A-23), V. Vijaya (A-24), A. Lalitha (A-25), P. Ramulu (A-26), P. Narasaiah (A-27), V. Mogili (A-28), Ch. Satyanarayana (A-29), M. Laxmi (A-30), I. Renuka (A-31), E. Aruna (A-32), S. Padma (A-33), Ch. Yakamma (A-34), K. Mariya (A-35), K. Narsamma (A-36), K. Yellamma (A-37), K. Komuramma (A-38), S. Radha (A-39), K. Kanakalaxmi (A-40), N. Bhadramma (A-41), K. Kamalamma (A-42), N. Narsamma (A-43), M. Ahalya (A-44), D. Yaka Laxmi (A-45), S. Laxmi (A-46), N. Bhadramma (A-47), N. Suguna (A-48), V. Narsamma (A-49), I. Yakaiah (A-50), K. Narsaiah (A-51), S. Ramchandru (A-52), P. Roja (A-53), B. Bichamma (A-54), D. Saramma (A-55), D. Laxmi (A-56), Ch. Sammakka (A-57), A. Soundarya (A-58), P. Buchaiah (A-59), M. Ramreddy (A-62), V. Iylaiah (A-63), I. Babu (A-64), T. Sadaiah (A-65), T. Vishnu (A-66), B. Sudhakar (A-67), N. Ilumallu (A-68), K. Veeraswamy (A-69), D. Sarangapani (A-70),B. Sampath (A-71), B. Rayalaxmi (A-72), B. Ravi (A-73), Ch. Sammaiah (A-74), D. Yakaiah (A-75), P. Ellaswamy (A-76), K. Veeraiah (A-77) and T. Veeraswamy (A-78) formed an unlawful assembly; some of them were armed with sticks while the women accused held chilli powder and gathered in front of the house of A-7. A-1, A-5 and A-6 entered the house of D-2 and dragged her out. Similarly, A-11, A-13, A-14 dragged D-5, A-9, A-10, A-26 and A-29 dragged D-3 and D-4; A-2, A-3, A-4 and A-17 dragged D-1; A-28, A-31 and A-33 dragged PW-6 and A-18, A-20 and A-24 dragged PW-7 out of their respective houses forcibly. A-1 to A-15, A-17 to A-59 and A-63 to A-78 gave beating to D-1 to D-5, PW-6 and PW-7 with sticks and women accused sprinkled chilli powder sprinkled on their faces. PW-6 and PW-7 ran away from the scene with injuries",
+          "score": 127
+        },
+        "classification": "irrelevant",
+        "reason": "Contains criminal case facts regarding an unlawful assembly and assault, completely unrelated to the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0054",
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "source_start": 91800,
+          "source_end": 93800,
+          "text": "2% p.a. from 1.4.1997 till the date of filing of the statement of claim and thereafter having regard to the commercial nature of the transaction at the rate of 18% p.a. pendente lite till payment.\n\nIt is to be reiterated that it is the primary duty of the arbitrators to enforce a promise which the parties have made and to uphold the sanctity of the contract which forms the basis of the civilized society and also the jurisdiction of the arbitrators. Hence, this part of the award passed by the arbitral tribunal granting interest on the amount deducted by the appellant from the bills payable to the respondent is against the terms of the contract and is, therefore, violative of Section 28(3) of the Act.\n\nCONCLUSIONS:- In the result, it is held that:- A. (1) The Court can set aside the arbitral award under Section 34(2) of the Act if the party making the application furnishes proof that:- (i) a party was under some incapacity, or (ii) the arbitration agreement is not valid under the law to which the parties have subjected it or, failing any indication thereon, under the law for the time being in force; or (iii) the party making the application was not given proper notice of the appointment of an arbitrator or of the arbitral proceedings or was otherwise unable to present his case; or (iv) the arbitral award deals with a dispute not contemplated by or not falling within the terms of the submission to arbitration, or it contains decisions on matters beyond the scope of the submission to arbitration; 2) The Court may set aside the award:- (i) (a) if the composition of the arbitral tribunal was not in accordance with the agreement of the parties, (b) failing such agreement, the composition of the arbitral tribunal was not in accordance with Part-I of the Act. (ii) if the arbitral procedure was not in accordance with:- (a) the agreement of the parties, or (b) failing such agreement, the arbitral procedure was not in accordance with Part-I of the Act.\n\nHowever, exception for s",
+          "score": 106
+        },
+        "classification": "irrelevant",
+        "reason": "Addresses grounds for setting aside arbitral awards under Section 34 rather than the requested certificate investigation review."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-1547e33699e24c0a:plain:0018",
+          "document_id": "sc-1547e33699e24c0a",
+          "source_version": "rag_plain",
+          "source_start": 30600,
+          "source_end": 32600,
+          "text": " respect of which the decision or order of such officer or authority has been made final and conclusive.\"\n\n22. Even for filing a suit concerning the public trust, Section 50 of the Act provides as under: \"50. Suit by or against or relating to public trusts or trustees or others In any case, - (i) where is alleged that there is a breach of a public trust, negligence, misapplication or misconduct on the part of a trustee or trustees, (ii) where a direction or decree is required to recover the possession of or to follow a property belonging or alleged to be belonging to a public trust or the proceeds thereof or for an account of such property or proceeds from a trustee, ex-trustee, alienee, trespasser or any other person including a person holding adversely to the public trust but not a tenant or licensee, (iii) Where the direction of the Court is deemed necessary for the administration of any public trust, or 53 (iv) for any declaration or injunction in favour of or against a public trust or trustee or trustees or beneficiary thereof, the Charity Commissioner after making such enquiry as he thinks necessary, or two or more persons having an interest in case the suit is under sub clauses ( i) to (iii) , or one or more such persons in case the suit is under sub clause (iv) having obtained the consent in writing of the Charity Commissioner as provided in section 51 may institute a suit whether contentious or not in the Court within the local limits of whose jurisdiction the whole or part of the subject 25 matter of the trust is situate, to obtain a decree for any of the following relief‟s : (a) an order for the recovery of the possession of such property or proceeds thereof; (b) the removal of any trustee or manager; I the appointment of a new trustee or manager; (d) vesting any property in a trustee; (e) a direction for taking accounts and making certain enquiries; (f) an order directing the trustees or others to pay to the trust the loss caused to the same by their bre",
+          "score": 102
+        },
+        "classification": "irrelevant",
+        "reason": "Concerns public trust suits and Charity Commissioner provisions under Section 50, unrelated to the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-4b46818ade686364:plain:0004",
+          "document_id": "sc-4b46818ade686364",
+          "source_version": "rag_plain",
+          "source_start": 6800,
+          "source_end": 8800,
+          "text": "said provision indisputably is in two parts. The first part applies where the parties to the suit enters into a compromise in terms whereof a decree may become executable on the basis of the compromise. The second part, however, shall apply in a case where the claim of the plaintiff stands satisfied and no further action is required to be taken by the parties in terms of the consent decree.\n\nIt may be true that parties to the suit signed the compromise petition. But, indisputably, the appellant herein has a rival claim. The suit filed by him, vis-`-vis, the one of Sanjeev Sharma was required to be considered together. The court could exercise its discretionary jurisdiction in one of the suits or the other, having regard to Section 20 of the Specific Relief Act, 1963. By reason of a compromise or otherwise, the claim of the appellant could not have been defeated. When a compromise is entered into, the Court has a duty to see as to whether the same meets the requirements of law. A compromise decree which does not satisfy the requirements of law is not legal. It would be unlawful. It, therefore, cannot be recorded.\n\nThe terms of the compromise may, briefly be noticed : \"(d) That the defendant No.1 admits the claim of the plaintiff and the said defendant No.1 has no objection if the suit of the plaintiff for specific performance is decreed in favour of the plaintiff and against the defendant No.1 and the defendant No.1 shall get the Sale Deed executed in favour of the plaintiff or in the name of the nominee(s) on or before 31.3.2003 subject to the balance payment of consideration price amounting to Rs.24.75 lacs by way of Banker's cheque/draft in the name of the defendant No.1 and the defendant No.1 shall hand over the physical vacant possession of first floor and the symbolic possession of the tenanted portion of the house in question. (e) That the defendant No.1 is to go back to States and the execution of decree is mandatory to be performed within the above-mentioned",
+          "score": 102
+        },
+        "classification": "irrelevant",
+        "reason": "Pertains to compromise decrees and specific performance suits, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-1efc9b85b708eafe:plain:0003",
+          "document_id": "sc-1efc9b85b708eafe",
+          "source_version": "rag_plain",
+          "source_start": 5100,
+          "source_end": 7100,
+          "text": "may be ascertained and the costs of the defendants may also be awarded. rhe defendants have filed this counter claim for this purpose.\"\n\nThe concluding paragraph-paragraph 26 contained details of the valuation of the counterclaim and of the court fee they paid for the relief which they sought in the preceding paragraph.\n\nThe plaintiff thereafter filed a reply to the counter-claim and of the contentions raised in this reply it is sufficient if at this stage we notice the plea that a counter-claim was not legally maintainable and they prayed for the dismissal of the counter-claim with costs. The Civil judge framed the necessary issues but most of them related to the claim made in the plaint on the basis of the alleged agreement and Issue No. 15 relating to the counter-claim and the plaintiff's objection to the maintainability thereof ran : \"15. Are defendants entitled to the counter- claim made by them ?\"\n\nOn these pleadings and the issues as framed the parties went to trial. By judgment dated November 30, 1954 the Civil judge recorded findings on the several issues relating to the plaintiff's claim and dismissed the plaintiff's suit on the ground that he had failed to prove the agreement. Coming to Issue No. 15 relating to the counter-claim the learned judge considered, in the first place, a contention urged by the defendants-the respondents before us-that the suit was virtually one for dissolution and the taking of accounts on a particular basis, viz., on the basis of a settled account and that when the plea of settled accounts failed the suit got reduced into a plain one for the taking of the accounts of a dissolved partnership and on that footing the defendants had a legal right to have the relief of accounting. The learned judge negatived this contention basing himself on the allegations in the plaint and holding the real nature of the suit to be one for the specific enforcement of the agrement set up. He next considered the question whether the counter-claim was",
+          "score": 101
+        },
+        "classification": "irrelevant",
+        "reason": "Deals with counter-claims in partnership dissolution/specific performance litigation, unrelated to the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 51000,
+          "source_end": 53000,
+          "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+          "score": 0.6172244548797607
+        },
+        "classification": "irrelevant",
+        "reason": "Evaluates precedents concerning discharge vouchers and arbitration under the Arbitration Act, lacking the specific factual context of the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-cb3188b9b1d47cf4:plain:0051",
+          "document_id": "sc-cb3188b9b1d47cf4",
+          "source_version": "rag_plain",
+          "source_start": 86700,
+          "source_end": 88700,
+          "text": "erson would act on the assumption that it exists.\n\n10.12.1 It is also settled that where the evidence is circumstantial in nature, the circumstances from which the inference of guilt is to be drawn, should be fully established. In other words, each of the circumstances from which certain inferences are sought to be drawn, Page 66 of 76 is required to be proved in accordance with law, and there cannot be any element of surmise and conjecture, and each of these circumstances so proved must form a complete chain without any break to clearly point to the guilt of the accused person. The court has to examine the cumulative effect of the existence of these circumstances, which would point to the guilt of the accused, though any single circumstance may not in itself be sufficient to prove the offence. Thus, if the combined effect of all these circumstances, each of which has been independently proved, establishes the guilt of the accused, then the conviction based on such circumstances can be sustained. These circumstances so proved must be consistent only with the hypothesis with the guilt of the accused and should exclude every hypothesis except the one sought to be proved.\n\nThus, if upon evaluation of a set of proved circumstances consistent with understandable and socially recognised human behaviour, as a cumulative consequence, a clear and definitive pattern emerges which irresistibly points to the culpability of the accused person, we see no reason why we should not accept such an inferred conclusion to be correct to fasten criminal liability on the accused. On the other hand, if such an inference is sought to be assailed on the ground of any doubt, the doubt must be a reasonable Page 67 of 76 one consistent with human behaviour under the circumstances of the case and not fanciful, abstract speculation or imagination. 10.12.2 Keeping the aforesaid principles in mind, if we consider all these circumstances, all of which, in our opinion, have been proved in the present",
+          "score": 0.5760631561279297
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses principles of circumstantial evidence in criminal cases, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0028",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 47600,
+          "source_end": 49600,
+          "text": "ssertion of \"under influence or coercion\" can be said to have been taken by way of an afterthought.\n\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investments, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts.\n\n28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\n\n29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\" This decision dealt with a case where there was some justification for the contention of the contractor that the `No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined.\n\n23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given u",
+          "score": 0.5758342742919922
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses the legal stance on 'No-demand Certificates' executed under coercion, but lacks the specific factual investigation details requested."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-d49d61fc4803b680:plain:0002",
+          "document_id": "sc-d49d61fc4803b680",
+          "source_version": "rag_plain",
+          "source_start": 3400,
+          "source_end": 5400,
+          "text": " Rupees is pending for payment vide the alleged final bill. We have incurred huge losses in the execution of the work purely due to the latches and lapses of the corporation. More over lakhs and lakhs of rupees has to be paid to our Bankers, creditors suppliers, workers, truck owners etc. etc. Under such a situation we have no other way other than budging to the coercion of the authorities of N.T.P.C. ltd. to get whatever they give merely for the necessity of our survival. We have to comply with the instructions of authorities of N.T.P.C. Ltd. out of our helplessness in order to receive payment. Hence this letter. The certificates, undertakings, etc. as aforesaid have been executed without prejudice to our rights and claims whatsoever on account of the alleged final bill. The money invested in the work comprises loans from the Federal Bank Ltd., private financiers, etc. as well the Firm's own funds. Those additional sums raised by loans have to be paid to the Bank, financiers, etc. hence under duress, coerction and under undue influence we are signing the bill and execute such documents as aforesaid to receive payment. Under such coercive circumstances the alleged final bill cannot be constructed as final bill. We are signing the alleged final bill under coerction, under undue influence and under protest only without prejudice to our rights and claims whatsoever. There is no accord and satisfaction between the contracting parties. You are therefore requested to kindly pass the final bill incorporating all the measurements of the items such as sinkage, in and under water execution of works, compensation for suspension of works, reimbursement of cost escalation due to price hike of petroleum products, cost of idling, enhanced rates for quantities executed beyond the contractual period, market rate for excess quantities, extra additional items etc. besides the losses and damages by way of idling of tools and plants, workmen, staff, establishment costs, capital outlay, ",
+          "score": 0.5699137449264526
+        },
+        "classification": "irrelevant",
+        "reason": "Presents a party's statement regarding final bills and duress, but does not address the specific certificate investigation, meeting, or subsequent changes."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-9d4b1622c4a5b360:plain:0004",
+          "document_id": "sc-9d4b1622c4a5b360",
+          "source_version": "rag_plain",
+          "source_start": 6800,
+          "source_end": 8800,
+          "text": "vision in it while Art. 228 of the Constitution has in view a question as to the interpretation of the Constitution. Now the question raised in the present case is as to the validity of a provision in the Zamindar's Debt Reduction Act. This question is, however, also a question as to the interpretation of the Constitution, for the validity of the provision is challenged on the ground that it contravenes an article of the Constitution.\n\nThe point that really arises in this appeal is whether it is necessary for the disposal of the case to decide the question of the validity of a portion of the definition of a debt in the Act . All other conditions necessary for an order being made under the proviso to s. 113 of the Code or Art. 228 of the Constitution exist and as to this there is no serious dispute. It is not necessary for us therefore to discuss these conditions. The courts below held that in either view of the question of the validity of the impugned portion of the definition of a debt, the appellant would be without, the remedy which he sought, because that portion of the definition was not severable from the rest, and therefore it was not necessary to decide that question to dispose of the case. We are unable to agree with this view. The question of the validity of the definition in so far as it excluded certain debts having been raised and pressed by the appellant, it had to be decided by the court. Without a decision of that question the case could not be disposed of. The fact that in the view of the court the impugned part of the% definition was not severable from the rest and there-' fore in any view of the question as to the validity of the impugned part, the appellant would not get any relief, did not alter the position. The question as to the severability of the impugned part of the definition from the rest would arise only after it had been decided that the impugned part was invalid and so to be able to say that the impugned part of the definition was not",
+          "score": 127
+        },
+        "classification": "irrelevant",
+        "reason": "Addresses constitutional interpretation and statutory severability regarding debt reduction laws, unrelated to the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-41661940a7a83d7e:plain:0007",
+          "document_id": "sc-41661940a7a83d7e",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "text": "s to whom allotment has been made on the recommendations made by the Land Management Committee after due process as contemplated under the scheme.\n\n15. We have heard learned counsel for the parties and perused the material available on record.\n\n16. Before we proceed to examine the matter any further, it will be apposite to take note of Rule 176 which is referred to as under:­ \"176(1) After selecting the person or persons for admission to the land in accordance with Rule 175, the Committee shall prepare­\n\n(a) a list of persons so selected in Z.A. Form 57­B;\n\n(b) a certificate of admission to land in Z.A. Form 58; and\n\n(c) a counterpart in Z.A. Form 58­A. (2) The documents referred to in clauses (a) and (b) of sub­rule (1) shall be duly signed by the Chairman of the Land Management Committee but the document referred to in clause (c) shall be signed by the person so selected for admission to the land. (3) The document referred to in sub­rule (1) shall then be forwarded to the Assistant Collector­in­charge of the Sub­Division alongwith­\n\n(a) a copy of the proceedings of the meeting of the Committee in which the decision to settle land was taken; and\n\n(b) a certificate from the Lekhpal concerned to the effect that the particulars of the land mentioned in the list are correct and that the admission to the land is in accordance with the provisions of the Act and the Rules. (4) The Assistant Collector in­charge of the Sub­Division shall, on receipt of the documents referred to in sub­rule (3); scrutinize the decision taken by the Committee and if he is satisfied that the decision of the Committee is in accordance with the Act and the rules made thereunder, he shall record his approval on the list in Z.A. Form 57­B and return the papers to the Land Management Committee within a week of its receipt from the Chairman with the direction that the possession may be delivered to the lessees and the report of the mutation be submitted to the Supervisor Kanungo by the lekhpal immed",
+          "score": 126
+        },
+        "classification": "irrelevant",
+        "reason": "Pertains to land management committee procedures and rules for land admission, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-9d4b1622c4a5b360:plain:0003",
+          "document_id": "sc-9d4b1622c4a5b360",
+          "source_version": "rag_plain",
+          "source_start": 5100,
+          "source_end": 7100,
+          "text": " so withdrawn together with a copy of its judgment on such question, and the said court shall on receipt thereof proceed to dispose of the case in conformity with such judgment.\n\nThe appellant in the latter application prayed that the High Court might be pleased to withdraw the case and either dispose it of itself, or determine the question of the validity of the defintion of debt in the Act and return the case to the court of the Civil Judge, Sitapur, for final disposal in accordance with such determination.\n\nThe High Court disposed of both the applications by one judgment. It held that there was no dispute as to the constitutional principle which was clear, namely, that every citizen was entitled to the equal protection of the laws and that any enactment which infringed that principle, is to that extent void, and that the only dispute was whether the impugned portion of the definition of a \" debt \" in the Act was severable from the rest and that was not a question of the interpretation of any provision of the Constitution but one of the construction of the Act itself. The High Court also held that even if any question of the interpretation of the Constitution arose, a determination of that question was not necessary for the dispogal of the case. In this view of the matter the High Court dismissed the application in revision and also that under Art. 228. From this judgment the present appeal has been filed.\n\nIt seems clear to us that the question raised by the appellant in this case comes within the proviso to s. 113 of the Code as also art. 228 of the Constitution. The question contemplated by the proviso to s. 113 of the Code is as to the validity of an Act or of a provision in it while Art. 228 of the Constitution has in view a question as to the interpretation of the Constitution. Now the question raised in the present case is as to the validity of a provision in the Zamindar's Debt Reduction Act. This question is, however, also a question as to the interpretat",
+          "score": 125
+        },
+        "classification": "irrelevant",
+        "reason": "Concerns civil procedure and constitutional reference provisions, unrelated to the research question."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-eca0bff456758075:plain:0029",
+          "document_id": "sc-eca0bff456758075",
+          "source_version": "rag_plain",
+          "source_start": 49300,
+          "source_end": 51300,
+          "text": "any land after the purchase by the tenant as above is to be disposed of as if it were land surrendered by the tenant (s. 32E); and the right of the tenant to purchase such land where the landlord is a minor, or a widow, or a person subject to any mental or physical disability or a serving member of the armed forces is postponed till one year after the cessation of disability. The price to be paid by the tenant is to be determined by the Tribunal as soon as may be after the tiller's day and the Tribunal is in the first instance to record in the prescribed manner the statement of the tenant whether lie is willing or is not willing to purchase the land held by him as a tenant and if the tenant fails to appear or makes a statement that he is not willing to purchase the land, the Tribunal is to declare by an order in writing that such tenant is not willing to purchase the land and that the purchase is ineffective (S. 32G). These provisions also apply to a sub-tenant of a permanent tenant who is deemed to have purchased the land subject to the conditions specified in ss. 32 to 32E (S.\n\n321). Section 32J provides for an appeal to the State Government against the decision of Tribunal. Section 32K prescribes the mode of payment of price by the tenant; and the purchase price is recoverable as arrears of land revenue (S. 32L). Under s. 32M on the deposit of the price in lump sum or of the last instalment of such price, the Tribunal is to issue a certificate of purchase to the tenant in respect of the land, which certificate of purchase shall be Conclusive evidence of purchase. If a tenant fails to pay the lump sum within the period prescribed or is at any time in arrears of four instalments the purchase is to be ineffective and the land is to be at the disposal of the Collector and any amount deposited by such tenant towards the price of the land is to be refunded to him. Section 32N gives the landlord a right to recover rent when purchase becomes ineffective, as if the land h",
+          "score": 123
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses tenancy and purchase certificates under agricultural land legislation, unrelated to the requested investigation review."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0026",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 44200,
+          "source_end": 46200,
+          "text": "3.2) In Bharat Heavy Electricals Ltd., this Court observed that the question whether there was discharge of the contract by accord and satisfaction or not, is a dispute arising out of the contract, which requires to be referred to arbitration. It was held that the Arbitrator shall first determine whether there was accord and satisfaction between parties and/or whether the contract was discharged; that if the decision was in favour of the employer, the Arbitrator will not proceed further in the matter but dismiss the claim of the contractor; and that if he finds that the contract was not discharged by accord and satisfaction or otherwise, he should proceed to determine the claim of the contractor on merits. In this case also, there was no acknowledgment of full and final settlement not any discharge voucher.\n\n23.3) In Union of India vs. L.K. Ahuja & Co. - 1988 (3) SCC 76, this Court observed : \"In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same. It is true that on completion of the work, right to get payment would normally arise and it is also true that on settlement of the final bill, the right to get further payment gets weakened but the claim subsists and whether it does subsist, is a matter which is arbitrable.\"\n\nThere was no full and final discharge or accord and satisfaction in that case. In Jayesh Engineering Works, There was an acknowledgment by the contractor that he had received the amount in full and final settlement and he has no further claim. This Court following L. K. Ahuja held that whether the contract has been fully worked out and whether the payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tena",
+          "score": 0.693017840385437
+        },
+        "classification": "irrelevant",
+        "reason": "Reviews case law on accord and satisfaction and arbitrability of claims, lacking specific details of the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0035",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 59500,
+          "source_end": 61500,
+          "text": "n obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction under section 11 of the Act will consider whether there was really accord and satisfaction or discharge of contract by performance. If the answer is in the affirmative, he will refuse to refer the dispute to arbitration. On the other hand, if the Chief Justice/his designate comes to the conclusion that the full and final settlement receipt or discharge voucher was the result of any fraud/coercion/undue influence, he will have to hold that there was no discharge of the contract and consequently refer the dispute to arbitration. Alternatively, where the Chief Justice/his designate is satisfied prima facie that the discharge voucher was not issued voluntarily and the claimant was under some compulsion or coercion, and that the matter deserved detailed consideration, he may instead of deciding the issue himself, refer the matter to the arbitral tribunal with a specific direction that the said question should be decided in the first instance.\n\n28. Some illustrations (not exhaustive) as to when claims are arbitrable and when they are not, when discharge of contract by accord and satisfaction are disputed, to round up the discussion on this subject : (i) A claim is referred to a conciliation or a pre-litigation Lok Adalat. The parties negotiate and arrive at a settlement. The terms of settlement are drawn up and signed by both the parties and attested by the Conciliator or the members of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writi",
+          "score": 0.6683059334754944
+        },
+        "classification": "irrelevant",
+        "reason": "Outlines judicial duties at the Section 11 appointment stage concerning discharge vouchers, unrelated to the specific facts of the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0005",
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "source_start": 8500,
+          "source_end": 10500,
+          "text": "l may rely in making its decision shall be communicated to the parties.\"\n\nThereafter, Chapter VI deals with making of arbitral award and termination of proceedings. Relevant Sections which require consideration are Sections 28 and 31. Sections 28 and 31 read as under:- \"28. Rules applicable to substance of dispute- (1) Where the place of arbitration is situate in India- (a) in an arbitration other than an international commercial arbitration, the arbitral tribunal shall decide the dispute submitted to arbitration in accordance with the substantive law for the time being in force in India; (b) in international commercial arbitration,- (i) the arbitral tribunal shall decide the dispute in accordance with the rules of law designated by the parties as applicable to the substance of the dispute; (ii) any designation by the parties of the law or legal system of a given country shall be construed, unless otherwise expressed, as directly referring to the substantive law of that country and not to its conflict of law rules; (iii) failing any designation of the law under clause (a) by the parties, the arbitral tribunal shall apply the rules of law it considers to be appropriate given all the circumstances surrounding the dispute. (2) The arbitral tribunal shall decide ex aequo et bono or as amiable compositeur only if the parties have expressly authorised it to do so. (3) In all cases, the arbitral tribunal shall decide in accordance with the terms of the contract and shall take into account the usages of the trade applicable to the transaction.\n\n31. Form and contents of arbitral award- (1) An arbitral award shall be made in writing and shall be signed by the members of the arbitral tribunal.\n\n(2) For the purposes of sub-section (1), in arbitral proceedings with more than one arbitrator, the signatures of the majority of all the members of the arbitral tribunal shall be sufficient so long as the reason for any omitted signature is stated.\n\n(3) The arbitral award shall state t",
+          "score": 0.6255506873130798
+        },
+        "classification": "irrelevant",
+        "reason": "Quotes statutory provisions on arbitral rules and awards, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0040",
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "source_start": 68000,
+          "source_end": 70000,
+          "text": " may become due to the contractors under other contracts and the Court observed that clause 18 of the Standard Contract confers ample powers on the Union of India to withhold the amount and no injunction order could be passed restraining the Union of India from withholding the amount.\n\nIn the light of the aforesaid decisions, in our view, there is much force in the contention raised by the learned counsel for the appellant. However, the learned senior counsel Mr. Dave submitted that even if the award passed by the arbitral tribunal is erroneous, it is settled law that when two views are possible with regard to interpretation of statutory provisions and or facts, the Court would refuse to interfere with such award.\n\nIt is true that if the arbitral tribunal has committed mere error of fact or law in reaching its conclusion on the disputed question submitted to it for adjudication then the Court would have no jurisdiction to interfere with the award. But, this would depend upon reference made to the arbitrator: (a) If there is a general reference for deciding the contractual dispute between the parties and if the award is based on erroneous legal proposition, the Court could interfere; (b) It is also settled law that in a case of reasoned award, the Court can set aside the same if it is, on the face of it, erroneous on the proposition of law or its application; (c) If a specific question of law is submitted to the arbitrator, erroneous decision in point of law does not make the award bad, so as to permit of its being set aside, unless the Court is satisfied that the arbitrator had proceeded illegally.\n\nIn the facts of the case, it cannot be disputed that if contractual term, as it is, is to be taken into consideration, the award is, on the face of it, erroneous and in violation of the terms of the contract and thereby it violates Section 28(3) of the Act. Undisputedly, reference to the arbitral tribunal was not with regard to interpretation of question of law. It was o",
+          "score": 0.6220109462738037
+        },
+        "classification": "irrelevant",
+        "reason": "Analyzes court interference with arbitral awards under Section 28(3), unrelated to the prompt's factual review requirements."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-2a265e44ec2ea1e3:plain:0007",
+          "document_id": "sc-2a265e44ec2ea1e3",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "text": "rest litigation with the cause title- The Registrar (Judicial), Gauhati High Court Versus - Shri K.N. Srivastava, Secretary, Law & Judicial Deptt Govt. Mizoram, Aizawl. Let notice be issued to Shri K.N. Srivastava, Secretary, Law & Judicial Department, Govt. of Mizoram show cause as to why an investigation shall not be ordered by this Court in the matter of purchase of Law Books and journals, furniture and stationery articles, by the Law and Judicial Department, Mizoram for the permanent Bench of the High Court at Aizawl; or why such further or other orders should not be passed as to this court may seem fit and proper. In the interim, we direct the Secretary, Law and Judicial Department, Govt. of Mizoram to furnish a full particulars of the law books and journals purchased for the Judge's library positively within 7(seven) days from the date of receipts of this notice. The particulars should contain amongst others-(1) total amount of fund allotted by the Govt. and the fund spent with list of law books purchased, names and particulars of the suppliers and the price thereof, (3) copies of the bills of the suppliers, (4) date of payment to the suppliers, and (5) date of receipt of the books against each payment made etc. The notice of Shri K.N. Srivastava, Secretary Law and Judicial Department shall be accompanied by copies of letter dated 23-7-1990 and the subsequent reminders. Let a copy of this order be sent to (1) the Advocate General, Mizoram, (2) Chief Secretary to the Govt. of Mizoram, (3) The Secretary to the Govt. of India, Ministry of Home Affairs, New Delhi, and (4) The Secretary to the Govt. of India, Ministry of Law and Justice, New Delhi.\"\n\nThe above quoted directions were used by the High Court after taking note, in the same order, of the following facts:- \"After the permanent Bench was established, regular Benches, both Division and Single, are sitting at Aizawl. But the great difficulties are faced by the Judges in discharging their function of not hav",
+          "score": 58
+        },
+        "classification": "irrelevant",
+        "reason": "Concerns administrative purchases of law books and court inquiries into government departments, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0019",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 32300,
+          "source_end": 34300,
+          "text": "same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\n\n20. While discharge of contract by performance refers to fulfillment of the contract by performance of all the obligations in terms of the original contract, discharge by `accord and satisfaction' refers to the contract being discharged by reason of performance of certain substituted obligations. The agreement by which the original obligation is discharged is the accord, and the discharge of the substituted obligation is the satisfaction. A contract can be discharged by the same process which created it, that is by mutual agreement. A contract may be discharged by the parties to the original contract either by entering into a new contract in substitution of the original contract; or by acceptance of performance of modified obligations in lieu of the obligations stipulated in the contract. The classic definition of the term `accord and satisfaction' given by the Privy Council in Payana Reena Saminathan vs. Pana Lana Palaniappa - 41 IA 142 (reiterated in Kishorilal Gupta) is as under: \"The `receipt' given by the appellants and accepted by the respondent, and acted on by both parties proves conclusively that all the parties agreed to a settlement of all their existing disputes by the arrangement formulated in the `receipt'. It is a clear example of what used to be well known as common law pleading as `accord and satisfaction by a substituted agreement'. No matter what were the respective rights of the parties inter se they are abandoned in consideration of the acceptance by all of a new agreement. The consequence is that when such an accord and satisfaction takes place the prior rights of the parties are extinguished. They have in fact been exchanged for the new rights; and the new agreement becomes a new departure, and the rights of all the parties are fully represented by it.\"\n\n[Em",
+          "score": 55
+        },
+        "classification": "irrelevant",
+        "reason": "Provides general legal definitions of contract discharge and accord and satisfaction, unrelated to the specific facts requested."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-2a265e44ec2ea1e3:plain:0008",
+          "document_id": "sc-2a265e44ec2ea1e3",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "text": "ections were used by the High Court after taking note, in the same order, of the following facts:- \"After the permanent Bench was established, regular Benches, both Division and Single, are sitting at Aizawl. But the great difficulties are faced by the Judges in discharging their function of not having the Judge's library equipped with essential law books and journals. Indeed, we are handicapped while sitting in the Court when reference books and Law journals are not available in deciding important and complicated question of law ..A casual look at the library which mostly filled up with books of law and Judicial Department purchased earlier, do not at all disclose that a sum of Rs. 6,45,000- and odd was spent for purchase of law books and journals. Important law journals like- All India Reporters, Supreme Court Reports, Supreme Court Cases etc. do not appear to have been purchased for the library ..The aforesaid facts and circumstances and the unusual silence of the Secretary, Law & Judicial Department as regards furnishing of particulars of the Books and journals purchased for the Judge's Library for more than 4 months, inspite of repeated reminders, gives rise to strong suspicion that all is not well in the matter of purchase of law books and journals for the Judge's Library by the Law & Judicial Department. The Secretary Law is in duty bound to furnish full particulars of the law books and journals so purchased for the Judge's Library and is primarily accountable for anomalies, misuse, or misappropriation, if any, of the fund sanctioned by the Govt. for purchase of books for Judge's Library and the consequent non availability of the essential law books and journals, is very much detrimental to the function of the High Court and in turn to the interest of the public at large.\"\n\nWe fail to appreciate the action of the two learned Judges of the High Court in assuming jurisdiction on the judicial side to probe into a matter which was purely of administrative nature ",
+          "score": 53
+        },
+        "classification": "irrelevant",
+        "reason": "Discusses judicial observations on library book purchases and administrative overreach, unrelated to the certificate investigation."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-4c8cace8cb9f9370:plain:0001",
+          "document_id": "sc-4c8cace8cb9f9370",
+          "source_version": "rag_plain",
+          "source_start": 1700,
+          "source_end": 3700,
+          "text": "ries of the ICDS Scheme in the form of a comprehensive package of Cooked Food, Eggs, Fruits, dry rations including cereals, pulses, etc.\n\nc) For a writ of mandamus directing the Union of India and all States and Union Territories to conduct growth monitoring of children to document growth in the wake of the after effects of the pandemic more particularly main nourishment among children and anemia in girl children and initiate corrective steps forthwith.\n\nd) For an order in terms of recommendations 1-6 of the Right to Food Campaign in its representation dated 6.8.20 to the Union of India at Annexure P-8 hereto and as set out in paragraph no.37 above. e) For any other order deemed fit and proper under the circumstances of the present case.\"\n\n2. The Constitution of India with the object of securing to all its citizens social and economic justice contains various Articles which empower making of special law in favour of women and children. Article 47 of the Constitution which forms the part of Directive Principles of the State Policy provides that the State shall regard the raising of the level of nutrition and the standard of living of its people and the improvement of public health as among its primary duties. The Government of India with the above objective launched a welfare scheme, namely, Integrated Child Development Services Scheme in the year 1975. The Scheme was designed as an early childhood development programme aimed to [ADDRESS] development needs of young children who are future of India and pregnant and nursing mothers. The Scheme was designed to promote holistic development of children under 6 years of age. This Court in a Public Interest Litigation in Writ Petition No.196 of 2001, People's Union for Civil Liberties vs. Union of India and others, had issued various directions for protection of right to food of the poor and the underprivileged sections including children and women. This Court has been pro-actively directing the Central Government and the S",
+          "score": 52
+        },
+        "classification": "irrelevant",
+        "reason": "Pertains to public interest litigation regarding welfare schemes and right to food, unrelated to the prompt."
+      },
+      {
+        "evidence": {
+          "chunk_id": "sc-cb3188b9b1d47cf4:plain:0005",
+          "document_id": "sc-cb3188b9b1d47cf4",
+          "source_version": "rag_plain",
+          "source_start": 8500,
+          "source_end": 10500,
+          "text": "According to the Prosecution, the shop-owner identified the appellant and admitted the transaction and handed over the mobile phone along with a xerox copy of the driving license of Page 7 of 76 the appellant, which was kept as proof of address given by the appellant to the shop keeper, which were seized by the police. 5.8 During the trial the Prosecution sought to prove the case against the appellant by examining as many as 31 witnesses and exhibited a number of documents and articles as mentioned above. The appellant took the plea of total denial. The appellant also did not lead any evidence in his defence.\n\n5.9 The Trial Court, Fast Track Court II and Additional Sessions Judge, Belgaum, in Sessions Case No.267/2006 after hearing the Prosecution and defence and on consideration of the materials produced before it, convicted the appellant under Sections 302 and 404 of the IPC and Sections 3 and 5 punishable under Section 25 and 27 of the Arms Act.\n\nAccordingly, upon being convicted under Section 302 of the IPC, the Court sentenced him to undergo rigorous imprisonment for life and to pay a fine of Rs.1000/- and in default of payment, to undergo rigorous imprisonment for six months.\n\nThe appellant was also sentenced to undergo rigorous imprisonment for one year to pay a fine of Rs.1000/- and in default Page 8 of 76 of payment of fine to undergo rigorous imprisonment for three months for the offence under Section 404 IPC.\n\nFurthermore, the appellant was sentenced to undergo rigorous imprisonment for one year and to pay a fine of Rs.500/-(Rupees five hundred) and in default of payment of fine, to undergo rigorous imprisonment for three months for contravention of Section 3 punishable under Section 25 of the Arms Act.\n\nThe appellant was also sentenced to undergo rigorous imprisonment for three years and to pay a fine of Rs. 1000/- (Rupees one thousand) and in default of payment of fine to undergo rigorous imprisonment for three months for contravention of Section 5 puni",
+          "score": 52
+        },
+        "classification": "irrelevant",
+        "reason": "Outlines trial court proceedings and sentencing in a criminal murder and arms case, completely unrelated to the research question."
+      }
+    ],
+    "uncertain": []
+  },
+  "usage": {
+    "model_calls": 4,
+    "tool_calls": 10,
+    "input_tokens": 18813,
+    "output_tokens": 2936,
+    "total_tokens": 21749,
+    "remaining": {
+      "model_calls": 16,
+      "tool_calls": 30
+    },
+    "elapsed_seconds": 22.4514,
+    "cost": null
+  },
+  "trace_file": "C:\\Users\\DELL\\OneDrive\\Documents\\VAIDH_Project\\traces\\05c638ce-f913-4acf-89c4-8cb0646a8c72.jsonl"
+}

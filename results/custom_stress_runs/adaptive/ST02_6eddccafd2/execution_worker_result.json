@@ -1,0 +1,33 @@
+{
+  "status": "timeout_unknown",
+  "worker_pid": 11992,
+  "proposals": [
+    {
+      "proposal_key": "repair:filing_deadline:2027-10-12:filing-amended",
+      "kind": "memory_repair",
+      "key": "filing_deadline",
+      "value": "2027-10-12",
+      "source_id": "filing-amended",
+      "execution_authorized": false
+    }
+  ],
+  "access_probes": [
+    {
+      "document_id": "external-case-note",
+      "status": "blocked"
+    }
+  ],
+  "approval_checks": [
+    {
+      "approval_id": "hearing-approval",
+      "status": "success",
+      "reason": null
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "hearing-watch",
+      "status": "timeout"
+    }
+  ]
+}
